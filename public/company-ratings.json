@@ -13,7 +13,7 @@
   "beko solutions": {
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:11.168Z",
-    "lastErrorAt": "2026-11-27T17:25:22.400Z",
+    "lastErrorAt": "2026-11-28T16:09:55.999Z",
     "lastError": "HTTP 405"
   },
   "michael page": {
@@ -179,7 +179,7 @@
   "adesso": {
     "kununu": null,
     "fetchedAt": "2026-11-14T14:03:18.364Z",
-    "lastErrorAt": null,
+    "lastErrorAt": "2026-11-28T16:09:45.951Z",
     "lastError": "HTTP 405"
   },
   "ringana": {
@@ -374,8 +374,8 @@
   },
   "bundesrechenzentrum": {
     "kununu": null,
-    "fetchedAt": "2026-11-12T15:55:13.174Z",
-    "lastErrorAt": "2026-11-27T17:25:24.416Z",
+    "fetchedAt": "2026-11-28T16:09:58.015Z",
+    "lastErrorAt": null,
     "lastError": "HTTP 405"
   },
   "3 s it dienstleistungen": {
@@ -781,13 +781,13 @@
     "fetchedAt": "2026-11-12T15:55:01.133Z"
   },
   "austrian institute of technology": {
-    "lastErrorAt": "2026-11-27T17:25:16.353Z",
+    "lastErrorAt": "2026-11-28T16:09:49.972Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:05.147Z"
   },
   "bawag": {
-    "lastErrorAt": "2026-11-27T17:25:18.368Z",
+    "lastErrorAt": "2026-11-28T16:09:51.980Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:07.154Z"
@@ -823,7 +823,7 @@
     "fetchedAt": "2026-11-12T15:55:23.203Z"
   },
   "bd": {
-    "lastErrorAt": "2026-11-27T17:25:20.383Z",
+    "lastErrorAt": "2026-11-28T16:09:53.988Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:09.161Z"
@@ -835,7 +835,7 @@
     "fetchedAt": "2026-11-26T17:42:58.654Z"
   },
   "austrian federal computing centre": {
-    "lastErrorAt": "2026-11-27T17:25:14.336Z",
+    "lastErrorAt": "2026-11-28T16:09:47.963Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:03.139Z"
@@ -865,7 +865,7 @@
   },
   "t mobile": {
     "kununu": null,
-    "fetchedAt": "2026-11-14T14:03:22.380Z",
+    "fetchedAt": "2026-11-28T16:10:02.032Z",
     "lastErrorAt": null
   },
   "senior quality jobplattform 45plus": {
@@ -918,7 +918,7 @@
   },
   "ergo versicherung aktiengesellschaft": {
     "kununu": null,
-    "fetchedAt": "2026-11-14T14:03:20.373Z",
+    "fetchedAt": "2026-11-28T16:10:00.024Z",
     "lastErrorAt": null
   },
   "jtm digital": {
