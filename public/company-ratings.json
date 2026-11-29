@@ -13,7 +13,7 @@
   "beko solutions": {
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:11.168Z",
-    "lastErrorAt": "2026-11-28T16:09:55.999Z",
+    "lastErrorAt": "2026-11-29T16:12:27.386Z",
     "lastError": "HTTP 405"
   },
   "michael page": {
@@ -179,7 +179,7 @@
   "adesso": {
     "kununu": null,
     "fetchedAt": "2026-11-14T14:03:18.364Z",
-    "lastErrorAt": "2026-11-28T16:09:45.951Z",
+    "lastErrorAt": "2026-11-29T16:12:17.317Z",
     "lastError": "HTTP 405"
   },
   "ringana": {
@@ -781,13 +781,13 @@
     "fetchedAt": "2026-11-12T15:55:01.133Z"
   },
   "austrian institute of technology": {
-    "lastErrorAt": "2026-11-28T16:09:49.972Z",
+    "lastErrorAt": "2026-11-29T16:12:21.363Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:05.147Z"
   },
   "bawag": {
-    "lastErrorAt": "2026-11-28T16:09:51.980Z",
+    "lastErrorAt": "2026-11-29T16:12:23.371Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:07.154Z"
@@ -823,7 +823,7 @@
     "fetchedAt": "2026-11-12T15:55:23.203Z"
   },
   "bd": {
-    "lastErrorAt": "2026-11-28T16:09:53.988Z",
+    "lastErrorAt": "2026-11-29T16:12:25.378Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:09.161Z"
@@ -835,7 +835,7 @@
     "fetchedAt": "2026-11-26T17:42:58.654Z"
   },
   "austrian federal computing centre": {
-    "lastErrorAt": "2026-11-28T16:09:47.963Z",
+    "lastErrorAt": "2026-11-29T16:12:19.326Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:03.139Z"
