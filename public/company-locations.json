@@ -1400,5 +1400,17 @@
     "lng": null,
     "address": null,
     "lastTried": "2026-11-27T17:25:39.537Z"
+  },
+  "öbb personenverkehr": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-11-30T20:09:38.634Z"
+  },
+  "öbb-personenverkehr ag": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-11-30T20:09:38.634Z"
   }
 }

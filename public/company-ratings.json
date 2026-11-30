@@ -13,7 +13,7 @@
   "beko solutions": {
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:11.168Z",
-    "lastErrorAt": "2026-11-29T16:12:27.386Z",
+    "lastErrorAt": "2026-11-30T20:09:24.612Z",
     "lastError": "HTTP 405"
   },
   "michael page": {
@@ -179,7 +179,7 @@
   "adesso": {
     "kununu": null,
     "fetchedAt": "2026-11-14T14:03:18.364Z",
-    "lastErrorAt": "2026-11-29T16:12:17.317Z",
+    "lastErrorAt": "2026-11-30T20:09:14.564Z",
     "lastError": "HTTP 405"
   },
   "ringana": {
@@ -576,7 +576,8 @@
   },
   "specific": {
     "kununu": null,
-    "fetchedAt": "2026-07-21T09:32:55.806Z"
+    "fetchedAt": "2026-11-30T20:09:28.635Z",
+    "lastErrorAt": null
   },
   "plasmateria": {
     "kununu": null,
@@ -781,13 +782,13 @@
     "fetchedAt": "2026-11-12T15:55:01.133Z"
   },
   "austrian institute of technology": {
-    "lastErrorAt": "2026-11-29T16:12:21.363Z",
+    "lastErrorAt": "2026-11-30T20:09:18.584Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:05.147Z"
   },
   "bawag": {
-    "lastErrorAt": "2026-11-29T16:12:23.371Z",
+    "lastErrorAt": "2026-11-30T20:09:20.592Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:07.154Z"
@@ -823,7 +824,7 @@
     "fetchedAt": "2026-11-12T15:55:23.203Z"
   },
   "bd": {
-    "lastErrorAt": "2026-11-29T16:12:25.378Z",
+    "lastErrorAt": "2026-11-30T20:09:22.603Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:09.161Z"
@@ -835,7 +836,7 @@
     "fetchedAt": "2026-11-26T17:42:58.654Z"
   },
   "austrian federal computing centre": {
-    "lastErrorAt": "2026-11-29T16:12:19.326Z",
+    "lastErrorAt": "2026-11-30T20:09:16.575Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-12T15:55:03.139Z"
@@ -870,7 +871,7 @@
   },
   "senior quality jobplattform 45plus": {
     "kununu": null,
-    "fetchedAt": "2026-10-18T12:02:57.488Z",
+    "fetchedAt": "2026-11-30T20:09:26.625Z",
     "lastErrorAt": null
   },
   "corda business information engineering": {
@@ -935,6 +936,11 @@
   "dewetron": {
     "kununu": null,
     "fetchedAt": "2026-11-22T15:14:54.252Z",
+    "lastErrorAt": null
+  },
+  "öbb personenverkehr": {
+    "kununu": null,
+    "fetchedAt": "2026-11-30T20:09:30.644Z",
     "lastErrorAt": null
   }
 }

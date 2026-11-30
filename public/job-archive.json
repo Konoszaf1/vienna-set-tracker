@@ -1,6 +1,76 @@
 {
   "jobs": [
     {
+      "url": "https://www.linkedin.com/jobs/view/4455724695",
+      "title": "Automation Engineer",
+      "company": "fonio.ai",
+      "source": "jobspy-linkedin",
+      "address": "Vienna, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1857192,
+      "lng": 16.4221587,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4455724695",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4455724695"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-08-19T07:43:31.555750+00:00",
+      "lastSeenAt": "2026-11-01T14:11:55.175079+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-11-29T16:12:29.949Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 2,
+      "publishedAt": "2026-10-21T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "verificationReason": "HTTP 404 via Playwright",
+      "closedAt": "2026-11-30T20:09:40.244Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4484722377",
+      "title": "Software Tester (all genders) - DE",
+      "company": "Frequentis",
+      "source": "jobspy-linkedin",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1639426,
+      "lng": 16.3342088,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4484722377",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4484722377"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-10-29T14:03:51.899255+00:00",
+      "lastSeenAt": "2026-11-03T14:58:00.700868+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-11-29T16:12:29.949Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 2,
+      "publishedAt": "2026-10-28T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "verificationReason": "HTTP 404 via Playwright",
+      "closedAt": "2026-11-30T20:09:40.244Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
       "url": "https://www.linkedin.com/jobs/view/4493190290",
       "title": "Test Engineer - Python & Test Automation @ DEWETRON GmbH",
       "company": "DEWETRON GmbH",
@@ -1627,5 +1697,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-11-27T17:25:41.026Z"
+  "lastUpdated": "2026-11-30T20:09:40.244Z"
 }
