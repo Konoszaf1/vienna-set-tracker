@@ -786,12 +786,12 @@
   "specific": {
     "lat": 48.2110128,
     "lng": 16.3721345,
-    "address": "Hoher Markt 5, 1010 Wien"
+    "address": "Wien"
   },
   "specific-group austria": {
     "lat": 48.2110128,
     "lng": 16.3721345,
-    "address": "Hoher Markt 5, 1010 Wien"
+    "address": "Wien"
   },
   "plasmateria": {
     "lat": null,
