@@ -2785,7 +2785,26 @@
         "Testautomatisierung Wien": 8
       },
       "recordedAt": "2026-12-02T04:17:01.583Z"
+    },
+    {
+      "date": "2026-12-03",
+      "activeJobs": 80,
+      "activeCompanies": 61,
+      "sourceLastUpdated": "2026-12-03T08:52:32.357341+00:00",
+      "sourceLastVerified": "2026-12-03T08:53:03.365Z",
+      "lastFullySuccessfulAt": "2026-12-03T08:52:32.357341+00:00",
+      "partial": false,
+      "datasetHash": "e8359a48f9e0b3303997beabde1018a0b49425bdeb11d8304d3f18576890bc90",
+      "sourceCounts": {
+        "jobspy-indeed": 23,
+        "jobspy-linkedin": 37,
+        "QA Engineer Wien": 1,
+        "Software Tester Wien": 9,
+        "Test Automation Wien": 1,
+        "Testautomatisierung Wien": 9
+      },
+      "recordedAt": "2026-12-03T08:53:54.625Z"
     }
   ],
-  "lastUpdated": "2026-12-02T04:17:01.583Z"
+  "lastUpdated": "2026-12-03T08:53:54.625Z"
 }

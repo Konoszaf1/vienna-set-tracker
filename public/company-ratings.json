@@ -45,8 +45,8 @@
   },
   "admiral technologies": {
     "kununu": null,
-    "fetchedAt": "2026-08-23T07:37:12.289Z",
-    "lastErrorAt": "2026-12-02T04:16:04.977Z",
+    "fetchedAt": "2026-12-03T08:52:36.691Z",
+    "lastErrorAt": null,
     "lastError": "HTTP 405"
   },
   "software daten service m b h": {
@@ -180,7 +180,7 @@
   "adesso": {
     "kununu": null,
     "fetchedAt": "2026-11-14T14:03:18.364Z",
-    "lastErrorAt": "2026-12-02T04:16:02.964Z",
+    "lastErrorAt": "2026-12-03T08:52:32.659Z",
     "lastError": "HTTP 405"
   },
   "ringana": {
@@ -783,16 +783,16 @@
     "fetchedAt": "2026-11-12T15:55:01.133Z"
   },
   "austrian institute of technology": {
-    "lastErrorAt": "2026-12-02T04:16:08.998Z",
+    "lastErrorAt": null,
     "lastError": "HTTP 405",
     "kununu": null,
-    "fetchedAt": "2026-11-12T15:55:05.147Z"
+    "fetchedAt": "2026-12-03T08:52:40.719Z"
   },
   "bawag": {
-    "lastErrorAt": "2026-12-02T04:16:11.010Z",
+    "lastErrorAt": null,
     "lastError": "HTTP 405",
     "kununu": null,
-    "fetchedAt": "2026-11-12T15:55:07.154Z"
+    "fetchedAt": "2026-12-03T08:52:42.733Z"
   },
   "tttech": {
     "lastErrorAt": null,
@@ -825,10 +825,10 @@
     "fetchedAt": "2026-12-02T04:16:17.045Z"
   },
   "bd": {
-    "lastErrorAt": "2026-12-02T04:16:13.021Z",
+    "lastErrorAt": null,
     "lastError": "HTTP 405",
     "kununu": null,
-    "fetchedAt": "2026-11-12T15:55:09.161Z"
+    "fetchedAt": "2026-12-03T08:52:44.746Z"
   },
   "sea ai": {
     "lastErrorAt": null,
@@ -837,10 +837,10 @@
     "fetchedAt": "2026-11-26T17:42:58.654Z"
   },
   "austrian federal computing centre": {
-    "lastErrorAt": "2026-12-02T04:16:06.987Z",
+    "lastErrorAt": null,
     "lastError": "HTTP 405",
     "kununu": null,
-    "fetchedAt": "2026-11-12T15:55:03.139Z"
+    "fetchedAt": "2026-12-03T08:52:38.706Z"
   },
   "rabcat computer graphics": {
     "lastErrorAt": null,
@@ -942,6 +942,16 @@
   "öbb personenverkehr": {
     "kununu": null,
     "fetchedAt": "2026-11-30T20:09:30.644Z",
+    "lastErrorAt": null
+  },
+  "admiral": {
+    "kununu": null,
+    "fetchedAt": "2026-12-03T08:52:34.677Z",
+    "lastErrorAt": null
+  },
+  "dolpheen it solutions": {
+    "kununu": null,
+    "fetchedAt": "2026-12-03T08:52:46.761Z",
     "lastErrorAt": null
   }
 }
