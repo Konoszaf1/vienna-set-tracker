@@ -1,6 +1,41 @@
 {
   "jobs": [
     {
+      "url": "https://www.linkedin.com/jobs/view/4468629746",
+      "title": "Software Testingenieur (Embedded Systems)",
+      "company": "Schiebel",
+      "source": "jobspy-linkedin",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.213192,
+      "lng": 16.303243,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4468629746",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4468629746"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-09-18T12:09:55.363985+00:00",
+      "lastSeenAt": "2026-11-10T15:32:06.046475+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-03T08:53:03.365Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 2,
+      "publishedAt": "2026-11-02T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "verificationReason": "HTTP 404 via Playwright",
+      "closedAt": "2026-12-04T15:52:48.883Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
       "url": "https://www.linkedin.com/jobs/view/4427933384",
       "title": "SOFTWARETESTER:IN (W/M/X)",
       "company": "IT-Services der Sozialversicherung GmbH",
@@ -1732,5 +1767,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-02T04:16:19.649Z"
+  "lastUpdated": "2026-12-04T15:52:48.883Z"
 }

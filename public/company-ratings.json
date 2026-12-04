@@ -180,7 +180,7 @@
   "adesso": {
     "kununu": null,
     "fetchedAt": "2026-11-14T14:03:18.364Z",
-    "lastErrorAt": "2026-12-03T08:52:32.659Z",
+    "lastErrorAt": "2026-12-04T15:52:44.264Z",
     "lastError": "HTTP 405"
   },
   "ringana": {
@@ -932,7 +932,8 @@
   "techpeople": {
     "kununu": null,
     "fetchedAt": "2026-11-16T16:53:18.482Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-04T15:52:46.272Z",
+    "lastError": "HTTP 405"
   },
   "dewetron": {
     "kununu": null,
