@@ -176,6 +176,18 @@ describe("verify-jobs — checkJob", () => {
   // -----------------------------------------------------------------------
 
   describe("Playwright browser path", () => {
+    it.each([403, 429, 503])("retains a listing as unverified when the board returns %i", async status => {
+      const { mockBrowser } = makeMockBrowser("Service unavailable", status);
+      const result = await checkJob(makeJob("SDET", "https://www.linkedin.com/jobs/view/123"), mockBrowser);
+      expect(result.status).toBe("error");
+    });
+
+    it("recognizes HTTP 410 as a closed listing", async () => {
+      const { mockBrowser } = makeMockBrowser("Gone", 410);
+      const result = await checkJob(makeJob("SDET", "https://www.linkedin.com/jobs/view/123"), mockBrowser);
+      expect(result.status).toBe("dead");
+    });
+
     it("LinkedIn 'no longer accepting applications' is dead", async () => {
       const { mockBrowser } = makeMockBrowser(
         "This job is no longer accepting applications. Apply elsewhere."

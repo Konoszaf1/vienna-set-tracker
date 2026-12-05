@@ -5,21 +5,17 @@ on:
     - cron: '0 7 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-
 concurrency:
   group: daily-jobs
   cancel-in-progress: false
 
 jobs:
   update:
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.commit.outputs.revision }}
     steps:
       - uses: actions/checkout@v4
 
@@ -35,7 +31,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/ms-playwright
-          key: pw-chromium-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: pw-chromium-ubuntu-24.04-${{ hashFiles('package-lock.json') }}
 
       - name: Install Playwright Chromium
         if: steps.pw-cache.outputs.cache-hit != 'true'
@@ -80,6 +76,7 @@ jobs:
 
       # --- commit & deploy ---
       - name: Commit changes
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -90,16 +87,16 @@ jobs:
             git commit -m "chore: daily job search update $(date +'%Y-%m-%d')"
             git push
           fi
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
-      - name: Build site
-        run: npm run build
-        env:
-          VITE_CARTO_API_KEY: ${{ secrets.CARTO_API_KEY }}
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+  publish:
+    needs: update
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
+    with:
+      revision: ${{ needs.update.outputs.revision }}
+    secrets:
+      CARTO_API_KEY: ${{ secrets.CARTO_API_KEY }}

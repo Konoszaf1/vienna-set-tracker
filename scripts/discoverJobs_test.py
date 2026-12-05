@@ -92,6 +92,18 @@ class JobSpyFailureTests(unittest.TestCase):
         self.assertEqual(after["sourceHealth"]["jobspy"]["status"], "error")
         self.assertEqual(after["sourceHealth"]["jobspy"]["retained"], 1)
 
+    def test_only_accepts_vienna_as_a_city_in_the_location(self):
+        locations = ["Wiener Neustadt, Austria", "Breitenfurt bei Wien, Austria", "1020 Wien, Austria"]
+        rows = [
+            {"site": "linkedin", "company": f"Employer {i}", "title": "QA Engineer",
+             "job_url": f"https://www.linkedin.com/jobs/view/{i + 700}", "location": location}
+            for i, location in enumerate(locations)
+        ]
+        with patch.object(discovery, "geocode", return_value=(None, None)):
+            _, after = self.run_feed(lambda **_: SearchResults(rows))
+        observed = [job["company"] for job in after["jobs"] if job["sourceStatus"] == "healthy"]
+        self.assertEqual(observed, ["Employer 2"])
+
     def test_partial_outage_refreshes_observed_job_without_resetting_identity(self):
         def scrape(**kwargs):
             site, = kwargs["site_name"]

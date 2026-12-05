@@ -1,4 +1,8 @@
 import { describe, expect, it } from "vitest";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { archiveClosedJobs } from "./jobArchive.mjs";
 import {
   canonicalizeTechStack,
   canonicalizeUrl,
@@ -118,5 +122,24 @@ describe("job lifecycle", () => {
   it("produces the same hash for repeated stable input", () => {
     const hydrated = [hydrateJob(job(), { now: NOW })];
     expect(datasetHash(hydrated)).toBe(datasetHash(hydrated));
+  });
+
+  it("preserves earlier closures on retry and fails before replacing a malformed archive", () => {
+    const directory = mkdtempSync(join(tmpdir(), "job-archive-"));
+    const path = join(directory, "archive.json");
+    const first = { id: "one", closedAt: NOW };
+    const second = { id: "two", closedAt: "2026-08-15T10:00:00.000Z" };
+    try {
+      archiveClosedJobs([first], NOW, path);
+      archiveClosedJobs([second], second.closedAt, path);
+      archiveClosedJobs([second], second.closedAt, path);
+      expect(JSON.parse(readFileSync(path, "utf8")).jobs).toEqual([second, first]);
+
+      writeFileSync(path, "{");
+      expect(() => archiveClosedJobs([second], second.closedAt, path)).toThrow();
+      expect(readFileSync(path, "utf8")).toBe("{");
+    } finally {
+      rmSync(directory, { recursive: true, force: true });
+    }
   });
 });
