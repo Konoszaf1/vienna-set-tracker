@@ -169,19 +169,36 @@ const CompanyCard = memo(function CompanyCard({
         <div className={styles.salaryCol}>
           {bestRange ? (
             <>
-              <span
-                title={`${bestRange.label}; ${(bestRange.reasons || []).join(", ")}`}
-                className={styles.salaryAmount}
-                data-tier={salaryTier}
-              >
-                €{bestRange.min}–{bestRange.max}k
-              </span>
+              {bestRange.evidence === "advertised-minimum" && bestRange.statedFloor != null ? (
+                <div
+                  className={styles.salaryPair}
+                  title={`${bestRange.label}; ${(bestRange.reasons || []).join(", ")}`}
+                >
+                  <span className={styles.salaryFloor}>Floor €{bestRange.statedFloor}k</span>
+                  <span className={styles.sep} aria-hidden="true">·</span>
+                  <span className={styles.salaryAmount} data-tier={salaryTier}>
+                    Est. €{bestRange.min}–{bestRange.max}k
+                  </span>
+                </div>
+              ) : (
+                <span
+                  title={`${bestRange.label}; ${(bestRange.reasons || []).join(", ")}`}
+                  className={styles.salaryAmount}
+                  data-tier={salaryTier}
+                >
+                  {bestRange.evidence === "advertised-range" ? "" : "Est. "}€{bestRange.min}–{bestRange.max}k
+                </span>
+              )}
               <span className={styles.salarySub}>
-                {bestRange.netEstimate
-                  ? `~€${(bestRange.netEstimate.regularMonthNet / 1000).toFixed(1)}k net ×14`
-                  : `${bestRange.confidence} confidence`}
+                {bestRange.taxExempt
+                  ? "UN tax-exempt · no AT tax"
+                  : bestRange.netEstimate
+                    ? `~€${(bestRange.netEstimate.regularMonthNet / 1000).toFixed(1)}k net ×14`
+                    : `${bestRange.confidence} confidence`}
               </span>
-              <span className={styles.salaryLabel}>{bestRange.label}</span>
+              <span className={styles.salaryLabel}>
+                {bestRange.evidence === "advertised-minimum" ? "Legal floor stated" : bestRange.label}
+              </span>
             </>
           ) : (
             <span className={styles.muted}>—</span>
@@ -266,7 +283,9 @@ const CompanyCard = memo(function CompanyCard({
                     className={styles.roleEstimate}
                     title={`${salary.roles[i].label}; target €${salary.roles[i].target}k`}
                   >
-                    €{salary.roles[i].min}–{salary.roles[i].max}k
+                    {salary.roles[i].evidence === "advertised-minimum" && salary.roles[i].statedFloor != null
+                      ? `Floor €${salary.roles[i].statedFloor}k · Est. €${salary.roles[i].min}–${salary.roles[i].max}k`
+                      : `${salary.roles[i].evidence === "advertised-range" ? "" : "Est. "}€${salary.roles[i].min}–${salary.roles[i].max}k`}
                   </span>
                 )}
               </span>

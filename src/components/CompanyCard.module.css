@@ -19,7 +19,7 @@
 
 .mainGrid {
   display: grid;
-  grid-template-columns: minmax(220px, 1.35fr) minmax(220px, 1.25fr) 150px auto;
+  grid-template-columns: minmax(210px, 1.3fr) minmax(210px, 1.2fr) 196px auto;
   align-items: start;
   gap: 14px;
 }
@@ -217,10 +217,26 @@
   gap: 1px;
 }
 
+.salaryPair {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.salaryFloor {
+  font-family: var(--font-mono, 'DM Mono', monospace);
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted, #a1a1aa);
+}
+
 .salaryAmount {
   font-family: var(--font-mono, 'DM Mono', monospace);
   font-variant-numeric: tabular-nums;
-  font-size: 15px;
+  font-size: 14.5px;
   font-weight: 700;
   line-height: 1.2;
   white-space: nowrap;

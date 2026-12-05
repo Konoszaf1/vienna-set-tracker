@@ -335,11 +335,21 @@ export default function App() {
     const map = {};
     for (const c of entries) {
       const reviewSalaryAnchor = reviewsMap[c.id]?.reportedSalary ?? null;
+      const baseIntel = companyIntel[c.normalizedKey] || null;
+      const userIntel = userCompanyIntel[c.normalizedKey] || null;
+      const mergedIntel = baseIntel || userIntel ? { ...(baseIntel || {}), ...(userIntel || {}) } : null;
+      const companyContext = mergedIntel
+        ? {
+            archetype: mergedIntel.archetype,
+            compTier: mergedIntel.compTier,
+            taxExempt: Boolean(mergedIntel.taxExempt),
+          }
+        : null;
       const estimates = (c.openRoles || []).map(r => {
         const enrichedRole = reviewSalaryAnchor != null && r.reportedSalary == null
           ? { ...r, reportedSalary: reviewSalaryAnchor }
           : r;
-        const range = estimateSalaryRange(enrichedRole);
+        const range = estimateSalaryRange(enrichedRole, companyContext);
         return { id: r.id, url: r.url, title: r.title, ...range, estimate: range.target };
       });
       const bestRange = estimates.length > 0
@@ -348,7 +358,7 @@ export default function App() {
       map[c.id] = { best: bestRange?.target ?? null, bestRange, roles: estimates };
     }
     return map;
-  }, [entries, reviewsMap]);
+  }, [entries, reviewsMap, companyIntel, userCompanyIntel]);
 
   const commuteMap = useMemo(() => {
     const map = {};

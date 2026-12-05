@@ -228,9 +228,13 @@ function CompanyDrawerPanel({
                   <div className={styles.heroCard}>
                     <div className={styles.heroTop}>
                       <div>
-                        <div className={styles.kickerLabel}>{bestRange.label}</div>
+                        <div className={styles.kickerLabel}>
+                          {bestRange.evidence === "advertised-minimum" && bestRange.statedFloor != null
+                            ? `Stated floor €${bestRange.statedFloor}k · Calibrated Vienna estimate`
+                            : bestRange.label}
+                        </div>
                         <div className={styles.heroValue}>
-                          €{bestRange.min}–{bestRange.max}k
+                          {bestRange.evidence === "advertised-range" ? "" : "Est. "}€{bestRange.min}–{bestRange.max}k
                           <span className={styles.heroTarget}>target €{bestRange.target}k</span>
                         </div>
                       </div>
@@ -274,7 +278,14 @@ function CompanyDrawerPanel({
                     </div>
                   </div>
 
-                  {net && (
+                  {bestRange.taxExempt ? (
+                    <div className={styles.heroCard}>
+                      <div className={styles.kickerLabel}>UN / International Organization Tax Status</div>
+                      <p className={styles.disclaimer}>
+                        Exempt from Austrian national income tax and social security deductions. UN P-grade net base + post adjustment is roughly equivalent to a significantly higher Austrian gross salary.
+                      </p>
+                    </div>
+                  ) : net && (
                     <div>
                       <h3 className={styles.sectionHeading}>Austrian 14-payment estimate (2026)</h3>
                       <div className={styles.netGrid}>
@@ -311,7 +322,7 @@ function CompanyDrawerPanel({
                             <span className={styles.factorDelta}>
                               {f.category === "baseline" || f.category === "advertised"
                                 ? `€${f.deltaTarget}k`
-                                : `${f.deltaTarget >= 0 ? "+" : ""}€${f.deltaTarget}k`}
+                                : `${f.deltaTarget >= 0 ? "+€" : "-€"}${Math.abs(f.deltaTarget)}k`}
                             </span>
                           </div>
                         ))}

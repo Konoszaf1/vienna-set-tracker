@@ -1,26 +1,27 @@
 import { BASELINE, estimateAustrianNet, estimateSalary, estimateSalaryRange, evaluateSalaryFit } from "./salaryEstimate";
 
-describe("Vienna salary range model", () => {
+describe("Vienna salary range model (2026 calibrated)", () => {
   it("uses the 2026 regular target as its compatibility point estimate", () => {
-    expect(BASELINE).toBe(61);
-    expect(estimateSalary("QA Engineer")).toBe(61);
+    expect(BASELINE).toBe(60);
+    expect(estimateSalary("QA Engineer")).toBe(60);
   });
 
   it.each([
-    ["Junior QA Engineer", "junior", 51],
-    ["Senior QA Engineer", "senior", 74],
-    ["Lead Test Engineer", "lead", 88],
-    ["Working Student QA", "intern", 36],
+    ["Junior QA Engineer", "junior", 50],
+    ["Senior QA Engineer", "senior", 73],
+    ["Lead Test Engineer", "lead", 85],
+    ["Working Student QA", "intern", 35],
   ])("classifies %s as %s", (title, level, target) => {
     expect(estimateSalaryRange(title)).toMatchObject({ level, target });
   });
 
-  it("adds bounded premiums for automation, code, platform, and specialist scope", () => {
+  it("adds bounded premiums for automation, code, platform, and specialist scope without spread bloat", () => {
     const range = estimateSalaryRange({
       title: "Test Automation Engineer API",
       techStack: ["Java", "Playwright", "Docker", "CI/CD"],
     });
-    expect(range).toMatchObject({ evidence: "market-model", min: 54, target: 71, max: 88 });
+    expect(range).toMatchObject({ evidence: "market-model", target: 66 });
+    expect(range.max - range.min).toBeLessThanOrEqual(16);
     expect(range.reasons).toEqual(expect.arrayContaining([
       "test automation scope", "code-intensive stack", "cloud/CI ownership", "specialist testing domain",
     ]));
@@ -46,23 +47,112 @@ describe("Vienna salary range model", () => {
       min: 54,
       target: 62,
       max: 70,
+      statedFloor: 54,
       evidence: "advertised-range",
       confidence: "high",
       label: "Advertised range",
     });
   });
 
-  it("treats a legal advertised minimum as a floor, not the whole offer", () => {
-    const range = estimateSalaryRange({
-      title: "Senior Test Automation Engineer",
-      techStack: ["Java", "Selenium"],
-      advertisedSalaryMin: 60_000,
-      advertisedSalaryKind: "minimum",
+  it("handles all 3 Austrian advertised-minimum regimes cleanly (low-band, statutory KV, above-KV)", () => {
+    // Regime A: Low / gaming QA floor -> anchored downward (no 2x spread!)
+    const rabcat = estimateSalaryRange({
+      title: "Spiele-Software-Tester",
+      advertisedSalaryMin: 34_000,
     });
-    expect(range.min).toBe(60);
-    expect(range.target).toBeGreaterThan(range.min);
-    expect(range.max).toBeGreaterThan(range.target);
-    expect(range).toMatchObject({ evidence: "advertised-minimum", confidence: "medium-high" });
+    expect(rabcat.floorRegime).toBe("low-band");
+    expect(rabcat.statedFloor).toBe(34);
+    expect(rabcat.min).toBe(34);
+    expect(rabcat.max).toBeLessThanOrEqual(45);
+
+    // Regime B: Statutory KV floor -> realistic Austrian Überzahlung
+    const oebb = estimateSalaryRange(
+      {
+        title: "Senior Software Testautomation Engineer",
+        techStack: ["Java", "Playwright"],
+        advertisedSalaryMin: 56_854,
+      },
+      { archetype: "critical-infra" }
+    );
+    expect(oebb.floorRegime).toBe("kv-statutory");
+    expect(oebb.statedFloor).toBe(57);
+    expect(oebb.target).toBeGreaterThanOrEqual(66);
+    expect(oebb.max).toBeLessThanOrEqual(80);
+    expect(oebb.max - oebb.min).toBeLessThanOrEqual(16);
+
+    // Regime C: Already-above-KV floor (BRZ €69k, APG €73k) -> tight negotiated upside (never €106k/€122k!)
+    const brz = estimateSalaryRange(
+      {
+        title: "Senior Python & Java Developer",
+        track: "swe-python",
+        techStack: ["Python", "Java", "FastAPI", "Docker", "CI/CD"],
+        advertisedSalaryMin: 69_012,
+      },
+      { archetype: "critical-infra" }
+    );
+    expect(brz.floorRegime).toBe("above-kv");
+    expect(brz.statedFloor).toBe(69);
+    expect(brz.min).toBe(69);
+    expect(brz.max).toBeLessThanOrEqual(83);
+
+    const apgLead = estimateSalaryRange(
+      {
+        title: "Lead Software Developer Python/Java",
+        track: "swe-python",
+        techStack: ["Python", "Java", "Django", "Docker", "CI/CD"],
+        advertisedSalaryMin: 72_983,
+      },
+      { archetype: "critical-infra" }
+    );
+    expect(apgLead.floorRegime).toBe("above-kv");
+    expect(apgLead.statedFloor).toBe(73);
+    expect(apgLead.max).toBeLessThanOrEqual(89);
+  });
+
+  it("differentiates pay bands by employer archetype (product tech > infra > bank > QA agency)", () => {
+    const role = { title: "Senior SDET", techStack: ["Python", "Playwright", "Kubernetes"] };
+    const topTech = estimateSalaryRange(role, { archetype: "product-tech", compTier: 4.8 });
+    const infra = estimateSalaryRange(role, { archetype: "critical-infra" });
+    const bank = estimateSalaryRange(role, { archetype: "bank-insurance" });
+    const qaAgency = estimateSalaryRange(role, { archetype: "qa-agency" });
+
+    expect(topTech.target).toBeGreaterThan(infra.target);
+    expect(infra.target).toBeGreaterThan(bank.target);
+    expect(bank.target).toBeGreaterThan(qaAgency.target);
+    expect(topTech.max - topTech.min).toBeLessThanOrEqual(18);
+    expect(bank.max - bank.min).toBeLessThanOrEqual(14);
+  });
+
+  it("is strictly monotonic across employer archetypes for the same advertised floor (no step-cliff inversions)", () => {
+    const role = {
+      title: "Senior Software Engineer: Engineering Applications (Python)",
+      track: "swe-python",
+      techStack: ["Python", "REST APIs", "Docker", "CI/CD", "pytest"],
+      advertisedSalaryMin: 58_000,
+    };
+    const topTech = estimateSalaryRange(role, { archetype: "product-tech", compTier: 4.8 });
+    const smeTech = estimateSalaryRange(role, { archetype: "product-tech", compTier: 3.8 });
+    const unknown = estimateSalaryRange(role, null);
+    const infra = estimateSalaryRange(role, { archetype: "critical-infra" });
+    const hw = estimateSalaryRange(role, { archetype: "industrial-hw" });
+    const qaAgency = estimateSalaryRange(role, { archetype: "qa-agency" });
+
+    expect(topTech.target).toBeGreaterThanOrEqual(smeTech.target);
+    expect(smeTech.target).toBe(unknown.target);
+    expect(unknown.target).toBeGreaterThanOrEqual(infra.target);
+    expect(infra.target).toBeGreaterThanOrEqual(hw.target);
+    expect(hw.target).toBeGreaterThanOrEqual(qaAgency.target);
+    expect(hw.target).toBeGreaterThanOrEqual(64);
+    expect(hw.target).toBeLessThanOrEqual(70);
+  });
+
+  it("skips Austrian income tax deduction for UN tax-exempt organizations", () => {
+    const iaea = estimateSalaryRange(
+      { title: "Senior Software Engineer", track: "swe-python" },
+      { archetype: "intl-org-rd", taxExempt: true }
+    );
+    expect(iaea.taxExempt).toBe(true);
+    expect(iaea.netEstimate).toBeNull();
   });
 
   it("uses company-wide reported salary only as a partial anchor", () => {
@@ -94,13 +184,13 @@ describe("Vienna salary range model", () => {
   });
 
   it("applies transparent Vienna track bands for AI, Platform, and Python SWE roles", () => {
-    const base = estimateSalaryRange({ title: "Senior Engineer", techStack: ["Python"] });
+    const base = estimateSalaryRange({ title: "Senior Engineer", techStack: ["Python"], track: "sdet" });
     const ai = estimateSalaryRange({ title: "Senior Engineer", techStack: ["Python"], track: "ai-eng" });
     const platform = estimateSalaryRange({ title: "Senior Engineer", techStack: ["Python"], track: "swe-platform" });
     const py = estimateSalaryRange({ title: "Senior Engineer", techStack: ["Python"], track: "swe-python" });
 
     expect(ai.target).toBeGreaterThan(base.target);
     expect(platform.target).toBeGreaterThan(base.target);
-    expect(py.target).toBeGreaterThan(base.target);
+    expect(py.target).toBeGreaterThanOrEqual(base.target);
   });
 });

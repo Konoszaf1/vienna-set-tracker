@@ -420,7 +420,7 @@
 
 .listHeader {
   display: grid;
-  grid-template-columns: minmax(220px, 1.35fr) minmax(220px, 1.25fr) 150px 218px;
+  grid-template-columns: minmax(210px, 1.3fr) minmax(210px, 1.2fr) 196px 218px;
   gap: 14px;
   padding: 9px 16px;
   border-bottom: 1px solid var(--border-default, #26262e);
