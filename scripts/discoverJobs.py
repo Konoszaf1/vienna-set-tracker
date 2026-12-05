@@ -471,7 +471,7 @@ def main():
                 continue
 
             # Must be in Vienna
-            if not re.search(r"vienna|wien", location, re.IGNORECASE):
+            if not re.search(r"(?:^|,)\s*(?:1\d{3}\s+)?(?:vienna|wien)\s*(?:,|$)", location, re.IGNORECASE):
                 continue
 
             # Three-stage title filter (mirrors jobValidator.mjs)

@@ -12,6 +12,7 @@ import { readFileSync, existsSync } from "fs";
 import { fileURLToPath } from "url";
 import { chromium } from "@playwright/test";
 import { writeJsonAtomic } from "./atomicJson.mjs";
+import { archiveClosedJobs } from "./jobArchive.mjs";
 import { datasetHash, hydrateJob } from "./jobLifecycle.mjs";
 
 const USER_AGENT =
@@ -35,8 +36,8 @@ export async function checkJob(job, browser) {
         redirect: "follow",
       });
 
-      if (res.status === 404) {
-        return { status: "dead", reason: `HTTP 404` };
+      if (res.status === 404 || res.status === 410) {
+        return { status: "dead", reason: `HTTP ${res.status}` };
       }
 
       if (res.status < 400) {
@@ -82,10 +83,13 @@ export async function checkJob(job, browser) {
     page = await context.newPage();
 
     const response = await page.goto(job.url, { waitUntil: "domcontentloaded", timeout: TIMEOUT_MS });
-    const status = response ? response.status() : 200;
-
-    if (status === 404) {
-      return { status: "dead", reason: "HTTP 404 via Playwright" };
+    if (!response) return { status: "error", reason: "No HTTP response via Playwright" };
+    const status = response.status();
+    if (status === 404 || status === 410) {
+      return { status: "dead", reason: `HTTP ${status} via Playwright` };
+    }
+    if (status >= 400) {
+      return { status: "error", reason: `HTTP ${status} via Playwright` };
     }
 
     // Use textContent('body') to get visible text only, avoiding
@@ -137,7 +141,6 @@ export async function checkJob(job, browser) {
 
 async function main() {
   const path = "public/jobs.json";
-  const archivePath = "public/job-archive.json";
 
   if (!existsSync(path)) {
     console.log("No public/jobs.json found, nothing to verify.");
@@ -254,23 +257,8 @@ async function main() {
       errors: errored.length,
     },
   };
+  archiveClosedJobs(dead, checkedAt);
   writeJsonAtomic(path, data);
-
-  if (dead.length > 0) {
-    let archive = { jobs: [] };
-    if (existsSync(archivePath)) {
-      try {
-        archive = JSON.parse(readFileSync(archivePath, "utf-8"));
-      } catch {
-        // A malformed archive should not block verification of the live feed.
-      }
-    }
-    const byId = new Map((archive.jobs || []).map(job => [job.id || job.url, job]));
-    for (const job of dead) byId.set(job.id || job.url, job);
-    archive.jobs = [...byId.values()].sort((a, b) => String(b.closedAt).localeCompare(String(a.closedAt)));
-    archive.lastUpdated = checkedAt;
-    writeJsonAtomic(archivePath, archive);
-  }
 
   if (dead.length > 0) {
     console.log(`Updated ${path} (removed ${dead.length} dead listings)`);

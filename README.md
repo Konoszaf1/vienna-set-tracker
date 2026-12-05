@@ -14,6 +14,8 @@ Feed updates are reconciled instead of replaced wholesale. Listings receive stab
 
 ## Quick start
 
+Use Node.js 20.19+ on the 20.x line, 22.13+ on the 22.x line, or 24+. CI uses Node 20.
+
 ```bash
 git clone https://github.com/Konoszaf1/vienna-set-tracker.git
 cd vienna-set-tracker
@@ -29,7 +31,7 @@ The map uses OpenStreetMap tiles when no CARTO key is configured. To use the
 original CARTO Voyager style, request a free key for `konoszaf1.github.io` at
 [CARTO](https://carto.com/basemaps/apikey/). For local development, add
 `VITE_CARTO_API_KEY=your-key` to `.env.local`. For GitHub Pages, set the repository
-Actions secret `CARTO_API_KEY` and rebuild; both deployment workflows pass it to
+Actions secret `CARTO_API_KEY` and rebuild. The shared Pages workflow passes it to
 Vite. This is a browser tile key and will be visible in the built app and tile
 requests. CARTO now watermarks tiles requested without a valid key.
 
@@ -38,6 +40,11 @@ the [tile usage policy](https://operations.osmfoundation.org/policies/tiles/).
 Leaflet styles are bundled with the app so map layout does not depend on a CSS CDN.
 
 ## Discovery failures
+
+After the daily refresh commits the validated feed, the Pages workflow builds that
+commit and uploads the site. If Pages fails, the deployment retries the same
+artifact once after 30 seconds. A failed deployment job can be rerun independently
+of discovery while the artifact is retained.
 
 JobSpy boards are queried separately so a Google rate limit cannot discard
 LinkedIn or Indeed results. After two consecutive exceptions, the remaining
@@ -125,7 +132,7 @@ npm run test:coverage # unit + coverage report
 npm run e2e           # Playwright across 5 browser targets
 ```
 
-**Unit tests** (305 JavaScript tests across 30 files plus 9 Python tests) cover utilities, components, posting-date and salary extraction, lifecycle/reconciliation logic, source failure isolation, map provider configuration, feed validation, and the JSON schema contract. All tests use deterministic fixtures — no live network calls.
+**JavaScript and Python unit tests** cover utilities, components, posting-date and salary extraction, lifecycle/reconciliation logic, source failure isolation, map provider configuration, feed validation, and the JSON schema contract. They use deterministic fixtures.
 
 **E2E tests** (28 scenarios across 5 browser targets = 140 tests) run against a production build with fixture data, covering search/language/salary/recency filters, settings and URL persistence, network recovery, external link safety, WCAG AA contrast/accessibility, and keyboard navigation.
 
@@ -133,7 +140,7 @@ npm run e2e           # Playwright across 5 browser targets
 
 ## Tech stack
 
-React 18, Vite 5, Leaflet 1.9 with MarkerCluster, CSS Modules, Vitest + React Testing Library, Playwright, ESLint.
+React 18, Vite 7, Leaflet 1.9 with MarkerCluster, CSS Modules, Vitest + React Testing Library, Playwright, ESLint.
 
 ## License
 

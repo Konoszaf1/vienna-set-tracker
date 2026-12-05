@@ -23,6 +23,7 @@ import { existsSync, readFileSync } from "fs";
 import { parse } from "node-html-parser";
 import { fileURLToPath } from "url";
 import { writeJsonAtomic } from "./atomicJson.mjs";
+import { archiveClosedJobs } from "./jobArchive.mjs";
 import { datasetHash, hydrateJob, reconcileJobs } from "./jobLifecycle.mjs";
 import { extractJobPostingMetadata, extractSalaryFromText, normalizePublishedAt } from "./jobMetadata.mjs";
 import { validateJob } from "./jobValidator.mjs";
@@ -674,16 +675,8 @@ async function geocodeJobs(jobs, cachePath) {
 async function main() {
   const startedAt = new Date().toISOString();
   const path = "public/jobs.json";
-  let previousData = { jobs: [] };
-  if (existsSync(path)) {
-    try {
-      previousData = JSON.parse(readFileSync(path, "utf-8"));
-    } catch {
-      // Continue with an empty snapshot; validation prevents publishing bad output.
-    }
-  }
-
-  const previousJobs = Array.isArray(previousData.jobs) ? previousData.jobs : [];
+  const previousData = existsSync(path) ? JSON.parse(readFileSync(path, "utf8")) : { jobs: [] };
+  const { jobs: previousJobs, lastFullySuccessfulAt = previousData.lastUpdated || null } = previousData;
   const previousScraperJobs = previousJobs.filter(j => !String(j.source || "").startsWith("jobspy-"));
   const previousJobSpyJobs = previousJobs
     .filter(j => String(j.source || "").startsWith("jobspy-"))
@@ -859,9 +852,8 @@ async function main() {
     ...previousData,
     lastUpdated: startedAt,
     contentUpdatedAt: startedAt,
-    lastFullySuccessfulAt: fullySuccessful
-      ? startedAt
-      : (previousData.lastFullySuccessfulAt || previousData.lastUpdated || null),
+    // JobSpy records the new success time once both discovery stages have finished.
+    lastFullySuccessfulAt,
     partial: !fullySuccessful,
     count: jobs.length,
     jobs,
@@ -896,6 +888,7 @@ async function main() {
     datasetHash: datasetHash(jobs),
   };
 
+  archiveClosedJobs(lifecycle.closed, startedAt);
   writeJsonAtomic(path, result);
   console.log(`Wrote ${jobs.length} reconciled jobs to ${path}`);
 }
