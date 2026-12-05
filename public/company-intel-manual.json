@@ -1,0 +1,16 @@
+{
+  "_meta": "Minimal personal-facts overlay merged over auto-generated public/company-intel-auto.json. Contains only non-derivable career history (current/alumni) and special tax-exempt comp rules.",
+  "dinape solutions": {
+    "relationship": "current",
+    "summary": "Current employer (payments orchestration platform)"
+  },
+  "hitachi rail": {
+    "relationship": "alumni"
+  },
+  "robert bosch": {
+    "relationship": "alumni"
+  },
+  "international atomic energy agency": {
+    "taxExempt": true
+  }
+}

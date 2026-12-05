@@ -26,7 +26,8 @@ import { writeJsonAtomic } from "./atomicJson.mjs";
 import { archiveClosedJobs } from "./jobArchive.mjs";
 import { datasetHash, hydrateJob, reconcileJobs } from "./jobLifecycle.mjs";
 import { extractJobPostingMetadata, extractSalaryFromText, normalizePublishedAt } from "./jobMetadata.mjs";
-import { validateJob } from "./jobValidator.mjs";
+import { classifyJob } from "./jobValidator.mjs";
+import { extractRoleSignals } from "./roleSignals.mjs";
 
 const USER_AGENT =
   "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 " +
@@ -39,6 +40,11 @@ const KARRIERE_SEARCHES = [
   { slug: "software-tester/in-wien", label: "Software Tester Wien" },
   { slug: "testautomatisierung/in-wien", label: "Testautomatisierung Wien" },
   { slug: "quality-assurance/in-wien", label: "Quality Assurance Wien" },
+  { slug: "ai-engineer/in-wien", label: "AI Engineer Wien", optional: true },
+  { slug: "mlops/in-wien", label: "MLOps Wien", optional: true },
+  { slug: "python-developer/in-wien", label: "Python Developer Wien", optional: true },
+  { slug: "platform-engineer/in-wien", label: "Platform Engineer Wien", optional: true },
+  { slug: "site-reliability-engineer/in-wien", label: "SRE Wien", optional: true },
 ];
 
 const KUNUNU_SEARCHES = [
@@ -48,6 +54,9 @@ const KUNUNU_SEARCHES = [
   { q: "Testautomatisierung", label: "kununu: Testautomatisierung", optional: true },
   { q: "quality assurance", label: "kununu: Quality Assurance", optional: true },
   { q: "software tester", label: "kununu: Software Tester", optional: true },
+  { q: "AI engineer", label: "kununu: AI Engineer", optional: true },
+  { q: "Python developer", label: "kununu: Python Developer", optional: true },
+  { q: "Platform engineer", label: "kununu: Platform Engineer", optional: true },
 ];
 
 const KUNUNU_PAGES_PER_SEARCH = 3; // 30 results/page, most Vienna hits are on early pages
@@ -58,6 +67,11 @@ const DEVJOBS_SEARCHES = [
   { slug: "software-tester", label: "devjobs.at: Software Tester Wien", optional: true },
   { slug: "test-automation-engineer", label: "devjobs.at: Test Automation Engineer Wien", optional: true },
   { slug: "test-automation-developer", label: "devjobs.at: Test Automation Developer Wien", optional: true },
+  { slug: "ai-engineer", label: "devjobs.at: AI Engineer Wien", optional: true },
+  { slug: "python-developer", label: "devjobs.at: Python Developer Wien", optional: true },
+  { slug: "backend-developer", label: "devjobs.at: Backend Developer Wien", optional: true },
+  { slug: "platform-engineer", label: "devjobs.at: Platform Engineer Wien", optional: true },
+  { slug: "devops-sre", label: "devjobs.at: DevOps/SRE Wien", optional: true },
 ];
 
 const DEVJOBS_BASE_URL = "https://devjobs.at";
@@ -485,9 +499,22 @@ const TECH_TERMS = [
   { name: "Node.js", re: /\bNode\.?js\b/i },
   { name: "Spring", re: /\bSpring\s*Boot\b|\bSpring\s+Framework\b/i },
   { name: "Next.js", re: /\bNext\.?js\b/i },
-  // DevOps / CI
+  // AI / LLM & Evaluation
+  { name: "LLM", re: /\bLLMs?\b/ },
+  { name: "RAG", re: /\bRAG\b/ },
+  { name: "RAGAS", re: /\bRAGAS\b/i },
+  { name: "MCP", re: /\bMCP\b|\bModel\s+Context\s+Protocol\b/i },
+  { name: "DeepEval", re: /\bDeepEval\b/i },
+  { name: "LangChain", re: /\bLangChain\b/i },
+  { name: "LangGraph", re: /\bLangGraph\b/i },
+  { name: "AI Agents", re: /\b(?:AI|LLM)\s+Agents?\b|\bAgentic\b/i },
+  { name: "PyTorch", re: /\bPyTorch\b/i },
+  { name: "FastAPI", re: /\bFastAPI\b/i },
+  { name: "Django", re: /\bDjango\b/i },
+  // DevOps / Platform / Observability
   { name: "Docker", re: /\bDocker\b/i },
-  { name: "Kubernetes", re: /\bKubernetes\b/i },
+  { name: "Kubernetes", re: /\bKubernetes\b|\bk8s\b/i },
+  { name: "Helm", re: /\bHelm\b/i },
   { name: "CI/CD", re: /\bCI\/?CD\b/ },
   { name: "Jenkins", re: /\bJenkins\b/i },
   { name: "Azure DevOps", re: /\bAzure\s+DevOps\b/i },
@@ -495,6 +522,14 @@ const TECH_TERMS = [
   { name: "GitHub Actions", re: /\bGitHub\s+Actions\b/i },
   { name: "Terraform", re: /\bTerraform\b/i },
   { name: "AWS", re: /\bAWS\b/ },
+  { name: "Prometheus", re: /\bPrometheus\b/i },
+  { name: "OpenTelemetry", re: /\bOpenTelemetry\b/i },
+  { name: "Redis", re: /\bRedis\b/i },
+  { name: "Microservices", re: /\bMicroservices\b/i },
+  { name: "C++", re: /\bC\+\+/ },
+  { name: "Groovy", re: /\bGroovy\b/i },
+  { name: "ISO 26262", re: /\bISO\s*26262\b/i },
+  { name: "EN 50128", re: /\bEN\s*50128\b/i },
   // Tools
   { name: "Jira", re: /\bJira\b/i },
   { name: "Confluence", re: /\bConfluence\b/i },
@@ -709,9 +744,9 @@ async function main() {
     if (complete) completedSources.add(label);
 
     for (const job of result.jobs) {
-      const validation = validateJob(job);
+      const validation = classifyJob(job);
       if (validation.valid) {
-        candidates.push(job);
+        candidates.push({ ...job, track: validation.track });
         accepted++;
       } else {
         rejected++;
@@ -802,6 +837,7 @@ async function main() {
         }
         job.techStack = extractTechStack(html);
         job.langReq = extractLangReq(html);
+        job.roleSignals = extractRoleSignals(html);
       } else {
         job.address = null;
         job.city = null;

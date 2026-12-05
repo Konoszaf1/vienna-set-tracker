@@ -8,7 +8,7 @@
     "lat": null,
     "lng": null,
     "address": null,
-    "lastTried": "2026-12-05T16:16:46.895Z"
+    "lastTried": "2026-12-05T22:37:00.271Z"
   },
   "michael page international austria gmbh": {
     "lat": 48.2251975,
@@ -1191,7 +1191,7 @@
     "lat": null,
     "lng": null,
     "address": null,
-    "lastTried": "2026-12-05T16:16:46.895Z"
+    "lastTried": "2026-12-05T22:37:00.271Z"
   },
   "genetec": {
     "lat": 48.2120772,
@@ -1202,7 +1202,7 @@
     "lat": null,
     "lng": null,
     "address": null,
-    "lastTried": "2026-12-05T16:16:56.908Z"
+    "lastTried": "2026-12-05T22:37:18.120Z"
   },
   "bd": {
     "lat": 48.2130534,
@@ -1429,5 +1429,155 @@
     "lng": null,
     "address": null,
     "lastTried": "2026-12-03T08:53:01.942Z"
+  },
+  "acp": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:36:44.431Z"
+  },
+  "acp gruppe": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:36:44.431Z"
+  },
+  "apg austrian power grid": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:36:51.183Z"
+  },
+  "apg - austrian power grid ag": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:36:51.183Z"
+  },
+  "bloch3 projektentwicklung": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:37:07.805Z"
+  },
+  "bloch3 projektentwicklung gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:37:07.805Z"
+  },
+  "erste bank": {
+    "lat": 48.1986724,
+    "lng": 16.3513178,
+    "address": "Kollergerngasse, 1060, Mariahilf"
+  },
+  "fivesquare": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:37:26.356Z"
+  },
+  "fivesquare gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:37:26.356Z"
+  },
+  "hdi versicherung": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:37:33.454Z"
+  },
+  "hdi versicherung ag": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:37:33.454Z"
+  },
+  "helvetia versicherungen": {
+    "lat": 48.2100072,
+    "lng": 16.3697034,
+    "address": "Wien"
+  },
+  "helvetia versicherungen ag": {
+    "lat": 48.2100072,
+    "lng": 16.3697034,
+    "address": "Wien"
+  },
+  "iw": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:37:36.231Z"
+  },
+  "iw group gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:37:36.231Z"
+  },
+  "mp corporate finance": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:37:42.643Z"
+  },
+  "mp corporate finance gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:37:42.643Z"
+  },
+  "österreichische glasfaser infrastrukturgesellschaft": {
+    "lat": 48.205376,
+    "lng": 16.3652818,
+    "address": "Heldenplatz, 1010, Innere Stadt"
+  },
+  "österreichische glasfaser-infrastrukturgesellschaft": {
+    "lat": 48.205376,
+    "lng": 16.3652818,
+    "address": "Heldenplatz, 1010, Innere Stadt"
+  },
+  "österreichische lotterien": {
+    "lat": 48.205376,
+    "lng": 16.3652818,
+    "address": "Heldenplatz, 1010, Innere Stadt"
+  },
+  "porr": {
+    "lat": 48.2273756,
+    "lng": 16.5107786,
+    "address": "Sonnenallee, 122, 1220, Katastralgemeinde Aspern"
+  },
+  "porr group": {
+    "lat": 48.2273756,
+    "lng": 16.5107786,
+    "address": "Sonnenallee, 122, 1220, Katastralgemeinde Aspern"
+  },
+  "techsearch": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-05T22:38:05.234Z"
+  },
+  "volksbank wien": {
+    "lat": 48.2007036,
+    "lng": 16.3581455,
+    "address": "1070, Katastralgemeinde Mariahilf"
+  },
+  "volksbank wien ag": {
+    "lat": 48.2007036,
+    "lng": 16.3581455,
+    "address": "1070, Katastralgemeinde Mariahilf"
+  },
+  "weblyzard technology": {
+    "lat": 48.2218063,
+    "lng": 16.3593063,
+    "address": "Alsergrund, 1090 Wien"
+  },
+  "weblyzard technology gmbh": {
+    "lat": 48.2218063,
+    "lng": 16.3593063,
+    "address": "Alsergrund, 1090 Wien"
   }
 }

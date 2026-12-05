@@ -1,9 +1,9 @@
 import { useId, useMemo, useState } from "react";
 import styles from "./Charts.module.css";
 
-const PAD = { top: 16, right: 16, bottom: 28, left: 36 };
-const VB_W = 600;
-const VB_H = 220;
+const PAD = { top: 16, right: 20, bottom: 28, left: 40 };
+const VB_W = 920;
+const VB_H = 230;
 
 /**
  * Minimal SVG line chart.

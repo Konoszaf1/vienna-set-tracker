@@ -1,37 +1,54 @@
 {
   "primarySkills": [
-    "Playwright",
-    "TypeScript",
-    "JavaScript",
     "Python",
+    "Java",
+    "Playwright",
+    "Kubernetes",
+    "Docker",
+    "Helm",
+    "Django",
+    "PostgreSQL",
     "CI/CD",
-    "Selenium",
-    "Cypress",
     "REST APIs",
-    "Git",
-    "Jira"
+    "pytest",
+    "JUnit",
+    "RAG",
+    "RAGAS",
+    "MCP",
+    "DeepEval"
   ],
   "secondarySkills": [
-    "Java",
-    "C#",
-    "Docker",
-    "Kubernetes",
+    "Groovy",
+    "C",
+    "C++",
+    "Selenium",
+    "Cucumber",
+    "BDD",
+    "JMeter",
+    "Grafana",
+    "k6",
     "Jenkins",
-    "Azure DevOps",
-    "Postman",
-    "SQL",
-    "Agile",
-    "BDD"
+    "GitHub Actions",
+    "Maven",
+    "TestRail",
+    "Jira",
+    "Confluence",
+    "Microservices"
   ],
   "domainExperience": [
-    "FinTech",
-    "SaaS",
-    "E-Commerce"
+    "Payments & FinTech",
+    "AI / RAG & Agentic Tooling",
+    "Safety-Critical Rail (CENELEC EN 50128)",
+    "Automotive ECUs (ISO 26262)"
   ],
-  "certifications": [],
-  "education": "bachelors",
+  "certifications": [
+    "ISTQB CTFLv4",
+    "ISTQB CT-AI"
+  ],
+  "education": "B.Sc. Electrical Engineering & Information Technology (TU Wien)",
   "languages": {
     "English": "fluent",
-    "German": "none"
+    "German": "proficient",
+    "Greek": "native"
   }
 }

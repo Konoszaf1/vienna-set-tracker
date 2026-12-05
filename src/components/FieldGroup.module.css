@@ -1,14 +1,13 @@
 .group {
-  margin-bottom: 16px;
+  display: block;
+  margin-bottom: 14px;
 }
 
 .label {
   display: block;
-  color: #a1a1aa;
+  color: var(--text-muted, #a1a1aa);
   font-size: 12px;
   font-weight: 600;
   margin-bottom: 6px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  font-family: 'DM Sans', sans-serif;
+  font-family: var(--font-sans, 'DM Sans', sans-serif);
 }

@@ -1,12 +1,16 @@
 import { useEffect, useRef, useState } from "react";
 import Modal from "./Modal";
 import FieldGroup from "./FieldGroup";
+import { EVAL_PRESETS, WEIGHT_LABELS, normalizeEvalWeights } from "../utils/careerValueModel";
 import styles from './SettingsModal.module.css';
 
 const GERMAN_LEVELS = ["none", "basic", "conversational", "fluent"];
 
 export default function SettingsModal({ open, onClose, profile, defaultProfile, onSave }) {
   const [form, setForm] = useState(() => ({ ...profile }));
+  const [skillsText, setSkillsText] = useState(() =>
+    Array.isArray(profile?.targetSkills) ? profile.targetSkills.join(", ") : ""
+  );
   const [lookupStatus, setLookupStatus] = useState(null); // null | "loading" | "ok" | "error"
   const lookupControllerRef = useRef(null);
 
@@ -16,19 +20,44 @@ export default function SettingsModal({ open, onClose, profile, defaultProfile, 
       return;
     }
     setForm(JSON.parse(JSON.stringify(profile)));
+    setSkillsText(Array.isArray(profile?.targetSkills) ? profile.targetSkills.join(", ") : "");
     setLookupStatus(null);
   }, [open, profile]);
 
   const update = (k, v) => setForm(p => ({ ...p, [k]: v }));
   const updateHome = (k, v) => setForm(p => ({ ...p, home: { ...p.home, [k]: v } }));
+  const currentWeights = normalizeEvalWeights(form.evalWeights);
+
+  const applyPreset = (presetId) => {
+    const preset = EVAL_PRESETS[presetId];
+    if (!preset) return;
+    setForm(p => ({ ...p, evalPreset: presetId, evalWeights: { ...preset.weights } }));
+  };
+
+  const updateWeight = (key, value) => {
+    const num = Math.max(0, Math.min(60, parseInt(value, 10) || 0));
+    setForm(p => ({
+      ...p,
+      evalPreset: "custom",
+      evalWeights: { ...currentWeights, [key]: num },
+    }));
+  };
 
   const handleSave = () => {
-    onSave(form);
+    const parsedSkills = skillsText
+      .split(",")
+      .map(s => s.trim())
+      .filter(Boolean);
+    onSave({
+      ...form,
+      targetSkills: parsedSkills.length > 0 ? parsedSkills : undefined,
+    });
     onClose();
   };
 
   const handleLoadSample = () => {
     setForm({ ...defaultProfile });
+    setSkillsText(Array.isArray(defaultProfile?.targetSkills) ? defaultProfile.targetSkills.join(", ") : "");
   };
 
   const handleLookupAddress = async () => {
@@ -39,7 +68,6 @@ export default function SettingsModal({ open, onClose, profile, defaultProfile, 
     setLookupStatus("loading");
     try {
       const q = encodeURIComponent(`${addr}, Vienna, Austria`);
-      // Nominatim rate limits apply — see https://operations.osmfoundation.org/policies/nominatim/
       const url = `https://nominatim.openstreetmap.org/search?q=${q}&format=json&limit=1&addressdetails=1`;
       const signal = typeof AbortSignal.any === "function"
         ? AbortSignal.any([lookupControllerRef.current.signal, AbortSignal.timeout(8000)])
@@ -81,11 +109,81 @@ export default function SettingsModal({ open, onClose, profile, defaultProfile, 
             max="200"
             className={styles.input}
             value={form.salaryFloor ?? ""}
-            onChange={e => update("salaryFloor", parseInt(e.target.value) || 0)}
+            onChange={e => update("salaryFloor", parseInt(e.target.value, 10) || 0)}
           />
         </FieldGroup>
       </div>
-      <div className={styles.preferenceHint}>Saving applies these preferences to the vacancy finder.</div>
+
+      <div className={styles.grid2}>
+        <FieldGroup label="Target Salary Goal (€k)">
+          <input
+            type="number"
+            min="0"
+            max="200"
+            className={styles.input}
+            value={form.salaryTarget ?? ""}
+            onChange={e => update("salaryTarget", parseInt(e.target.value, 10) || 0)}
+          />
+        </FieldGroup>
+        <FieldGroup label="Max Commute Distance (km)">
+          <input
+            type="number"
+            min="1"
+            max="60"
+            className={styles.input}
+            value={form.maxCommuteKm ?? 15}
+            onChange={e => update("maxCommuteKm", parseInt(e.target.value, 10) || 15)}
+          />
+        </FieldGroup>
+      </div>
+
+      <FieldGroup label="Priority Tech Skills (for Match Score)">
+        <input
+          type="text"
+          className={styles.input}
+          value={skillsText}
+          onChange={e => setSkillsText(e.target.value)}
+          placeholder="e.g. Playwright, TypeScript, Python, CI/CD, Docker"
+        />
+      </FieldGroup>
+
+      <div className={styles.preferenceHint}>Saving updates your vacancy filters, commute rings, and Move Score weights.</div>
+
+      <div className={styles.sectionHeader}>Career Move Model Weights</div>
+      <div className={styles.presetRow} role="group" aria-label="Evaluation weight presets">
+        {Object.values(EVAL_PRESETS).map(p => (
+          <button
+            key={p.id}
+            type="button"
+            onClick={() => applyPreset(p.id)}
+            aria-pressed={(form.evalPreset || "balanced") === p.id}
+            className={`${styles.presetBtn} ${(form.evalPreset || "balanced") === p.id ? styles.presetBtnActive : ""}`}
+            title={p.description}
+          >
+            {p.label}
+          </button>
+        ))}
+      </div>
+      <div className={styles.weightsGrid}>
+        {Object.entries(WEIGHT_LABELS).map(([key, label]) => (
+          <label key={key} className={styles.weightRow}>
+            <span className={styles.weightMeta}>
+              <span>{label}</span>
+              <span className={styles.weightVal}>{currentWeights[key]}%</span>
+            </span>
+            <input
+              type="range"
+              min="0"
+              max="50"
+              step="1"
+              value={form.evalWeights?.[key] ?? currentWeights[key]}
+              onChange={e => updateWeight(key, e.target.value)}
+              className={styles.slider}
+            />
+          </label>
+        ))}
+      </div>
+
       <div className={styles.sectionHeader}>Home Location</div>
       <FieldGroup label="Address">
         <div className={styles.addressRow}>
@@ -97,6 +195,7 @@ export default function SettingsModal({ open, onClose, profile, defaultProfile, 
             placeholder="e.g. Rennweg 97, 1030 Wien"
           />
           <button
+            type="button"
             onClick={handleLookupAddress}
             disabled={lookupStatus === "loading"}
             className={styles.lookupButton}
@@ -135,9 +234,9 @@ export default function SettingsModal({ open, onClose, profile, defaultProfile, 
         You can also drag the home pin on the map to set your location.
       </div>
       <div className={styles.actions}>
-        <button onClick={handleLoadSample} className={styles.sampleButton}>Load sample profile</button>
-        <button onClick={onClose} className={styles.cancelButton}>Cancel</button>
-        <button onClick={handleSave} className={styles.saveButton}>Save</button>
+        <button type="button" onClick={handleLoadSample} className={styles.sampleButton}>Load sample profile</button>
+        <button type="button" onClick={onClose} className={styles.cancelButton}>Cancel</button>
+        <button type="button" onClick={handleSave} className={styles.saveButton}>Save</button>
       </div>
     </Modal>
   );

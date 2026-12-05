@@ -160,5 +160,22 @@ class JobSpyMetadataTests(unittest.TestCase):
         self.assertEqual(metadata["advertisedSalaryKind"], "range")
 
 
+class TrackClassificationTests(unittest.TestCase):
+    def test_classifies_four_tracks_and_rejects_noise(self):
+        self.assertEqual(discovery.classify_title("Senior SDET (m/w/d)"), "sdet")
+        self.assertEqual(discovery.classify_title("Applied AI Engineer"), "ai-eng")
+        self.assertEqual(discovery.classify_title("MLOps Engineer"), "ai-eng")
+        self.assertEqual(discovery.classify_title("Python Software Engineer"), "swe-python")
+        self.assertEqual(discovery.classify_title("Platform Engineer (Kubernetes)"), "swe-platform")
+        self.assertEqual(discovery.classify_title("Site Reliability Engineer"), "swe-platform")
+        self.assertIsNone(discovery.classify_title("Senior PHP Backend Developer"))
+        self.assertIsNone(discovery.classify_title("AI Sales Consultant"))
+        self.assertIsNone(discovery.classify_title("Senior Frontend Developer"))
+        self.assertEqual(discovery.validate_title("Hardware Test Engineer (w/m/d)")[0], False)
+        self.assertEqual(discovery.validate_title("EMC/EMV Test Engineer")[0], False)
+        self.assertEqual(discovery.validate_title("QA Engineer - Freelancer")[0], False)
+        self.assertEqual(discovery.validate_title("Software Developer - Odoo / Python")[0], False)
+
+
 if __name__ == "__main__":
     unittest.main()

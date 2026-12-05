@@ -38,22 +38,30 @@ USER_AGENT = (
 # avoid rate-limit issues while still casting a wide net.
 # ---------------------------------------------------------------------------
 SEARCHES = [
+    # SDET / QA Automation
     "test automation engineer",
     "SDET",
     "QA engineer",
     "quality assurance engineer",
     "software tester",
-    "test engineer",
-    "QA automation",
     "Testautomatisierung",          # German — catches DACH-only postings
+    # AI / LLM / Eval / MLOps
+    "AI engineer",
+    "LLM engineer",
+    "MLOps engineer",
+    # Python / Tooling / Backend / Platform SWE
+    "Python software engineer",
+    "Python developer",
+    "Platform engineer",
+    "Site Reliability Engineer",
 ]
 
 SITES = ["indeed", "linkedin", "google"]
-RESULTS_PER_SITE = 25              # per search term per site
+RESULTS_PER_SITE = 20              # per search term per site
 HOURS_OLD = 720                     # 30 days
 
 # ---------------------------------------------------------------------------
-# Validation — mirrors scripts/jobValidator.mjs three-stage filter
+# Validation — mirrors scripts/jobValidator.mjs three-stage filter + 4 tracks
 # ---------------------------------------------------------------------------
 
 REJECT_MANAGEMENT = True
@@ -77,9 +85,25 @@ DOMAIN_EXCLUSIONS = [
     (re.compile(r"\biso\s*9001", re.I), "domain-manufacturing"),
     (re.compile(r"\bmanufacturing\s+quality", re.I), "domain-manufacturing"),
     (re.compile(r"\blieferant", re.I), "domain-supply-chain"),
+    (re.compile(r"\bhardware\s+test", re.I), "domain-hardware"),
+    (re.compile(r"\bemc\b|\bemv\b", re.I), "domain-hardware"),
+    (re.compile(r"\bmes\s+deployment", re.I), "domain-manufacturing"),
+    (re.compile(r"\bodoo\b", re.I), "domain-erp"),
+    (re.compile(r"\bfreelance(?:r)?\b|\bfreiberufler\b|\bwerkvertrag\b", re.I), "domain-freelance"),
 ]
 
-# Stage 2: Role-type whitelist — must match at least one
+NON_TARGET_TRANSITION = re.compile(
+    r"\bsap\b|\babap\b|\bsalesforce\b|\bwordpress\b|\bphp\b|\bc#|\.net\b"
+    r"|\bfrontend\b|\bfront-end\b|\bios\b|\bandroid\b|\bflutter\b"
+    r"|\bhelpdesk\b|\bservice\s*desk\b|\b1st\s*level\b|\b2nd\s*level\b"
+    r"|\bsharepoint\b|\bwindows\s+admin|\bnetwork\s+admin"
+    r"|\bresearch\s+scientist\b|\bcomputer\s+vision\b"
+    r"|\bai\s+(?:sales|consultant|berater|strateg)|\bki[-\s]?berater"
+    r"|\bsales\s+engineer\b|\baccount\s+executive\b|\brecruiter\b",
+    re.IGNORECASE,
+)
+
+# Stage 2: 4-track role whitelists
 ROLE_WHITELIST = re.compile(
     r"sdet|software\s+engineer.*test|engineer\s+in\s+test"
     r"|test\s+(?:automation\s+)?engineer|automation\s+engineer"
@@ -88,6 +112,42 @@ ROLE_WHITELIST = re.compile(
     r"|test\s*automatisier|testautomatisierung(?:sing|seng)"
     r"|software\s+test|software[-\s]?tester"
     r"|testingenieur|test\s+architect|testarchitekt",
+    re.IGNORECASE,
+)
+
+AI_ENG_ROLE = re.compile(
+    r"\b(?:applied\s+|gen(?:erative)?\s+|agentic\s+)?ai\s+(?:software\s+)?(?:engineer|developer|entwickler)\b"
+    r"|\b(?:llm|rag|nlp|mlops|ai\s+platform|ai\s+infrastructure)\s*(?:engineer|developer|entwickler|architect)\b"
+    r"|\b(?:ai|llm)\s+(?:evaluation|eval|quality|testing|safety|red\s*team)\s*(?:engineer|specialist|developer)\b"
+    r"|\bki[-\s]?(?:engineer|entwickler|developer)\b"
+    r"|\bmachine\s+learning\s+(?:platform|ops|infrastructure)\s+engineer\b"
+    r"|\bmlops\b",
+    re.IGNORECASE,
+)
+
+PLATFORM_ROLE = re.compile(
+    r"\bplatform\s+(?:software\s+)?(?:engineer|developer|entwickler)\b"
+    r"|\bsite\s+reliability\s+engineer\b|\bsre\b"
+    r"|\bdeveloper\s+(?:productivity|experience|tools?)\s+(?:engineer|developer)\b"
+    r"|\bdevex\s+engineer\b"
+    r"|\b(?:internal\s+)?tooling\s+(?:software\s+)?(?:engineer|developer|entwickler)\b"
+    r"|\b(?:build|release|ci/cd|quality\s+infrastructure|test\s+infrastructure)\s+engineer\b"
+    r"|\bkubernetes\s+(?:platform\s+)?engineer\b"
+    r"|\bdevops\s+engineer\b",
+    re.IGNORECASE,
+)
+
+PYTHON_SWE_ROLE = re.compile(
+    r"\bpython\s+(?:software\s+|backend\s+|automation\s+|data\s+platform\s+)?(?:engineer|developer|entwickler)\b"
+    r"|\b(?:software|backend)\s*(?:engineer|developer|entwickler)\b.*\b(?:python|django|fastapi)\b"
+    r"|\bdjango\s+(?:software\s+|backend\s+)?(?:engineer|developer|entwickler)\b"
+    r"|\bfastapi\s+(?:engineer|developer|entwickler)\b"
+    r"|\bbackend\s+(?:software\s+)?(?:engineer|developer|entwickler)\b"
+    r"|\bjava\s+(?:backend\s+|software\s+)?(?:engineer|developer|entwickler)\b"
+    r"|\b(?:generalist|product)\s+software\s+engineer\b"
+    r"|\bverification\s+(?:and\s+validation\s+)?engineer\b"
+    r"|\bv&v\s+(?:software\s+)?engineer\b"
+    r"|\bsafety[-\s]critical\s+software\s+engineer\b",
     re.IGNORECASE,
 )
 
@@ -103,12 +163,27 @@ HANDS_ON_SIGNAL = re.compile(
 )
 
 
+def classify_title(title: str) -> str | None:
+    """Return the matched career track or None."""
+    if ROLE_WHITELIST.search(title):
+        return "sdet"
+    if NON_TARGET_TRANSITION.search(title):
+        return None
+    if AI_ENG_ROLE.search(title):
+        return "ai-eng"
+    if PLATFORM_ROLE.search(title):
+        return "swe-platform"
+    if PYTHON_SWE_ROLE.search(title):
+        return "swe-python"
+    return None
+
+
 def validate_title(title: str) -> tuple[bool, str | None]:
     """Apply the three-stage title filter. Returns (valid, reason)."""
     for pattern, reason in DOMAIN_EXCLUSIONS:
         if pattern.search(title):
             return False, reason
-    if not ROLE_WHITELIST.search(title):
+    if not classify_title(title):
         return False, "no-positive-match"
     if REJECT_MANAGEMENT and MANAGEMENT_PATTERN.search(title) and not HANDS_ON_SIGNAL.search(title):
         return False, "management-role"
@@ -303,6 +378,27 @@ def jobspy_metadata(row, site: str) -> dict:
     is_remote = clean_scalar(row.get("is_remote"))
     if isinstance(is_remote, bool):
         metadata["remoteMode"] = "remote" if is_remote else "onsite-or-hybrid"
+    company_url = clean_scalar(row.get("company_url_direct") or row.get("company_url"))
+    if company_url:
+        try:
+            parsed = urllib.parse.urlsplit(str(company_url).strip())
+            host = (parsed.hostname or "").lower()
+            if (
+                parsed.scheme == "https"
+                and host
+                and not parsed.username
+                and not parsed.password
+                and not re.search(
+                    r"(?:^|\.)(?:linkedin\.com|indeed\.com|karriere\.at|kununu\.com|devjobs\.at|glassdoor\.)",
+                    host,
+                )
+            ):
+                metadata["companyWebsite"] = f"https://{host}"
+        except Exception:
+            pass
+    company_industry = clean_scalar(row.get("company_industry"))
+    if company_industry:
+        metadata["companyIndustry"] = str(company_industry).strip()[:120]
     return metadata
 
 
@@ -500,6 +596,7 @@ def main():
                 "title": title,
                 "company": company,
                 "source": f"jobspy-{site}",
+                "track": classify_title(title) or "sdet",
                 "address": addr,
                 "city": "Wien",
                 "zip": None,

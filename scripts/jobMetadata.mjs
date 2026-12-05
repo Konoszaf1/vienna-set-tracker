@@ -141,6 +141,27 @@ export function extractSalaryFromText(value) {
   return {};
 }
 
+function sanitizeCompanyWebsite(value) {
+  if (!value) return null;
+  const candidate = Array.isArray(value) ? value[0] : value;
+  const raw = String(candidate || "").trim();
+  if (!raw) return null;
+  try {
+    const parsed = new URL(raw);
+    if (parsed.protocol !== "https:") return null;
+    if (parsed.username || parsed.password) return null;
+    if (parsed.port && parsed.port !== "443") return null;
+    const host = parsed.hostname.toLowerCase();
+    // Skip job board aggregator domains rather than real employer sites
+    if (/(?:^|\.)(?:karriere\.at|kununu\.com|devjobs\.at|linkedin\.com|indeed\.com|stepstone\.at|xing\.com|glassdoor\.)/.test(host)) {
+      return null;
+    }
+    return parsed.origin;
+  } catch {
+    return null;
+  }
+}
+
 export function extractJobPostingMetadata(html) {
   const root = parse(String(html || ""));
   let posting = null;
@@ -158,12 +179,23 @@ export function extractJobPostingMetadata(html) {
   const salary = Object.keys(structuredSalary(posting?.baseSalary)).length > 0
     ? structuredSalary(posting.baseSalary)
     : textSalary;
+  const companyWebsite = sanitizeCompanyWebsite(
+    posting?.hiringOrganization?.sameAs || posting?.hiringOrganization?.url
+  );
+  const rawIndustry = Array.isArray(posting?.industry)
+    ? posting.industry.filter(Boolean).join(", ")
+    : posting?.industry;
+  const companyIndustry = typeof rawIndustry === "string" && rawIndustry.trim()
+    ? rawIndustry.trim().slice(0, 120)
+    : null;
   return {
     ...(publishedAt ? {
       publishedAt,
       publishedAtSource: "job-posting-structured-data",
       publishedAtConfidence: "high",
     } : {}),
+    ...(companyWebsite ? { companyWebsite } : {}),
+    ...(companyIndustry ? { companyIndustry } : {}),
     ...salary,
   };
 }

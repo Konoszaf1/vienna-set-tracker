@@ -7,16 +7,23 @@
 import { readFileSync } from "fs";
 import { pathToFileURL } from "url";
 import { writeJsonAtomic } from "./atomicJson.mjs";
-import { validateJob } from "./jobValidator.mjs";
+import { datasetHash } from "./jobLifecycle.mjs";
+import { classifyJob } from "./jobValidator.mjs";
 
 export function filterFeed(data) {
   const before = data.jobs.length;
-  data.jobs = data.jobs.filter(j => {
-    const { valid, reason } = validateJob(j);
-    if (!valid) console.log(`  FILTERED: ${j.title} (${j.company}) — ${reason}`);
-    return valid;
-  });
+  data.jobs = data.jobs
+    .map(j => {
+      const { valid, reason, track } = classifyJob(j);
+      if (!valid) {
+        console.log(`  FILTERED: ${j.title} (${j.company}) — ${reason}`);
+        return null;
+      }
+      return { ...j, track: j.track || track };
+    })
+    .filter(Boolean);
   data.count = data.jobs.length;
+  if (data.datasetHash) data.datasetHash = datasetHash(data.jobs);
   return { data, removed: before - data.jobs.length };
 }
 

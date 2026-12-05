@@ -18,4 +18,16 @@ describe('map tile configuration', () => {
     expect(tiles.options.attribution).toContain('OpenStreetMap');
     expect(tiles.options.attribution).toContain('CARTO');
   });
+
+  it('supports Vienna basemap.at gray and light street modes', () => {
+    const ogd = mapTileConfig(undefined, 'basemap-at');
+    expect(ogd.url).toContain('mapsneu.wien.gv.at/basemap/bmapgrau');
+    expect(ogd.tileFilter).toBe('dark-ogd');
+
+    const light = mapTileConfig(undefined, 'street');
+    expect(light.tileFilter).toBe('none');
+
+    const dark = mapTileConfig(undefined, 'dark');
+    expect(dark.tileFilter).toBe('dark-osm');
+  });
 });

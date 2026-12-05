@@ -196,4 +196,69 @@ describe("filterAndSort", () => {
     });
     expect(result[0].openRoles.map(role => role.id)).toEqual(["new-post"]);
   });
+
+  it("filters by tech tag, max commute distance, and shortlist pipeline status", () => {
+    const sample = [
+      { id: "a", name: "Alpha", techStack: ["Playwright"], langReq: "en", openRoles: [{ id: "1", title: "SDET", techStack: ["Playwright"], langReq: "en" }] },
+      { id: "b", name: "Beta", techStack: ["Selenium"], langReq: "en", remoteOnly: true, openRoles: [{ id: "2", title: "QA", techStack: ["Selenium"], langReq: "en" }] },
+      { id: "c", name: "Gamma", techStack: ["Playwright"], langReq: "en", openRoles: [{ id: "3", title: "SDET", techStack: ["Playwright"], langReq: "en" }] },
+    ];
+    const commuteMap = {
+      a: { distanceKm: 3.0, tier: "mid" },
+      b: { distanceKm: null, tier: "remote" },
+      c: { distanceKm: 12.5, tier: "outer" },
+    };
+    const pipelineMap = {
+      a: { status: "saved" },
+      b: { status: "applied" },
+      c: { status: "dismissed" },
+    };
+
+    expect(filterAndSort({ ...defaults, companies: sample, techFilter: "Playwright" }).map(c => c.id)).toEqual(["a", "c"]);
+    expect(filterAndSort({ ...defaults, companies: sample, maxCommuteKm: 5, commuteMap }).map(c => c.id)).toEqual(["a", "b"]);
+    expect(filterAndSort({ ...defaults, companies: sample, pipelineFilter: "shortlisted", pipelineMap }).map(c => c.id)).toEqual(["a", "b"]);
+    expect(filterAndSort({ ...defaults, companies: sample, pipelineFilter: "active", pipelineMap }).map(c => c.id)).toEqual(["a", "b"]);
+    expect(filterAndSort({ ...defaults, companies: sample, pipelineFilter: "saved", pipelineMap }).map(c => c.id)).toEqual(["a"]);
+  });
+
+  it("sorts by match score, commute distance, and composite reviews rating", () => {
+    const sample = [
+      { id: "a", name: "Alpha", langReq: "en" },
+      { id: "b", name: "Beta", langReq: "en", remoteOnly: true },
+      { id: "c", name: "Gamma", langReq: "en" },
+    ];
+    const matchMap = { a: { score: 72 }, b: { score: 91 }, c: { score: 84 } };
+    const commuteMap = { a: { distanceKm: 6.2 }, b: { distanceKm: null, tier: "remote" }, c: { distanceKm: 1.8 } };
+    const reviewsMap = { a: { composite: 4.6 }, b: { composite: 3.9 }, c: { composite: 4.2 } };
+
+    expect(filterAndSort({ ...defaults, companies: sample, sortBy: "match", matchMap }).map(c => c.id)).toEqual(["b", "c", "a"]);
+    expect(filterAndSort({ ...defaults, companies: sample, sortBy: "commute", commuteMap }).map(c => c.id)).toEqual(["b", "c", "a"]);
+    expect(filterAndSort({ ...defaults, companies: sample, sortBy: "rating", reviewsMap }).map(c => c.id)).toEqual(["a", "c", "b"]);
+  });
+
+  it("filters roles and companies by career track", () => {
+    const multi = [
+      {
+        id: "co-mix",
+        name: "Mix GmbH",
+        langReq: "en",
+        openRoles: [
+          { id: "r1", title: "Senior SDET", track: "sdet", langReq: "en" },
+          { id: "r2", title: "Applied AI Engineer", track: "ai-eng", langReq: "en" },
+        ],
+      },
+      {
+        id: "co-plat",
+        name: "Plat GmbH",
+        langReq: "en",
+        openRoles: [
+          { id: "r3", title: "Platform Engineer", track: "swe-platform", langReq: "en" },
+        ],
+      },
+    ];
+    const aiOnly = filterAndSort({ ...defaults, companies: multi, trackFilter: "ai-eng" });
+    expect(aiOnly).toHaveLength(1);
+    expect(aiOnly[0].openRoles.map(r => r.id)).toEqual(["r2"]);
+    expect(filterAndSort({ ...defaults, companies: multi, trackFilter: "swe-platform" }).map(c => c.id)).toEqual(["co-plat"]);
+  });
 });

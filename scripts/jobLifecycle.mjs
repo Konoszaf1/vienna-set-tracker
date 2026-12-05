@@ -113,6 +113,7 @@ export function mergeJobs(existing, incoming, now = new Date().toISOString()) {
   if (!merged.publishedAt) delete merged.publishedAt;
 
   for (const field of [
+    "track", "roleSignals", "companyWebsite", "companyIndustry",
     "address", "city", "zip", "lat", "lng", "kununuScore", "glassdoorScore", "reportedSalary",
     "publishedAtSource", "publishedAtConfidence", "advertisedSalaryMin", "advertisedSalaryMax",
     "advertisedSalaryCurrency", "advertisedSalaryPeriod", "advertisedSalaryKind", "advertisedSalarySource",

@@ -46,7 +46,7 @@
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "sourceStatus": "missing-probation",
-      "closedAt": "2026-12-05T16:09:27.942Z",
+      "closedAt": "2026-12-05T22:32:21.331Z",
       "closeReason": "missing-from-complete-source-run"
     },
     {
@@ -1816,5 +1816,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-05T16:09:27.942Z"
+  "lastUpdated": "2026-12-05T22:32:21.331Z"
 }

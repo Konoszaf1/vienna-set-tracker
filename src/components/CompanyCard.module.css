@@ -1,226 +1,476 @@
-.card {
-  background: #18181b;
-  border-radius: 14px;
-  border: 1px solid #27272a;
-  padding: 22px;
-  position: relative;
-  transition: all 0.25s ease;
+.row {
+  padding: 13px 16px 11px;
+  border-bottom: 1px solid var(--border-subtle, #1e1e24);
+  background: transparent;
+  transition: background-color 120ms ease;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.rowDismissed {
+  opacity: 0.55;
+}
+
+.mainGrid {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.35fr) minmax(220px, 1.25fr) 150px auto;
+  align-items: start;
+  gap: 14px;
+}
+
+.identityCol {
+  min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  cursor: default;
+  gap: 3px;
 }
 
-.card:hover {
-  border-color: #3f3f46;
-  transform: translateY(-2px);
-}
-
-.cardHeader {
+.nameLine {
   display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-}
-
-.companyInfo {
-  display: flex;
-  gap: 12px;
   align-items: center;
+  gap: 8px;
+  min-width: 0;
 }
 
-.logo {
-  font-size: 32px;
-  line-height: 1;
+.trackDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  flex-shrink: 0;
 }
 
 .name {
-  color: #fafafa;
   margin: 0;
-  font-size: 17px;
-  font-weight: 700;
-  font-family: 'DM Sans', sans-serif;
-}
-
-.metaRow {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
-
-.district {
-  color: #a1a1aa;
-  font-size: 13px;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.firstSeen {
-  color: #a5b4fc;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 600;
+  color: var(--text-primary, #f4f4f5);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  overflow: hidden;
+  text-overflow: ellipsis;
   white-space: nowrap;
 }
 
-.ratingsRow {
+.pipelineTag {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-indigo-text, #a5b4fc);
+  background: var(--accent-indigo-bg, rgba(99, 102, 241, 0.14));
+  padding: 1px 6px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.pipelineTag[data-status="interview"] {
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.14);
+}
+
+.relTag {
+  font-size: 11px;
+  font-weight: 600;
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.12);
+  padding: 1px 6px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.verdictLine {
+  padding-left: 15px;
+  font-size: 12px;
+  color: var(--text-secondary, #d4d4d8);
+  line-height: 1.35;
+}
+
+.verdictLine[data-tier="S"] {
+  color: #34d399;
+}
+
+.verdictLine[data-tier="A"] {
+  color: #c7d2fe;
+}
+
+.verdictLine[data-tier="Avoid"] {
+  color: #fca5a5;
+}
+
+.metaLine {
+  padding-left: 15px;
   display: flex;
-  gap: 16px;
   flex-wrap: wrap;
-}
-
-.ratingLabel {
-  color: #a1a1aa;
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  margin-bottom: 2px;
-}
-
-.avgRating {
-  font-weight: 700;
-  font-size: 15px;
-}
-
-.avgRating[data-tier="high"] { color: #10b981; }
-.avgRating[data-tier="mid"] { color: #facc15; }
-.avgRating[data-tier="low"] { color: #f59e0b; }
-
-.salaryBox {
-  background: #09090b;
-  border-radius: 8px;
-  padding: 10px 12px;
-  display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--text-muted, #a1a1aa);
 }
 
-.salaryLabel {
-  color: #a1a1aa;
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+.sep {
+  color: #52525b;
 }
 
-.salaryConfidence {
-  color: #a1a1aa;
-  font-size: 10px;
-  margin-top: 3px;
+.commuteText {
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary, #d4d4d8);
 }
 
-.salaryAmount {
-  font-weight: 700;
-  font-size: 22px;
-  font-family: 'DM Mono', monospace;
+.commuteText[data-tier="near"],
+.commuteText[data-tier="remote"] {
+  color: #34d399;
 }
 
-.roleMetadata {
+.ratingLine {
+  padding-left: 15px;
+  margin-top: 2px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.ratingItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.ratingSource {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted, #a1a1aa);
+}
+
+.stackCol {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.signalLine {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+.trackLabel {
+  font-weight: 600;
+}
+
+.langText {
+  color: var(--text-secondary, #d4d4d8);
+}
+
+.langText[data-lang="en"],
+.langText[data-lang="de-basic"] {
+  color: #34d399;
+}
+
+.langText[data-lang="de-fluent"] {
+  color: #fca5a5;
+}
+
+.verifyText {
+  color: var(--text-muted, #a1a1aa);
+}
+
+.verifyText[data-stale="true"] {
+  color: #fbbf24;
+  font-weight: 600;
+}
+
+.techLine {
   display: flex;
   flex-wrap: wrap;
   gap: 5px;
-  align-items: center;
 }
 
-.roleDate {
-  color: #a5b4fc;
-  font-size: 10px;
-}
-
-.salaryAmount[data-tier="high"] { color: #10b981; }
-.salaryAmount[data-tier="midhi"] { color: #f59e0b; }
-.salaryAmount[data-tier="mid"] { color: #fb923c; }
-.salaryAmount[data-tier="low"] { color: #ef4444; }
-
-.sectionLabel {
-  color: #a1a1aa;
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  margin-bottom: 6px;
-}
-
-.tagRow {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
-}
-
-.langReqRow {
-  display: flex;
-  gap: 4px;
-  align-items: center;
-  flex-wrap: wrap;
-}
-
-.langIcon {
+.techItem {
+  font-family: var(--font-mono, 'DM Mono', monospace);
   font-size: 11px;
-  color: #a1a1aa;
+  color: var(--text-secondary, #d4d4d8);
+  background: #1b1b21;
+  padding: 1px 6px;
+  border-radius: 4px;
 }
 
-.actions {
+.techOverflow {
+  font-family: var(--font-mono, 'DM Mono', monospace);
+  font-size: 11px;
+  color: var(--text-muted, #a1a1aa);
+  padding: 1px 4px;
+}
+
+.salaryCol {
   display: flex;
-  gap: 8px;
-  margin-top: auto;
-  padding-top: 4px;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  gap: 1px;
+}
+
+.salaryAmount {
+  font-family: var(--font-mono, 'DM Mono', monospace);
+  font-variant-numeric: tabular-nums;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.salaryAmount[data-tier="high"] { color: #34d399; }
+.salaryAmount[data-tier="midhi"] { color: #fbbf24; }
+.salaryAmount[data-tier="mid"] { color: #fb923c; }
+.salaryAmount[data-tier="low"] { color: #fca5a5; }
+
+.salarySub {
+  font-family: var(--font-mono, 'DM Mono', monospace);
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  color: var(--text-muted, #a1a1aa);
+  white-space: nowrap;
+}
+
+.salaryLabel {
+  font-size: 11px;
+  color: var(--text-muted, #a1a1aa);
+  white-space: nowrap;
+}
+
+.muted {
+  color: var(--text-muted, #a1a1aa);
+}
+
+.actionCol {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.evalBtn {
+  height: 26px;
+  padding: 0 7px;
+  border-radius: 6px;
+  border: 1px solid var(--border-default, #26262e);
+  background: var(--bg-inset, #0d0d10);
+  color: var(--text-secondary, #d4d4d8);
+  font-family: var(--font-mono, 'DM Mono', monospace);
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.evalBtn[data-tier="S"] {
+  border-color: rgba(16, 185, 129, 0.45);
+}
+
+.evalBtn[data-tier="A"] {
+  border-color: rgba(99, 102, 241, 0.42);
+}
+
+.evalBtn[data-tier="Avoid"] {
+  border-color: rgba(239, 68, 68, 0.35);
+}
+
+.tierMark {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted, #a1a1aa);
+}
+
+.tierMark[data-tier="S"] { color: #34d399; }
+.tierMark[data-tier="A"] { color: #a5b4fc; }
+.tierMark[data-tier="B"] { color: #67e8f9; }
+.tierMark[data-tier="C"] { color: #fbbf24; }
+.tierMark[data-tier="Avoid"] { color: #fca5a5; }
+
+.moveNum {
+  color: var(--text-primary, #f4f4f5);
+}
+
+.textBtn,
+.viewJobLink {
+  height: 26px;
+  padding: 0 9px;
+  border-radius: 6px;
+  border: 1px solid var(--border-default, #26262e);
+  background: transparent;
+  color: var(--text-secondary, #d4d4d8);
+  font-size: 12px;
+  font-weight: 500;
+  font-family: var(--font-sans, 'DM Sans', sans-serif);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 120ms ease, color 120ms ease, background-color 120ms ease;
+}
+
+.textBtn:hover,
+.viewJobLink:hover {
+  border-color: var(--border-strong, #3a3a45);
+  background: var(--bg-surface-hover, #1a1a20);
+  color: var(--text-primary, #f4f4f5);
 }
 
 .viewJobLink {
-  flex: 1;
-  text-align: center;
-  padding: 8px 0;
-  border-radius: 8px;
-  background: #6366f118;
-  color: #a5b4fc;
-  text-decoration: none;
-  font-size: 12px;
-  font-weight: 600;
-  border: 1px solid #6366f130;
+  color: var(--accent-indigo-text, #a5b4fc);
 }
 
-
-.rolesSection {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.roleLink {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 6px 10px;
+.saveBtn {
+  width: 26px;
+  height: 26px;
   border-radius: 6px;
-  background: #09090b;
-  color: #a1a1aa;
-  text-decoration: none;
-  font-size: 12px;
-  border: 1px solid #1e1e22;
-  transition: border-color 0.2s;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted, #a1a1aa);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
 }
 
-.roleDetails {
+.saveBtn:hover {
+  border-color: var(--border-default, #26262e);
+  color: var(--text-primary, #f4f4f5);
+}
+
+.saveBtnActive {
+  color: #a5b4fc;
+  background: rgba(99, 102, 241, 0.14);
+}
+
+.evalBtn:focus-visible,
+.textBtn:focus-visible,
+.viewJobLink:focus-visible,
+.saveBtn:focus-visible,
+.roleRow:focus-visible {
+  outline: var(--focus-ring, 2px solid #818cf8);
+  outline-offset: 2px;
+}
+
+.rolesList {
+  margin-top: 8px;
+  margin-left: 15px;
+  padding-left: 12px;
+  border-left: 1px solid var(--border-default, #26262e);
   display: flex;
-  min-width: 0;
   flex-direction: column;
   gap: 2px;
 }
 
-.roleSource {
-  color: #a1a1aa;
-  font-size: 9px;
-  text-transform: uppercase;
-  letter-spacing: .04em;
+.roleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 4px 8px;
+  margin-left: -8px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--text-secondary, #d4d4d8);
+  font-size: 12.5px;
+  transition: background-color 120ms ease, color 120ms ease;
 }
 
-.roleLink:hover {
-  border-color: #6366f1;
-  color: #fafafa;
+.roleRow:hover {
+  background: var(--bg-surface-hover, #1a1a20);
+  color: var(--text-primary, #f4f4f5);
+}
+
+.roleTitle {
+  min-width: 0;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.roleRight {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.roleSource {
+  font-size: 11px;
+  color: var(--text-muted, #a1a1aa);
+}
+
+.roleDate {
+  font-size: 11px;
+  color: var(--text-muted, #a1a1aa);
+  white-space: nowrap;
 }
 
 .roleEstimate {
-  flex-shrink: 0;
+  font-family: var(--font-mono, 'DM Mono', monospace);
+  font-variant-numeric: tabular-nums;
+  font-size: 11.5px;
   font-weight: 600;
-  font-family: 'DM Mono', monospace;
-  color: #a5b4fc;
-  font-size: 11px;
+  color: var(--accent-indigo-text, #a5b4fc);
+  min-width: 68px;
+  text-align: right;
+}
+
+@media (max-width: 960px) {
+  .mainGrid {
+    grid-template-columns: 1fr auto;
+    gap: 8px 12px;
+  }
+  .stackCol {
+    grid-column: 1 / -1;
+    order: 3;
+    padding-left: 15px;
+  }
+  .salaryCol {
+    align-items: flex-end;
+    order: 2;
+  }
+  .actionCol {
+    grid-column: 1 / -1;
+    order: 4;
+    justify-content: flex-start;
+    padding-left: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .row {
+    padding: 12px;
+  }
+  .name {
+    white-space: normal;
+  }
+  .rolesList {
+    margin-left: 6px;
+    padding-left: 10px;
+  }
+  .roleRow {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .roleTitle {
+    white-space: normal;
+  }
+  .roleEstimate {
+    text-align: left;
+    min-width: 0;
+  }
 }

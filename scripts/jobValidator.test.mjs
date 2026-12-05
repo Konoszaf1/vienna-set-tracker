@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { validateJob } from "./jobValidator.mjs";
+import { classifyJob, classifyRoleTrack, validateJob } from "./jobValidator.mjs";
 
 const valid = (overrides = {}) => ({
   url: "https://www.karriere.at/jobs/7758914",
@@ -243,5 +243,60 @@ describe("validateJob", () => {
   it("Leiter Software Test Entwickler accepted (hands-on signal)", () => {
     expect(validateJob(valid({ title: "Leiter Software Test Entwickler (m/w/d)" })))
       .toEqual({ valid: true, reason: null });
+  });
+
+  // ---- Multi-track transition roles (AI / Python & Tooling SWE / Platform) ----
+
+  it("classifies AI / LLM / Eval / MLOps engineering roles into ai-eng", () => {
+    expect(classifyJob(valid({ title: "Applied AI Engineer (m/w/d)" })))
+      .toEqual({ valid: true, reason: null, track: "ai-eng" });
+    expect(classifyJob(valid({ title: "LLM Evaluation Engineer" })))
+      .toEqual({ valid: true, reason: null, track: "ai-eng" });
+    expect(classifyJob(valid({ title: "MLOps Engineer - Vienna" })))
+      .toEqual({ valid: true, reason: null, track: "ai-eng" });
+  });
+
+  it("classifies Python, Django, Backend, and V&V SWE roles into swe-python", () => {
+    expect(classifyJob(valid({ title: "Python Software Engineer (m/w/d)" })))
+      .toEqual({ valid: true, reason: null, track: "swe-python" });
+    expect(classifyJob(valid({ title: "Backend Engineer - Python / Django" })))
+      .toEqual({ valid: true, reason: null, track: "swe-python" });
+    expect(classifyJob(valid({ title: "Verification and Validation Engineer (Rail)" })))
+      .toEqual({ valid: true, reason: null, track: "swe-python" });
+  });
+
+  it("classifies Platform, DevEx, Tooling, and SRE roles into swe-platform", () => {
+    expect(classifyJob(valid({ title: "Platform Engineer (Kubernetes)" })))
+      .toEqual({ valid: true, reason: null, track: "swe-platform" });
+    expect(classifyJob(valid({ title: "Site Reliability Engineer (m/w/d)" })))
+      .toEqual({ valid: true, reason: null, track: "swe-platform" });
+    expect(classifyJob(valid({ title: "Developer Productivity Engineer" })))
+      .toEqual({ valid: true, reason: null, track: "swe-platform" });
+  });
+
+  it("rejects unrelated tech noise (PHP, SAP, WordPress, Helpdesk, AI Consultant)", () => {
+    for (const title of [
+      "Senior PHP Backend Developer (m/w/d)",
+      "SAP ABAP Software Engineer",
+      "WordPress Developer (w/m/d)",
+      "IT Helpdesk Platform Engineer",
+      "AI Consultant & Strategy Advisor",
+      "Computer Vision Research Scientist",
+    ]) {
+      expect(classifyRoleTrack(title)).toBeNull();
+      expect(validateJob(valid({ title }))).toEqual({ valid: false, reason: "not-sdet-role" });
+    }
+  });
+
+  it("rejects hardware, EMC/EMV, MES, Odoo, and freelance traps at Gate 1", () => {
+    for (const title of [
+      "Hardware Test Engineer (w/m/d)",
+      "EMC/EMV Test Engineer (all genders)",
+      "Quality Engineer - EMEA MES Deployment",
+      "Software Developer - Odoo / Python (m/w/d)",
+      "QA Mobile Automation Engineer - Freelancer (m/f/d)",
+    ]) {
+      expect(validateJob(valid({ title }))).toEqual({ valid: false, reason: "non-software-domain" });
+    }
   });
 });

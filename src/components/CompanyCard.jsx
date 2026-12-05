@@ -1,10 +1,28 @@
 import { memo } from "react";
 import StarRating from "./StarRating";
-import Badge from "./Badge";
+import { BookmarkIcon } from "./Icons";
 import { formatListingAge, listingDate } from "../utils/listingRecency";
+import { TRACK_BY_ID, resolveCompanyTracks } from "../utils/roleTrack";
 import styles from './CompanyCard.module.css';
 
-const CompanyCard = memo(function CompanyCard({ company, salary, feedHealth }) {
+const STATUS_LABEL = {
+  saved: "Shortlisted",
+  applied: "Applied",
+  interview: "Interview",
+  dismissed: "Dismissed",
+};
+
+const CompanyCard = memo(function CompanyCard({
+  company,
+  salary,
+  feedHealth,
+  reviews,
+  match,
+  commute,
+  pipelineStatus = "none",
+  onToggleSave,
+  onInspect,
+}) {
   const primaryJobUrl = company.openRoles?.[0]?.url || company.jobUrl;
   const roles = company.openRoles || [];
   const verificationStatuses = roles.map(role => role.verificationStatus).filter(Boolean);
@@ -17,124 +35,246 @@ const CompanyCard = memo(function CompanyCard({ company, salary, feedHealth }) {
       : allAlive
         ? "Verified listing"
         : "Recently discovered";
+
   const newestRole = roles.reduce((newest, role) => {
     if (!newest) return role;
     return String(listingDate(role).timestamp || "") > String(listingDate(newest).timestamp || "") ? role : newest;
   }, null);
+
   const bestRange = salary?.bestRange;
+  const kununuScore = reviews?.kununu ?? company.kununuRating ?? null;
+  const glassdoorScore = reviews?.glassdoor ?? null;
+  const isSaved = pipelineStatus && pipelineStatus !== "none" && pipelineStatus !== "dismissed";
+
+  const trackInfo = TRACK_BY_ID[company.primaryTrack || resolveCompanyTracks(roles).primary] || TRACK_BY_ID.sdet;
+  const langLabel = company.langReq === "de-fluent"
+    ? "Fluent German Required"
+    : company.langReq === "unknown"
+      ? "Language not stated"
+      : company.langReq === "en"
+        ? "English Only"
+        : "No Fluent German Needed";
+
+  const salaryTier = !bestRange
+    ? "none"
+    : bestRange.target >= 70
+      ? "high"
+      : bestRange.target >= 60
+        ? "midhi"
+        : bestRange.target >= 55
+          ? "mid"
+          : "low";
+
+  const companyTier = match?.companyValue?.tier || null;
+  const relationship = match?.companyValue?.relationship || "none";
+  const isMutedRow = pipelineStatus === "dismissed" || companyTier === "Avoid";
 
   return (
-    <div className={styles.card} data-testid="company-card">
-      <div className={styles.cardHeader}>
-        <div className={styles.companyInfo}>
-          <span className={styles.logo}>{company.logo}</span>
-          <div>
+    <article
+      className={`${styles.row} ${isMutedRow ? styles.rowDismissed : ""}`}
+      data-testid="company-card"
+    >
+      <div className={styles.mainGrid}>
+        {/* Col 1: Company identity, verdict, location, commute, reviews */}
+        <div className={styles.identityCol}>
+          <div className={styles.nameLine}>
+            <span
+              className={styles.trackDot}
+              style={{ background: trackInfo.color }}
+              title={trackInfo.label}
+              aria-hidden="true"
+            />
             <h3 className={styles.name}>{company.name}</h3>
-          </div>
-        </div>
-        <Badge
-          color={feedHealth?.stale ? "#f59e0b" : "#06b6d4"}
-          bg={feedHealth?.stale ? "#f59e0b20" : "#06b6d420"}
-        >
-          {listingLabel}
-        </Badge>
-      </div>
-
-      <div className={styles.metaRow}>
-        <div className={styles.district}>
-          <span>📍</span> {company.district}
-        </div>
-        {newestRole && listingDate(newestRole).timestamp && (
-          <div className={styles.firstSeen}>
-            {formatListingAge(newestRole)}
-          </div>
-        )}
-      </div>
-
-      {company.kununuRating != null && (
-        <div className={styles.ratingsRow}>
-          <div>
-            <div className={styles.ratingLabel}>Kununu</div>
-            <StarRating rating={company.kununuRating} size={12} />
-          </div>
-        </div>
-      )}
-
-      {bestRange && (
-        <div className={styles.salaryBox}>
-          <div>
-            <div className={styles.salaryLabel}>{bestRange.label}</div>
-            <div className={styles.salaryConfidence}>{bestRange.confidence} confidence · gross/year</div>
-          </div>
-          <span
-            title={`${bestRange.label}; ${bestRange.reasons.join(", ")}`}
-            className={styles.salaryAmount}
-            data-tier={bestRange.target >= 70 ? "high" : bestRange.target >= 60 ? "midhi" : bestRange.target >= 55 ? "mid" : "low"}
-          >
-            €{bestRange.min}–{bestRange.max}k
-          </span>
-        </div>
-      )}
-
-      {company.techStack.length > 0 && (
-        <div>
-          <div className={styles.sectionLabel}>Tech Stack</div>
-          <div className={styles.tagRow}>
-            {company.techStack.slice(0, 5).map((t, i) => (
-              <Badge key={i} color="#10b981" bg="#10b98115">{t}</Badge>
-            ))}
-            {company.techStack.length > 5 && <Badge color="#71717a" bg="#27272a">+{company.techStack.length - 5}</Badge>}
-          </div>
-        </div>
-      )}
-
-      <div className={styles.langReqRow}>
-        <span className={styles.langIcon}>🗣</span>
-        {company.langReq === "de-fluent"
-          ? <Badge color="#f87171" bg="#ef444420">Fluent German Required</Badge>
-          : company.langReq === "unknown"
-            ? <Badge color="#a1a1aa" bg="#71717a20">Language not stated</Badge>
-            : <Badge color="#10b981" bg="#10b98120">{company.langReq === "en" ? "English Only" : "No Fluent German Needed"}</Badge>
-        }
-      </div>
-
-      {company.openRoles?.length > 0 && (
-        <div className={styles.rolesSection}>
-          <div className={styles.sectionLabel}>
-            {company.matchingRoleCount != null && company.matchingRoleCount !== company.totalRoleCount
-              ? `Matching roles (${company.matchingRoleCount} of ${company.totalRoleCount})`
-              : `Open roles (${company.openRoles.length})`}
-          </div>
-          {company.openRoles.map((role, i) => (
-            <a key={i} href={role.url} target="_blank" rel="noopener noreferrer" className={styles.roleLink}>
-              <span className={styles.roleDetails}>
-                <span>{role.title}</span>
-                <span className={styles.roleMetadata}>
-                  {role.source && <span className={styles.roleSource}>{role.source}</span>}
-                  <span className={styles.roleDate}>{formatListingAge(role)}</span>
-                </span>
+            {relationship !== "none" && (
+              <span className={styles.relTag}>
+                {relationship === "current" ? "Current" : "Alumni"}
               </span>
-              {salary?.roles?.[i] && (
-                <span
-                  className={styles.roleEstimate}
-                  title={`${salary.roles[i].label}; target €${salary.roles[i].target}k`}
-                >
-                  €{salary.roles[i].min}–{salary.roles[i].max}k
+            )}
+            {STATUS_LABEL[pipelineStatus] && (
+              <span className={styles.pipelineTag} data-status={pipelineStatus}>
+                {STATUS_LABEL[pipelineStatus]}
+              </span>
+            )}
+          </div>
+
+          <div className={styles.metaLine}>
+            <span>{company.district}</span>
+            {commute?.shortLabel && (
+              <>
+                <span className={styles.sep} aria-hidden="true">·</span>
+                <span className={styles.commuteText} data-tier={commute.tier}>{commute.shortLabel}</span>
+              </>
+            )}
+            {newestRole && listingDate(newestRole).timestamp && (
+              <>
+                <span className={styles.sep} aria-hidden="true">·</span>
+                <span>{formatListingAge(newestRole)}</span>
+              </>
+            )}
+          </div>
+
+          {match?.verdict && (
+            <div className={styles.verdictLine} data-tier={companyTier || "B"}>
+              {match.verdict}
+            </div>
+          )}
+
+          {(kununuScore != null || glassdoorScore != null) && (
+            <div className={styles.ratingLine}>
+              {kununuScore != null && (
+                <span className={styles.ratingItem}>
+                  <span className={styles.ratingSource}>Kununu</span>
+                  <StarRating rating={kununuScore} size={11} />
                 </span>
               )}
+              {glassdoorScore != null && (
+                <span className={styles.ratingItem}>
+                  <span className={styles.ratingSource}>Glassdoor</span>
+                  <StarRating rating={glassdoorScore} size={11} />
+                </span>
+              )}
+            </div>
+          )}
+        </div>
+
+        {/* Col 2: Track, language, verification, tech stack */}
+        <div className={styles.stackCol}>
+          <div className={styles.signalLine}>
+            <span className={styles.trackLabel} style={{ color: trackInfo.color }}>
+              {trackInfo.shortLabel}
+            </span>
+            <span className={styles.sep} aria-hidden="true">·</span>
+            <span className={styles.langText} data-lang={company.langReq}>
+              {langLabel}
+            </span>
+            <span className={styles.sep} aria-hidden="true">·</span>
+            <span className={styles.verifyText} data-stale={feedHealth?.stale ? "true" : "false"}>
+              {listingLabel}
+            </span>
+          </div>
+
+          {company.techStack.length > 0 && (
+            <div className={styles.techLine}>
+              {company.techStack.slice(0, 5).map((t, i) => (
+                <span key={i} className={styles.techItem}>{t}</span>
+              ))}
+              {company.techStack.length > 5 && (
+                <span className={styles.techOverflow}>+{company.techStack.length - 5}</span>
+              )}
+            </div>
+          )}
+        </div>
+
+        {/* Col 3: Salary & 14x Austrian net */}
+        <div className={styles.salaryCol}>
+          {bestRange ? (
+            <>
+              <span
+                title={`${bestRange.label}; ${(bestRange.reasons || []).join(", ")}`}
+                className={styles.salaryAmount}
+                data-tier={salaryTier}
+              >
+                €{bestRange.min}–{bestRange.max}k
+              </span>
+              <span className={styles.salarySub}>
+                {bestRange.netEstimate
+                  ? `~€${(bestRange.netEstimate.regularMonthNet / 1000).toFixed(1)}k net ×14`
+                  : `${bestRange.confidence} confidence`}
+              </span>
+              <span className={styles.salaryLabel}>{bestRange.label}</span>
+            </>
+          ) : (
+            <span className={styles.muted}>—</span>
+          )}
+        </div>
+
+        {/* Col 4: Two-axis Tier + Move Score & quiet actions */}
+        <div className={styles.actionCol}>
+          {match && (
+            <button
+              type="button"
+              className={styles.evalBtn}
+              data-tier={companyTier || "B"}
+              onClick={() => onInspect?.(company, "match")}
+              title={`Tier ${companyTier || "B"} (${match.companyValue?.archetypeLabel || "Org"}) · Move Score ${match.score}/100 — inspect evaluation`}
+              aria-label={`Company tier ${companyTier || "B"}, move score ${match.score} out of 100`}
+            >
+              {companyTier && (
+                <span className={styles.tierMark} data-tier={companyTier}>
+                  {companyTier === "Avoid" ? "×" : companyTier}
+                </span>
+              )}
+              <span className={styles.moveNum}>{match.score}</span>
+            </button>
+          )}
+
+          {onInspect && (
+            <button
+              type="button"
+              onClick={() => onInspect(company, "salary")}
+              className={styles.textBtn}
+              data-testid="inspect-company-btn"
+            >
+              Details
+            </button>
+          )}
+
+          {primaryJobUrl && (
+            <a
+              href={primaryJobUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.viewJobLink}
+            >
+              View listing ↗
+            </a>
+          )}
+
+          {onToggleSave && (
+            <button
+              type="button"
+              onClick={() => onToggleSave(company.id)}
+              className={`${styles.saveBtn} ${isSaved ? styles.saveBtnActive : ""}`}
+              aria-pressed={isSaved}
+              aria-label={isSaved ? `Remove ${company.name} from shortlist` : `Shortlist ${company.name}`}
+              title={isSaved ? "Shortlisted" : "Shortlist"}
+              data-testid="shortlist-btn"
+            >
+              <BookmarkIcon size={14} filled={isSaved} />
+            </button>
+          )}
+        </div>
+      </div>
+
+      {/* Compact hairline-guided open role sub-rows */}
+      {roles.length > 0 && (
+        <div className={styles.rolesList}>
+          {roles.map((role, i) => (
+            <a
+              key={i}
+              href={role.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.roleRow}
+            >
+              <span className={styles.roleTitle}>{role.title}</span>
+              <span className={styles.roleRight}>
+                {role.source && <span className={styles.roleSource}>{role.source}</span>}
+                <span className={styles.roleDate}>{formatListingAge(role)}</span>
+                {salary?.roles?.[i] && (
+                  <span
+                    className={styles.roleEstimate}
+                    title={`${salary.roles[i].label}; target €${salary.roles[i].target}k`}
+                  >
+                    €{salary.roles[i].min}–{salary.roles[i].max}k
+                  </span>
+                )}
+              </span>
             </a>
           ))}
         </div>
       )}
-
-      <div className={styles.actions}>
-        {primaryJobUrl && (
-          <a href={primaryJobUrl} target="_blank" rel="noopener noreferrer" className={styles.viewJobLink}>
-            View listing ↗
-          </a>
-        )}
-      </div>
-    </div>
+    </article>
   );
 });
 

@@ -1,7 +1,48 @@
 {
-  "lastUpdated": "2026-12-05T16:16:28.730931+00:00",
-  "count": 79,
+  "lastUpdated": "2026-12-05T22:32:21.331Z",
+  "count": 104,
   "jobs": [
+    {
+      "url": "https://www.karriere.at/jobs/7914773",
+      "title": "AI Engineer m, w, d",
+      "company": "ACP Gruppe",
+      "source": "AI Engineer Wien",
+      "track": "ai-eng",
+      "publishedAt": "2026-12-04T04:30:07.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 60000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "CI/CD",
+        "LLM",
+        "MCP",
+        "Python",
+        "RAG"
+      ],
+      "langReq": "de-fluent",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7914773",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7914773"
+      ],
+      "sources": [
+        "AI Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
     {
       "url": "https://www.linkedin.com/jobs/view/4370386899",
       "title": "Senior Test Automation Engineer (all genders) [Wien]",
@@ -32,7 +73,8 @@
       "publishedAt": "2026-11-27T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid"
+      "remoteMode": "onsite-or-hybrid",
+      "track": "sdet"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4370503347",
@@ -64,7 +106,8 @@
       "publishedAt": "2026-08-31T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid"
+      "remoteMode": "onsite-or-hybrid",
+      "track": "sdet"
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=28ede027e14d5ac1",
@@ -95,16 +138,17 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
+      "track": "sdet"
     },
     {
       "url": "https://www.karriere.at/jobs/7918484",
       "title": "Test Automation Engineer C# (m/f/x)",
       "company": "ADMIRAL Technologies",
       "source": "Testautomatisierung Wien",
+      "track": "sdet",
       "publishedAt": "2026-12-01T14:53:58.000Z",
       "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
@@ -143,13 +187,100 @@
         "Testautomatisierung Wien"
       ],
       "firstSeenAt": "2026-11-30T20:09:14.132483+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
       "lastCheckedAt": "2026-12-05T16:16:58.350Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7919180",
+      "title": "Lead Software Developer Python/Java (w/m/d)",
+      "company": "APG - Austrian Power Grid AG",
+      "source": "Python Developer Wien",
+      "track": "swe-python",
+      "publishedAt": "2026-12-02T14:44:47.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 72983,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "Angular",
+        "Django",
+        "Docker",
+        "Java",
+        "Kubernetes",
+        "Python",
+        "Spring"
+      ],
+      "langReq": "de-fluent",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7919180",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7919180"
+      ],
+      "sources": [
+        "Python Developer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7919186",
+      "title": "Senior DevOps Engineer – Developer Platform & CI/CD (w/m/d)",
+      "company": "APG - Austrian Power Grid AG",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-02T14:44:50.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 66341,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        ".NET",
+        "CI/CD",
+        "Git",
+        "Java",
+        "Kubernetes",
+        "Python",
+        "Terraform"
+      ],
+      "langReq": "de-basic",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7919186",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7919186"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "Python Developer Wien",
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4478110326",
@@ -182,7 +313,8 @@
       "publishedAt": "2026-10-21T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
-      "verificationReason": "HTTP 404 via Playwright"
+      "verificationReason": "HTTP 404 via Playwright",
+      "track": "sdet"
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=97a4abe5d10ac864",
@@ -213,10 +345,52 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7894414",
+      "title": "Platform Engineer*",
+      "company": "BAWAG Group",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-05T04:30:07.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 47256,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "AWS",
+        "Azure DevOps",
+        "CI/CD",
+        "Git",
+        "Jenkins",
+        "Kubernetes"
+      ],
+      "langReq": "de-basic",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7894414",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7894414"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4472810571",
@@ -248,7 +422,59 @@
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-10-01T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high"
+      "publishedAtConfidence": "high",
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7916882",
+      "title": "Senior Java Backend Engineer*",
+      "company": "BAWAG Group",
+      "source": "QA Engineer Wien",
+      "track": "swe-python",
+      "publishedAt": "2026-11-27T11:46:20.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 51948,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "CI/CD",
+        "Docker",
+        "Git",
+        "Java",
+        "Jenkins",
+        "Kafka",
+        "Kubernetes",
+        "LangChain",
+        "LLM",
+        "Microservices",
+        "Playwright",
+        "PostgreSQL",
+        "RAG",
+        "REST APIs",
+        "Spring"
+      ],
+      "langReq": "en",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7916882",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7916882"
+      ],
+      "sources": [
+        "QA Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4487034290",
@@ -280,7 +506,8 @@
       "sourceStatus": "retained-until-verified",
       "lastCheckedAt": "2026-12-05T16:16:58.350Z",
       "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4478503758",
@@ -312,7 +539,8 @@
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-10-12T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high"
+      "publishedAtConfidence": "high",
+      "track": "sdet"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4478090068",
@@ -343,10 +571,10 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 429 via Playwright"
+      "track": "sdet"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4474277920",
@@ -380,13 +608,61 @@
       "publishedAt": "2026-10-06T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
-      "verificationReason": "HTTP 429 via Playwright"
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7903997",
+      "title": "Senior Python & Java Developer (w/m/d)",
+      "company": "Bundesrechenzentrum GmbH",
+      "source": "Python Developer Wien",
+      "track": "swe-python",
+      "publishedAt": "2026-12-02T04:30:05.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 69012,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "FastAPI",
+        "Java",
+        "JavaScript",
+        "Kubernetes",
+        "LangChain",
+        "Next.js",
+        "Python",
+        "RAG",
+        "React",
+        "Redis",
+        "SQL",
+        "TypeScript"
+      ],
+      "langReq": "de-fluent",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7903997",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7903997"
+      ],
+      "sources": [
+        "Python Developer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
     },
     {
       "url": "https://www.karriere.at/jobs/7894228",
       "title": "Software Tester:in (w/m/d)",
       "company": "Bundesrechenzentrum GmbH",
       "source": "Software Tester Wien",
+      "track": "sdet",
       "publishedAt": "2026-10-13T13:43:32.000Z",
       "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
@@ -416,7 +692,7 @@
         "Software Tester Wien"
       ],
       "firstSeenAt": "2026-10-12T16:39:07.633310+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
       "consecutiveMisses": 0,
       "lastCheckedAt": "2026-12-05T16:16:58.350Z",
@@ -454,7 +730,8 @@
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-12-03T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high"
+      "publishedAtConfidence": "high",
+      "track": "sdet"
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=a83e87d75de9bac6",
@@ -485,10 +762,10 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
+      "track": "sdet"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4487896392",
@@ -520,7 +797,8 @@
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-11-11T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high"
+      "publishedAtConfidence": "high",
+      "track": "sdet"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4495291456",
@@ -553,7 +831,7 @@
       "publishedAt": "2026-11-26T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
-      "verificationReason": "HTTP 429 via Playwright"
+      "track": "sdet"
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=eba376f00f01818b",
@@ -584,10 +862,10 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
+      "track": "sdet"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4494873809",
@@ -614,16 +892,17 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 429 via Playwright"
+      "track": "sdet"
     },
     {
       "url": "https://www.karriere.at/jobs/10040976",
       "title": "Senior Software Tester:innen & Senior Testautomatisierer:innen (m/w/d) - Java, Playwright & KI",
       "company": "Dolpheen IT Solutions GmbH",
       "source": "Testautomatisierung Wien",
+      "track": "sdet",
       "publishedAt": "2026-12-02T11:37:53.000Z",
       "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
@@ -640,6 +919,7 @@
         "CI/CD",
         "ISTQB",
         "Java",
+        "LLM",
         "Playwright",
         "REST Assured",
         "Selenium",
@@ -658,7 +938,7 @@
         "Testautomatisierung Wien"
       ],
       "firstSeenAt": "2026-12-02T04:16:02.589769+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
@@ -667,36 +947,90 @@
       "consecutiveDeadChecks": 0
     },
     {
-      "url": "https://www.linkedin.com/jobs/view/4483430784",
-      "title": "Quality Engineer - EMEA MES Deployment & Site Readiness",
-      "company": "Eaton",
-      "source": "jobspy-linkedin",
-      "address": "Scheydgasse, 42, 1210, Katastralgemeinde Strebersdorf",
+      "url": "https://www.karriere.at/jobs/7870450",
+      "title": "Backend Developer (w/m/x)",
+      "company": "epunkt GmbH",
+      "source": "Python Developer Wien",
+      "track": "swe-python",
+      "publishedAt": "2026-12-04T04:30:07.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 53200,
+      "advertisedSalaryMax": 70000,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "range",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
       "city": "Wien",
       "zip": null,
-      "lat": 48.2837084,
-      "lng": 16.3733792,
-      "techStack": [],
-      "langReq": "unknown",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4483430784",
+      "techStack": [
+        ".NET",
+        "C#",
+        "CI/CD",
+        "Django",
+        "GraphQL",
+        "Java",
+        "Kubernetes",
+        "PostgreSQL",
+        "Python",
+        "Ruby"
+      ],
+      "langReq": "de-fluent",
+      "lat": 48.2121007,
+      "lng": 16.361668,
+      "id": "job-karriere-7870450",
       "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4483430784"
+        "https://www.karriere.at/jobs/7870450"
       ],
       "sources": [
-        "jobspy-linkedin"
+        "Python Developer Wien"
       ],
-      "firstSeenAt": "2026-10-30T13:58:12.882318+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
-      "publishedAt": "2026-11-21T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high"
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7855916",
+      "title": "Software Entwickler mit Fokus Python (w/m/x)",
+      "company": "epunkt GmbH",
+      "source": "Python Developer Wien",
+      "track": "swe-python",
+      "publishedAt": "2026-12-04T08:53:20.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 47600,
+      "advertisedSalaryMax": 56000,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "range",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "Docker",
+        "Git",
+        "JavaScript",
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "langReq": "de-fluent",
+      "lat": 48.2121007,
+      "lng": 16.361668,
+      "id": "job-karriere-7855916",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7855916"
+      ],
+      "sources": [
+        "Python Developer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=cffd55edee0c3f68",
@@ -730,13 +1064,14 @@
       "publishedAtConfidence": "high",
       "employmentType": "parttime",
       "remoteMode": "onsite-or-hybrid",
-      "verificationReason": "HTTP 403 via Playwright"
+      "track": "sdet"
     },
     {
       "url": "https://www.karriere.at/jobs/7893073",
       "title": "Software Tester (m/w/d)",
       "company": "ERGO Versicherung AG",
       "source": "Testautomatisierung Wien",
+      "track": "sdet",
       "publishedAt": "2026-10-12T09:49:00.000Z",
       "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
@@ -770,7 +1105,7 @@
         "Testautomatisierung Wien"
       ],
       "firstSeenAt": "2026-10-11T13:54:50.133386+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
@@ -806,11 +1141,134 @@
       "lastSeenAt": "2026-12-04T15:52:43.956428+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7896070",
+      "title": "SOC SIEM Platform Engineer - SIEM as Code (all humans)",
+      "company": "Erste Bank",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-02T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 55356,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Kollergerngasse, 1060, Mariahilf",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "CI/CD",
+        "Git"
+      ],
+      "langReq": "en",
+      "lat": 48.1986724,
+      "lng": 16.3513178,
+      "id": "job-karriere-7896070",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7896070"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10037894",
+      "title": "Fullstack AI Engineer (m/w/d)",
+      "company": "FiveSquare GmbH",
+      "source": "AI Engineer Wien",
+      "track": "ai-eng",
+      "publishedAt": "2026-11-30T23:00:00.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 56000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "Angular",
+        "CI/CD",
+        "Docker",
+        "Java",
+        "JavaScript",
+        "LLM",
+        "Python",
+        "RAG",
+        "React",
+        "REST APIs",
+        "SQL",
+        "Vue.js"
+      ],
+      "langReq": "de-fluent",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-10037894",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10037894"
+      ],
+      "sources": [
+        "AI Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7914215",
+      "title": "Data Platform Engineer - Service Reliability (m/w/d)",
+      "company": "Fronius",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-04T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 54439,
+      "advertisedSalaryMax": 69905,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "range",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Daumegasse, 1100, Katastralgemeinde Favoriten",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "Kubernetes",
+        "Python",
+        "SQL"
+      ],
+      "langReq": "de-basic",
+      "lat": 48.1653639,
+      "lng": 16.375847,
+      "id": "job-karriere-7914215",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7914215"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=1cb4f5fff7ff3cf1",
@@ -840,44 +1298,96 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
+      "track": "sdet"
     },
     {
-      "url": "https://at.indeed.com/viewjob?jk=87ecda6d5ca5bbc4",
-      "title": "Hardware Test Engineer (w/m/d)",
-      "company": "Hitachi Energy",
-      "source": "jobspy-indeed",
-      "address": "Handelskai, 92, 1200, Brigittenau",
+      "url": "https://www.karriere.at/jobs/7888156",
+      "title": "AI Developer (m/w/d)",
+      "company": "HDI Versicherung AG",
+      "source": "Python Developer Wien",
+      "track": "ai-eng",
+      "publishedAt": "2026-12-04T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 46944,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
       "city": "Wien",
       "zip": null,
-      "lat": 48.2420895,
-      "lng": 16.3836777,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-10-15T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "employmentType": "fulltime",
-      "remoteMode": "remote",
-      "id": "job-indeed-87ecda6d5ca5bbc4",
+      "techStack": [
+        "AWS",
+        "Docker",
+        "FastAPI",
+        "Java",
+        "LLM",
+        "Python",
+        "RAG"
+      ],
+      "langReq": "de-basic",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7888156",
       "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=87ecda6d5ca5bbc4"
+        "https://www.karriere.at/jobs/7888156"
       ],
       "sources": [
-        "jobspy-indeed"
+        "Python Developer Wien"
       ],
-      "firstSeenAt": "2026-10-16T12:13:10.893015+00:00",
-      "lastSeenAt": "2026-10-19T14:30:12.520889+00:00",
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10040941",
+      "title": "AI Engineer (w/m/d)",
+      "company": "Helvetia Versicherungen AG",
+      "source": "AI Engineer Wien",
+      "track": "ai-eng",
+      "publishedAt": "2026-12-02T10:02:23.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 55000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": "1010",
+      "techStack": [
+        "AWS",
+        "CI/CD",
+        "Docker",
+        "Git",
+        "LLM",
+        "Python",
+        "RAG"
+      ],
+      "langReq": "de-fluent",
+      "lat": 48.2100072,
+      "lng": 16.3697034,
+      "id": "job-karriere-10041057",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10041057",
+        "https://www.karriere.at/jobs/10040941"
+      ],
+      "sources": [
+        "AI Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
+      "sourceStatus": "healthy"
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=2b8c5f56a19f6f41",
@@ -908,42 +1418,10 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4477385641",
-      "title": "Hardware Test Engineer (w/m/d)",
-      "company": "Hitachi Rail",
-      "source": "jobspy-linkedin",
-      "address": "Handelskai, 92, 1200, Brigittenau",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.2420895,
-      "lng": 16.3836777,
-      "techStack": [],
-      "langReq": "unknown",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4477385641",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4477385641"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-10-17T11:32:05.450906+00:00",
-      "lastSeenAt": "2026-10-19T14:30:12.520889+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "publishedAt": "2026-10-16T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high"
+      "track": "sdet"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4478610403",
@@ -976,47 +1454,7 @@
       "publishedAt": "2026-10-19T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
-      "verificationReason": "HTTP 429 via Playwright"
-    },
-    {
-      "url": "https://www.karriere.at/jobs/10037522",
-      "title": "Hardware Test Engineer (w/m/d)",
-      "company": "Hitachi Rail Austria GmbH",
-      "source": "Software Tester Wien",
-      "publishedAt": "2026-10-29T14:06:27.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 60000,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "techStack": [
-        ".NET",
-        "Java"
-      ],
-      "langReq": "de-fluent",
-      "lat": null,
-      "lng": null,
-      "id": "job-karriere-10037522",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/10037522"
-      ],
-      "sources": [
-        "Software Tester Wien"
-      ],
-      "firstSeenAt": "2026-10-29T14:03:51.899255+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
-      "sourceStatus": "healthy"
+      "track": "sdet"
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=fedbf59b9fa31180",
@@ -1049,7 +1487,7 @@
       "publishedAtSource": "jobspy-indeed-date-posted",
       "publishedAtConfidence": "high",
       "remoteMode": "onsite-or-hybrid",
-      "verificationReason": "HTTP 403 via Playwright"
+      "track": "sdet"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4488131517",
@@ -1081,13 +1519,15 @@
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-11-27T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high"
+      "publishedAtConfidence": "high",
+      "track": "sdet"
     },
     {
       "url": "https://www.karriere.at/jobs/7906643",
       "title": "Software Test Engineer für Agile Entwicklung (m/w/x)",
       "company": "ITSV GmbH",
       "source": "Software Tester Wien",
+      "track": "sdet",
       "publishedAt": "2026-11-06T11:46:32.000Z",
       "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
@@ -1129,7 +1569,7 @@
         "Testautomatisierung Wien"
       ],
       "firstSeenAt": "2026-11-05T15:17:58.051732+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
@@ -1138,7 +1578,7 @@
       "consecutiveDeadChecks": 0
     },
     {
-      "url": "https://www.linkedin.com/jobs/view/4498896598",
+      "url": "https://www.linkedin.com/jobs/view/4484655930",
       "title": "Senior Softwaretester (m/w/d)",
       "company": "IVM Technical Consultants",
       "source": "jobspy-linkedin",
@@ -1167,7 +1607,45 @@
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-11-03T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high"
+      "publishedAtConfidence": "high",
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10033971",
+      "title": "IT Application Manager & AI Engineer (w/m/d)",
+      "company": "IW Group GmbH",
+      "source": "AI Engineer Wien",
+      "track": "ai-eng",
+      "publishedAt": "2026-12-03T23:00:00.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 49000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "JavaScript",
+        "SQL"
+      ],
+      "langReq": "en",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-10033971",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10033971"
+      ],
+      "sources": [
+        "AI Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4489743050",
@@ -1200,7 +1678,8 @@
       "publishedAt": "2026-11-16T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
-      "verificationReason": "HTTP 404 via Playwright"
+      "verificationReason": "HTTP 404 via Playwright",
+      "track": "sdet"
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=4ff25f479e81fe88",
@@ -1231,10 +1710,10 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
+      "track": "sdet"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4495020274",
@@ -1267,50 +1746,15 @@
       "publishedAt": "2026-11-26T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
-      "verificationReason": "HTTP 404 via Playwright"
-    },
-    {
-      "url": "https://www.karriere.at/jobs/7898692",
-      "title": "EMC/EMV Test Engineer (all genders)",
-      "company": "MELECS EWS GmbH",
-      "source": "Software Tester Wien",
-      "publishedAt": "2026-10-31T04:30:05.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 50000,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "techStack": [],
-      "langReq": "de-fluent",
-      "lat": 48.203565,
-      "lng": 16.4352268,
-      "id": "job-karriere-7898692",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/7898692"
-      ],
-      "sources": [
-        "Software Tester Wien"
-      ],
-      "firstSeenAt": "2026-10-30T13:58:12.882318+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
-      "sourceStatus": "healthy"
+      "verificationReason": "HTTP 404 via Playwright",
+      "track": "sdet"
     },
     {
       "url": "https://www.karriere.at/jobs/7919252",
       "title": "Validation Test Engineer Automotive – Elektrische Validierung (all genders)",
       "company": "MELECS EWS GmbH",
       "source": "Software Tester Wien",
+      "track": "sdet",
       "publishedAt": "2026-12-02T14:46:55.000Z",
       "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
@@ -1335,7 +1779,7 @@
         "Software Tester Wien"
       ],
       "firstSeenAt": "2026-12-02T04:16:02.589769+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
       "consecutiveMisses": 0,
       "lastCheckedAt": "2026-12-05T16:16:58.350Z",
@@ -1374,279 +1818,101 @@
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "remoteMode": "onsite-or-hybrid",
-      "verificationReason": "HTTP 429 via Playwright"
+      "track": "sdet"
     },
     {
-      "url": "https://www.linkedin.com/jobs/view/4492183012",
-      "title": "Senior QA Engineer (m/w/d) & Testautomation - Plattformservices",
-      "company": "PKE",
-      "source": "jobspy-linkedin",
-      "address": "Computerstraße, 6, 1100, KG Inzersdorf Stadt",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1591557,
-      "lng": 16.3401205,
-      "techStack": [],
-      "langReq": "unknown",
-      "id": "job-linkedin-4434643740",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4492183012"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-08-14T23:31:35.399730+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
-      "publishedAt": "2026-11-23T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "url": "https://www.karriere.at/jobs/7908563",
+      "title": "Senior MariaDB Platform Engineer (m/w/d)",
+      "company": "Michael Page International Austria GmbH",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-11-30T04:30:04.000Z",
+      "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4490417560",
-      "title": "Senior Test Automation Engineer (m/w/d) - Gefahrenmanagementsysteme",
-      "company": "PKE",
-      "source": "jobspy-linkedin",
-      "address": "Computerstraße, 6, 1100, KG Inzersdorf Stadt",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1591557,
-      "lng": 16.3401205,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-11-23T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4490417560",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4490417560"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-11-19T16:32:26.754659+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://at.indeed.com/viewjob?jk=50dd3fedc025e899",
-      "title": "Test Automation Engineer - Senior Consultant (m,w,d)",
-      "company": "QESTIT",
-      "source": "jobspy-indeed",
-      "address": "Wien, W, AT",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1822872,
-      "lng": 16.3923295,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-08-21T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-indeed-50dd3fedc025e899",
-      "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=50dd3fedc025e899"
-      ],
-      "sources": [
-        "jobspy-indeed"
-      ],
-      "firstSeenAt": "2026-10-25T12:28:28.356341+00:00",
-      "lastSeenAt": "2026-11-23T19:08:54.911116+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4491612517",
-      "title": "Test Automation Engineer - Senior Consultant (m,w,d)",
-      "company": "QESTIT DACH",
-      "source": "jobspy-linkedin",
-      "address": "Vienna, Vienna",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1857192,
-      "lng": 16.4221587,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-11-19T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4454613181",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4491612517"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-08-29T13:03:00.985449+00:00",
-      "lastSeenAt": "2026-11-30T20:09:14.132483+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "LinkedIn inactive message"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4494558000",
-      "title": "Test Automation Engineer mit TOSCA – Senior Consultant (m,w,d)",
-      "company": "QESTIT DACH",
-      "source": "jobspy-linkedin",
+      "advertisedSalaryMin": 70000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
       "address": "Wien",
       "city": "Wien",
       "zip": null,
-      "lat": 48.2117568,
-      "lng": 16.3728768,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-11-30T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4459971157",
+      "techStack": [
+        "Helm",
+        "Kubernetes",
+        "MongoDB"
+      ],
+      "langReq": "de-basic",
+      "lat": 48.2251975,
+      "lng": 16.3559533,
+      "id": "job-karriere-7908563",
       "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4494558000"
+        "https://www.karriere.at/jobs/7908563"
       ],
       "sources": [
-        "jobspy-linkedin"
+        "Platform Engineer Wien"
       ],
-      "firstSeenAt": "2026-08-19T07:43:31.555750+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "LinkedIn inactive message"
+      "consecutiveMisses": 0
     },
     {
-      "url": "https://at.indeed.com/viewjob?jk=111fee8b2460cbf3",
-      "title": "Senior Test Engineer",
-      "company": "Qualysoft",
-      "source": "jobspy-indeed",
-      "address": "Wien, W, AT",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1822872,
-      "lng": 16.3923295,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-11-09T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-indeed-f325b66dcfd66c54",
-      "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=111fee8b2460cbf3"
-      ],
-      "sources": [
-        "jobspy-indeed"
-      ],
-      "firstSeenAt": "2026-11-09T17:19:42.209215+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://at.indeed.com/viewjob?jk=ec6d55f3efb2c384",
-      "title": "Expert Testautomatisierung (f/m/d)",
-      "company": "Qualysoft GmbH",
-      "source": "jobspy-indeed",
-      "address": "Neutorgasse 12/14, 1010 Wien",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.2146932,
-      "lng": 16.3690891,
-      "id": "job-indeed-ec6d55f3efb2c384",
-      "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=ec6d55f3efb2c384"
-      ],
-      "sources": [
-        "jobspy-indeed"
-      ],
-      "techStack": [],
-      "langReq": "unknown",
-      "firstSeenAt": "2026-08-14T08:21:12.807882+00:00",
-      "lastSeenAt": "2026-08-21T07:46:09.774019+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "publishedAt": "2026-07-22T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "remote",
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://at.indeed.com/viewjob?jk=f9a90b9c8e7870ef",
-      "title": "Test Automation Engineer (m/w/d)",
-      "company": "Qualysoft GmbH",
-      "source": "jobspy-indeed",
-      "address": "Wien, W, AT",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1822872,
-      "lng": 16.3923295,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-11-06T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-indeed-f9a90b9c8e7870ef",
-      "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=f9a90b9c8e7870ef"
-      ],
-      "sources": [
-        "jobspy-indeed"
-      ],
-      "firstSeenAt": "2026-11-07T13:51:09.411471+00:00",
-      "lastSeenAt": "2026-11-08T14:11:51.386488+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://www.karriere.at/jobs/10035743",
-      "title": "Spiele-Software-Tester (m/w/x)",
-      "company": "Rabcat Computer Graphics GmbH",
-      "source": "Software Tester Wien",
-      "publishedAt": "2026-10-13T07:51:00.000Z",
+      "url": "https://www.karriere.at/jobs/7918964",
+      "title": "Software Entwickler (Python) im QA Bereich (m/w/d)",
+      "company": "Michael Page International Austria GmbH",
+      "source": "Python Developer Wien",
+      "track": "swe-python",
+      "publishedAt": "2026-12-02T11:46:49.000Z",
       "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 34000,
+      "advertisedSalaryMin": 47600,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "listing-text",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "CI/CD",
+        "Git",
+        "Java",
+        "Python",
+        "Robot Framework",
+        "Tosca"
+      ],
+      "langReq": "en",
+      "lat": 48.2251975,
+      "lng": 16.3559533,
+      "id": "job-karriere-7918964",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7918964"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "QA Engineer Wien",
+        "Testautomatisierung Wien",
+        "Python Developer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10037729",
+      "title": "AI & Automation Engineer (f/m/x)",
+      "company": "MP Corporate Finance GmbH",
+      "source": "AI Engineer Wien",
+      "track": "sdet",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 44002,
       "advertisedSalaryMax": null,
       "advertisedSalaryCurrency": "EUR",
       "advertisedSalaryPeriod": "year",
@@ -1657,873 +1923,26 @@
       "zip": null,
       "techStack": [
         ".NET",
-        "Java",
-        "Manual Testing",
-        "TypeScript"
-      ],
-      "langReq": "de-basic",
-      "lat": null,
-      "lng": null,
-      "id": "job-karriere-10035743",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/10035743"
-      ],
-      "sources": [
-        "Test Automation Wien",
-        "Software Tester Wien",
-        "Testautomatisierung Wien"
-      ],
-      "firstSeenAt": "2026-10-12T16:39:07.633310+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4498118798",
-      "title": "Quality Engineer (m/w/d)",
-      "company": "Rheinmetall",
-      "source": "jobspy-linkedin",
-      "address": "Seybelgasse, 1230, Katastralgemeinde Liesing",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1392809,
-      "lng": 16.295877,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-12-03T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4498118798",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4498118798"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 429 via Playwright"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4461292601",
-      "title": "QA Mobile Automation Engineer - Freelancer (m/f/d)",
-      "company": "Roche",
-      "source": "jobspy-linkedin",
-      "address": "Wipplingerstraße, 27, 1010, Innere Stadt",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.2131934,
-      "lng": 16.367351,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-11-25T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "employmentType": "fulltime",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-indeed-26b1c418e3d6da13",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4461292601"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-09-01T12:27:19.288852+00:00",
-      "lastSeenAt": "2026-11-29T16:12:16.996655+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 429 via Playwright"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4465878364",
-      "title": "Senior Backend QA Engineer - Freelancer (m/f/d)",
-      "company": "Roche",
-      "source": "jobspy-linkedin",
-      "address": "Vienna, Vienna",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1857192,
-      "lng": 16.4221587,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-11-14T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "employmentType": "fulltime",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-indeed-4e680b0562705ae3",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4465878364"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-09-11T12:07:28.681839+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 429 via Playwright"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4482125539",
-      "title": "Senior CI/CD Automation Engineer",
-      "company": "Roche",
-      "source": "jobspy-linkedin",
-      "address": "Vienna, Vienna",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1857192,
-      "lng": 16.4221587,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4482125539",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4482125539"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-11-27T17:25:14.006037+00:00",
-      "lastSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 429 via Playwright"
-    },
-    {
-      "url": "https://at.indeed.com/viewjob?jk=978313f9eb017203",
-      "title": "Software Testingenieur (Embedded Systems)",
-      "company": "Schiebel Corporation",
-      "source": "jobspy-indeed",
-      "address": "Thaliastraße, 157, 1160, Katastralgemeinde Ottakring",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.213192,
-      "lng": 16.303243,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-09-17T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "employmentType": "fulltime",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-indeed-978313f9eb017203",
-      "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=978313f9eb017203"
-      ],
-      "sources": [
-        "jobspy-indeed"
-      ],
-      "firstSeenAt": "2026-09-18T12:09:55.363985+00:00",
-      "lastSeenAt": "2026-10-12T16:39:07.633310+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4491838735",
-      "title": "Test Engineer",
-      "company": "SCIENTIFIC GAMES",
-      "source": "jobspy-linkedin",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1669135,
-      "lng": 16.2851061,
-      "techStack": [],
-      "langReq": "unknown",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4491838735",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4491838735"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-11-18T16:23:32.768413+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "publishedAt": "2026-11-18T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "verificationReason": "HTTP 429 via Playwright"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4491688954",
-      "title": "Software QA Automation Engineer",
-      "company": "SEA.AI",
-      "source": "jobspy-linkedin",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1976026,
-      "lng": 16.3597565,
-      "techStack": [],
-      "langReq": "unknown",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4476016816",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4491688954"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-10-12T16:39:07.633310+00:00",
-      "lastSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4496325494",
-      "title": "Test Engineer (m/w/x)",
-      "company": "Senior Quality - Jobplattform 45plus",
-      "source": "jobspy-linkedin",
-      "address": "Leopoldstadt, Vienna",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.2006384,
-      "lng": 16.4268953,
-      "techStack": [],
-      "langReq": "unknown",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4496325494",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4496325494"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-11-30T20:09:14.132483+00:00",
-      "lastSeenAt": "2026-11-30T20:09:14.132483+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4493303130",
-      "title": "Quality Engineer",
-      "company": "Snap Inc.",
-      "source": "jobspy-linkedin",
-      "address": "Kölblgasse 8-10, 1030 Wien",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1908055,
-      "lng": 16.3865427,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-11-21T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "employmentType": "fulltime",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-indeed-763dc1f5ae827a08",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4493303130"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-09-25T12:41:47.882931+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.karriere.at/jobs/7893691",
-      "title": "Test Engineer (m/w/d)",
-      "company": "Software Daten Service Gesellschaft m.b.H.",
-      "source": "Software Tester Wien",
-      "publishedAt": "2026-10-13T05:52:46.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 45738,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "techStack": [
-        "Agile",
-        "C#",
-        "CI/CD",
-        "Java",
-        "Kafka",
-        "Kubernetes",
+        "Git",
+        "LLM",
+        "Python",
+        "REST APIs",
         "SQL"
       ],
-      "langReq": "de-basic",
-      "lat": 48.1867515,
-      "lng": 16.4032705,
-      "id": "job-karriere-7893691",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/7893691"
-      ],
-      "sources": [
-        "Software Tester Wien"
-      ],
-      "firstSeenAt": "2026-10-12T16:39:07.633310+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
-      "sourceStatus": "healthy"
-    },
-    {
-      "url": "https://www.karriere.at/jobs/7901812",
-      "title": "Test Engineer – Retail ERP Plattform (m/w/d)",
-      "company": "SPAR ICS – Information & Communication Services",
-      "source": "Testautomatisierung Wien",
-      "publishedAt": "2026-11-28T04:30:07.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 45000,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "techStack": [
-        "Cypress",
-        "Selenium"
-      ],
-      "langReq": "de-fluent",
-      "lat": 48.1662603,
-      "lng": 16.3818866,
-      "id": "job-karriere-7901812",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/7901812"
-      ],
-      "sources": [
-        "Test Automation Wien",
-        "Software Tester Wien",
-        "Testautomatisierung Wien"
-      ],
-      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4495977536",
-      "title": "Test Automation Engineer (m/w/d) | Banking",
-      "company": "Specific-Group Austria",
-      "source": "jobspy-linkedin",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.2110128,
-      "lng": 16.3721345,
-      "techStack": [],
-      "langReq": "unknown",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4495977536",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4495977536"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-11-30T20:09:14.132483+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "publishedAt": "2026-11-30T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "verificationReason": "HTTP 429 via Playwright"
-    },
-    {
-      "url": "https://at.indeed.com/viewjob?jk=bb543e9357c1bd03",
-      "title": "Software Test Engineer",
-      "company": "Speech Processing Solutions GmbH",
-      "source": "jobspy-indeed",
-      "address": "Frankenberggasse, 13, 1040, Wieden",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1974447,
-      "lng": 16.3677852,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-09-01T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "employmentType": "fulltime",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-indeed-bb543e9357c1bd03",
-      "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=bb543e9357c1bd03"
-      ],
-      "sources": [
-        "jobspy-indeed"
-      ],
-      "firstSeenAt": "2026-09-02T12:02:40.705969+00:00",
-      "lastSeenAt": "2026-09-22T12:29:15.293311+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://www.karriere.at/jobs/10039141",
-      "title": "Softwaretester (m/w/d)",
-      "company": "Sportsbook Software GmbH",
-      "source": "Testautomatisierung Wien",
-      "publishedAt": "2026-11-16T08:29:47.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 49000,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Donaustadt, 1220 Wien",
-      "city": "Wien",
-      "zip": "1220",
-      "techStack": [
-        "Confluence",
-        "ISTQB",
-        "Jira",
-        "Playwright"
-      ],
-      "langReq": "de-basic",
-      "lat": 48.2143607,
-      "lng": 16.4860715,
-      "id": "job-karriere-10039141",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/10039141"
-      ],
-      "sources": [
-        "Test Automation Wien",
-        "Testautomatisierung Wien"
-      ],
-      "firstSeenAt": "2026-11-15T14:38:03.620897+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.karriere.at/jobs/10038219",
-      "title": "Software Test-Engineer (m/w/d)",
-      "company": "SV-Chipkarten Betriebs- und Errichtungsges.m.b.H.",
-      "source": "Software Tester Wien",
-      "publishedAt": "2026-11-05T12:44:04.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 45738,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Leopoldstadt, 1020 Wien",
-      "city": "Wien",
-      "zip": "1020",
-      "techStack": [
-        "ISTQB",
-        "JUnit",
-        "Tosca"
-      ],
-      "langReq": "de-basic",
-      "lat": 48.2006384,
-      "lng": 16.4268953,
-      "id": "job-karriere-10038219",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/10038219"
-      ],
-      "sources": [
-        "Test Automation Wien",
-        "Software Tester Wien"
-      ],
-      "firstSeenAt": "2026-11-04T15:16:25.607739+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://at.indeed.com/viewjob?jk=51e7a73ebac6c69f",
-      "title": "Test Automation Engineer Regression Testing (m/w/d)",
-      "company": "T-Mobile",
-      "source": "jobspy-indeed",
-      "address": "Wien, W, AT",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1822872,
-      "lng": 16.3923295,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-11-18T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "employmentType": "fulltime",
-      "remoteMode": "remote",
-      "id": "job-indeed-51e7a73ebac6c69f",
-      "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=51e7a73ebac6c69f"
-      ],
-      "sources": [
-        "jobspy-indeed"
-      ],
-      "firstSeenAt": "2026-11-19T16:32:26.754659+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://at.indeed.com/viewjob?jk=e2c9ee7b26da1019",
-      "title": "Test Engineer (m/w/d)",
-      "company": "T-Mobile",
-      "source": "jobspy-indeed",
-      "address": "Landstraßer Hauptstraße, 1030, Landstraße",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.200323,
-      "lng": 16.393364,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-10-16T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "employmentType": "fulltime",
-      "remoteMode": "remote",
-      "id": "job-indeed-e2c9ee7b26da1019",
-      "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=e2c9ee7b26da1019"
-      ],
-      "sources": [
-        "jobspy-indeed"
-      ],
-      "firstSeenAt": "2026-10-17T11:32:05.450906+00:00",
-      "lastSeenAt": "2026-11-14T14:03:18.009626+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://at.indeed.com/viewjob?jk=0f4ed31b4f1b55de",
-      "title": "Software Tester / QA Engineer | Wien / Klagenfurt | 20h / Woche | all genders",
-      "company": "Tailored Apps GmbH",
-      "source": "jobspy-indeed",
-      "address": "Liechtensteinstraße, 12, 1090, Alsergrund",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.2174991,
-      "lng": 16.3623583,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-09-22T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "employmentType": "parttime",
-      "remoteMode": "remote",
-      "id": "job-indeed-0f4ed31b4f1b55de",
-      "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=0f4ed31b4f1b55de"
-      ],
-      "sources": [
-        "jobspy-indeed"
-      ],
-      "firstSeenAt": "2026-09-23T12:40:13.626303+00:00",
-      "lastSeenAt": "2026-10-01T14:21:32.074507+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://at.indeed.com/viewjob?jk=e0a0efc3414bfaba",
-      "title": "Senior QA Engineer",
-      "company": "TechBiz Global GmbH",
-      "source": "jobspy-indeed",
-      "address": "Wien, W, AT",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1822872,
-      "lng": 16.3923295,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-08-18T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "employmentType": "fulltime",
-      "remoteMode": "remote",
-      "id": "job-indeed-e0a0efc3414bfaba",
-      "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=e0a0efc3414bfaba"
-      ],
-      "sources": [
-        "jobspy-indeed"
-      ],
-      "firstSeenAt": "2026-08-19T07:43:31.555750+00:00",
-      "lastSeenAt": "2026-08-24T08:01:18.214137+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4495472805",
-      "title": "German speaker Senior Test Automation Engineer - project",
-      "company": "techPEOPLE Group",
-      "source": "jobspy-linkedin",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
+      "langReq": "en",
       "lat": null,
       "lng": null,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-12-03T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4495472805",
+      "id": "job-karriere-10037729",
       "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4495472805"
+        "https://www.karriere.at/jobs/10037729"
       ],
       "sources": [
-        "jobspy-linkedin"
+        "AI Engineer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4479025464",
-      "title": "Test Engineer (m/f/d) - Tieto Tech Consulting",
-      "company": "Tieto",
-      "source": "jobspy-linkedin",
-      "address": "Thomas-Klestil-Platz 13, 1030 Wien",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1926272,
-      "lng": 16.4131233,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-11-03T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "employmentType": "fulltime",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-indeed-6de45ccc6a9973bf",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4479025464"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-10-14T12:48:40.482563+00:00",
-      "lastSeenAt": "2026-11-23T19:08:54.911116+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4475038110",
-      "title": "Senior Software Test Engineer - Industrial IoT & Edge Solutions (m/w/d)",
-      "company": "TTTECH",
-      "source": "jobspy-linkedin",
-      "address": "Schönbrunner Straße, 1040, Wieden",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1956123,
-      "lng": 16.3619001,
-      "techStack": [],
-      "langReq": "unknown",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4475038110",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4475038110"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-10-03T12:21:52.483888+00:00",
-      "lastSeenAt": "2026-10-29T14:03:51.899255+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "publishedAt": "2026-10-24T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "verificationReason": "HTTP 429 via Playwright"
-    },
-    {
-      "url": "https://at.indeed.com/viewjob?jk=0c2a2ff3dfc5bd03",
-      "title": "Senior Software Test Engineer - Industrial IoT & Edge Solutions (m/w/d)",
-      "company": "TTTech Computertechnik AG",
-      "source": "jobspy-indeed",
-      "address": "Schönbrunner Straße, 7, 1040, Wieden",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1950348,
-      "lng": 16.3613907,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-10-02T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "remote",
-      "id": "job-indeed-0c2a2ff3dfc5bd03",
-      "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=0c2a2ff3dfc5bd03"
-      ],
-      "sources": [
-        "jobspy-indeed"
-      ],
-      "firstSeenAt": "2026-10-03T12:21:52.483888+00:00",
-      "lastSeenAt": "2026-10-04T13:09:14.430031+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://www.karriere.at/jobs/7919771",
-      "title": "QA Engineer (m/w/d)",
-      "company": "XXXLdigital – Part of XXXL Group",
-      "source": "QA Engineer Wien",
-      "publishedAt": "2026-08-09T03:30:05.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 35000,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "techStack": [
-        "C#",
-        "Python"
-      ],
-      "langReq": "de-fluent",
-      "lat": null,
-      "lng": null,
-      "id": "job-karriere-7852610",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/7852610",
-        "https://www.karriere.at/jobs/7919771"
-      ],
-      "sources": [
-        "QA Engineer Wien",
-        "Test Automation Wien"
-      ],
-      "firstSeenAt": "2026-08-14T08:21:12.807882+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
+      "consecutiveMisses": 0
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=bea08858e18afb43",
@@ -2549,15 +1968,15 @@
         "jobspy-indeed"
       ],
       "firstSeenAt": "2026-11-27T17:25:14.006037+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "lastSeenAt": "2026-12-04T15:52:43.956428+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
       "reportedSalary": 62,
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 403 via Playwright"
+      "track": "sdet"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4453567798",
@@ -2584,19 +2003,60 @@
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
       "reportedSalary": 62,
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-08-25T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid"
+      "remoteMode": "onsite-or-hybrid",
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7875520",
+      "title": "Senior Platform Engineer Data Integration (w/m/d)",
+      "company": "ÖBB-Konzern",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-11-29T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 56854,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Leopoldstadt, 1020 Wien",
+      "city": "Wien",
+      "zip": "1020",
+      "techStack": [
+        "CI/CD",
+        "Git",
+        "Kafka",
+        "SOAP"
+      ],
+      "langReq": "de-basic",
+      "lat": 48.2006384,
+      "lng": 16.4268953,
+      "id": "job-karriere-7875520",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7875520"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
     },
     {
       "url": "https://www.karriere.at/jobs/7917086",
       "title": "Senior Software Testautomation Engineer (m/w/x) - Backend",
       "company": "ÖBB-Konzern",
       "source": "Testautomatisierung Wien",
+      "track": "sdet",
       "publishedAt": "2026-11-29T23:00:00.000Z",
       "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
@@ -2634,12 +2094,12 @@
         "Testautomatisierung Wien"
       ],
       "firstSeenAt": "2026-11-29T16:12:16.996655+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
       "reportedSalary": 62,
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -2648,6 +2108,7 @@
       "title": "Senior Software Testautomation Engineer (m/w/x) - Frontend",
       "company": "ÖBB-Konzern",
       "source": "Testautomatisierung Wien",
+      "track": "sdet",
       "publishedAt": "2026-11-27T11:52:59.000Z",
       "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
@@ -2683,12 +2144,12 @@
         "Testautomatisierung Wien"
       ],
       "firstSeenAt": "2026-11-26T17:41:57.978754+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
       "reportedSalary": 62,
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -2697,6 +2158,7 @@
       "title": "Test Engineer (m/w/x)",
       "company": "ÖBB-Konzern",
       "source": "Software Tester Wien",
+      "track": "sdet",
       "publishedAt": "2026-08-16T22:00:00.000Z",
       "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
@@ -2731,12 +2193,12 @@
         "Software Tester Wien"
       ],
       "firstSeenAt": "2026-08-24T08:01:18.214137+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
       "reportedSalary": 62,
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -2765,16 +2227,17 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 429 via Playwright"
+      "track": "sdet"
     },
     {
       "url": "https://www.karriere.at/jobs/10038944",
       "title": "Test Automation Engineer:in (all genders)",
       "company": "Österreichische Beamtenversicherung, VVaG (ÖBV)",
       "source": "Testautomatisierung Wien",
+      "track": "sdet",
       "publishedAt": "2026-11-12T09:53:01.000Z",
       "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
@@ -2806,13 +2269,1675 @@
         "Testautomatisierung Wien"
       ],
       "firstSeenAt": "2026-11-11T15:02:06.164326+00:00",
-      "lastSeenAt": "2026-12-05T16:09:27.942Z",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7895806",
+      "title": "Cloud Data Platform Engineer (m/w/d)",
+      "company": "Österreichische Glasfaser-Infrastrukturgesellschaft",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-04T04:30:05.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 70000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Heldenplatz, 1010, Innere Stadt",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "CI/CD",
+        "Python",
+        "SQL"
+      ],
+      "langReq": "de-fluent",
+      "lat": 48.205376,
+      "lng": 16.3652818,
+      "id": "job-karriere-7895806",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7895806"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7908338",
+      "title": "Data Scientist & AI Engineer (all genders)",
+      "company": "Österreichische Lotterien",
+      "source": "MLOps Wien",
+      "track": "ai-eng",
+      "publishedAt": "2026-11-30T04:30:04.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 55000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Heldenplatz, 1010, Innere Stadt",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "AWS",
+        "CI/CD",
+        "Jira",
+        "LangChain",
+        "Python",
+        "PyTorch",
+        "RAG",
+        "SQL"
+      ],
+      "langReq": "de-fluent",
+      "lat": 48.205376,
+      "lng": 16.3652818,
+      "id": "job-karriere-7908338",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7908338"
+      ],
+      "sources": [
+        "AI Engineer Wien",
+        "MLOps Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4492183012",
+      "title": "Senior QA Engineer (m/w/d) & Testautomation - Plattformservices",
+      "company": "PKE",
+      "source": "jobspy-linkedin",
+      "address": "Computerstraße, 6, 1100, KG Inzersdorf Stadt",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1591557,
+      "lng": 16.3401205,
+      "techStack": [],
+      "langReq": "unknown",
+      "id": "job-linkedin-4434643740",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4492183012"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-08-14T23:31:35.399730+00:00",
+      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "publishedAt": "2026-11-23T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4490417560",
+      "title": "Senior Test Automation Engineer (m/w/d) - Gefahrenmanagementsysteme",
+      "company": "PKE",
+      "source": "jobspy-linkedin",
+      "address": "Computerstraße, 6, 1100, KG Inzersdorf Stadt",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1591557,
+      "lng": 16.3401205,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-23T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4490417560",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4490417560"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-11-19T16:32:26.754659+00:00",
+      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10040053",
+      "title": "Senior Platform Engineer - Linux, Kubernetes & Infrastructure (m/w/d)",
+      "company": "PORR Group",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 60000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Sonnenallee, 122, 1220, Katastralgemeinde Aspern",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "CI/CD",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "langReq": "de-fluent",
+      "lat": 48.2273756,
+      "lng": 16.5107786,
+      "id": "job-karriere-10040053",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10040053"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=50dd3fedc025e899",
+      "title": "Test Automation Engineer - Senior Consultant (m,w,d)",
+      "company": "QESTIT",
+      "source": "jobspy-indeed",
+      "address": "Wien, W, AT",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1822872,
+      "lng": 16.3923295,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-08-21T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-indeed-50dd3fedc025e899",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=50dd3fedc025e899"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-10-25T12:28:28.356341+00:00",
+      "lastSeenAt": "2026-11-23T19:08:54.911116+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4491612517",
+      "title": "Test Automation Engineer - Senior Consultant (m,w,d)",
+      "company": "QESTIT DACH",
+      "source": "jobspy-linkedin",
+      "address": "Vienna, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1857192,
+      "lng": 16.4221587,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-19T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4454613181",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4491612517"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-08-29T13:03:00.985449+00:00",
+      "lastSeenAt": "2026-11-30T20:09:14.132483+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "verificationReason": "LinkedIn inactive message",
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4494558000",
+      "title": "Test Automation Engineer mit TOSCA – Senior Consultant (m,w,d)",
+      "company": "QESTIT DACH",
+      "source": "jobspy-linkedin",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2117568,
+      "lng": 16.3728768,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4459971157",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4494558000"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-08-19T07:43:31.555750+00:00",
+      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "verificationReason": "LinkedIn inactive message",
+      "track": "sdet"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=111fee8b2460cbf3",
+      "title": "Senior Test Engineer",
+      "company": "Qualysoft",
+      "source": "jobspy-indeed",
+      "address": "Wien, W, AT",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1822872,
+      "lng": 16.3923295,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-09T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-indeed-f325b66dcfd66c54",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=111fee8b2460cbf3"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-11-09T17:19:42.209215+00:00",
+      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=ec6d55f3efb2c384",
+      "title": "Expert Testautomatisierung (f/m/d)",
+      "company": "Qualysoft GmbH",
+      "source": "jobspy-indeed",
+      "address": "Neutorgasse 12/14, 1010 Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2146932,
+      "lng": 16.3690891,
+      "id": "job-indeed-ec6d55f3efb2c384",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=ec6d55f3efb2c384"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "techStack": [],
+      "langReq": "unknown",
+      "firstSeenAt": "2026-08-14T08:21:12.807882+00:00",
+      "lastSeenAt": "2026-08-21T07:46:09.774019+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "error",
+      "consecutiveDeadChecks": 0,
+      "publishedAt": "2026-07-22T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "remote",
+      "track": "sdet"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=f9a90b9c8e7870ef",
+      "title": "Test Automation Engineer (m/w/d)",
+      "company": "Qualysoft GmbH",
+      "source": "jobspy-indeed",
+      "address": "Wien, W, AT",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1822872,
+      "lng": 16.3923295,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-06T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-indeed-f9a90b9c8e7870ef",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=f9a90b9c8e7870ef"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-11-07T13:51:09.411471+00:00",
+      "lastSeenAt": "2026-11-08T14:11:51.386488+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10035743",
+      "title": "Spiele-Software-Tester (m/w/x)",
+      "company": "Rabcat Computer Graphics GmbH",
+      "source": "Software Tester Wien",
+      "track": "sdet",
+      "publishedAt": "2026-10-13T07:51:00.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 34000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        ".NET",
+        "Java",
+        "Manual Testing",
+        "TypeScript"
+      ],
+      "langReq": "de-basic",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-10035743",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10035743"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "Software Tester Wien",
+        "Testautomatisierung Wien"
+      ],
+      "firstSeenAt": "2026-10-12T16:39:07.633310+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
       "lastCheckedAt": "2026-12-05T16:16:58.350Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4498118798",
+      "title": "Quality Engineer (m/w/d)",
+      "company": "Rheinmetall",
+      "source": "jobspy-linkedin",
+      "address": "Seybelgasse, 1230, Katastralgemeinde Liesing",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1392809,
+      "lng": 16.295877,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4498118798",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4498118798"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4482125539",
+      "title": "Senior CI/CD Automation Engineer",
+      "company": "Roche",
+      "source": "jobspy-linkedin",
+      "address": "Vienna, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1857192,
+      "lng": 16.4221587,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4482125539",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4482125539"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-11-27T17:25:14.006037+00:00",
+      "lastSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=978313f9eb017203",
+      "title": "Software Testingenieur (Embedded Systems)",
+      "company": "Schiebel Corporation",
+      "source": "jobspy-indeed",
+      "address": "Thaliastraße, 157, 1160, Katastralgemeinde Ottakring",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.213192,
+      "lng": 16.303243,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-09-17T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-indeed-978313f9eb017203",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=978313f9eb017203"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-09-18T12:09:55.363985+00:00",
+      "lastSeenAt": "2026-10-12T16:39:07.633310+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4491838735",
+      "title": "Test Engineer",
+      "company": "SCIENTIFIC GAMES",
+      "source": "jobspy-linkedin",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1669135,
+      "lng": 16.2851061,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4491838735",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4491838735"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-11-18T16:23:32.768413+00:00",
+      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "error",
+      "consecutiveDeadChecks": 0,
+      "publishedAt": "2026-11-18T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4491688954",
+      "title": "Software QA Automation Engineer",
+      "company": "SEA.AI",
+      "source": "jobspy-linkedin",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1976026,
+      "lng": 16.3597565,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4476016816",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4491688954"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-10-12T16:39:07.633310+00:00",
+      "lastSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "publishedAt": "2026-11-20T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4496325494",
+      "title": "Test Engineer (m/w/x)",
+      "company": "Senior Quality - Jobplattform 45plus",
+      "source": "jobspy-linkedin",
+      "address": "Leopoldstadt, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2006384,
+      "lng": 16.4268953,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4496325494",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4496325494"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-11-30T20:09:14.132483+00:00",
+      "lastSeenAt": "2026-11-30T20:09:14.132483+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4493303130",
+      "title": "Quality Engineer",
+      "company": "Snap Inc.",
+      "source": "jobspy-linkedin",
+      "address": "Kölblgasse 8-10, 1030 Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1908055,
+      "lng": 16.3865427,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-21T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-indeed-763dc1f5ae827a08",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4493303130"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-09-25T12:41:47.882931+00:00",
+      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7893691",
+      "title": "Test Engineer (m/w/d)",
+      "company": "Software Daten Service Gesellschaft m.b.H.",
+      "source": "Software Tester Wien",
+      "track": "sdet",
+      "publishedAt": "2026-10-13T05:52:46.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 45738,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "Agile",
+        "C#",
+        "CI/CD",
+        "Java",
+        "Kafka",
+        "Kubernetes",
+        "SQL"
+      ],
+      "langReq": "de-basic",
+      "lat": 48.1867515,
+      "lng": 16.4032705,
+      "id": "job-karriere-7893691",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7893691"
+      ],
+      "sources": [
+        "Software Tester Wien"
+      ],
+      "firstSeenAt": "2026-10-12T16:39:07.633310+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "sourceStatus": "healthy"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7901812",
+      "title": "Test Engineer – Retail ERP Plattform (m/w/d)",
+      "company": "SPAR ICS – Information & Communication Services",
+      "source": "Testautomatisierung Wien",
+      "track": "sdet",
+      "publishedAt": "2026-11-28T04:30:07.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 45000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "Cypress",
+        "Selenium"
+      ],
+      "langReq": "de-fluent",
+      "lat": 48.1662603,
+      "lng": 16.3818866,
+      "id": "job-karriere-7901812",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7901812"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "Software Tester Wien",
+        "Testautomatisierung Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4495977536",
+      "title": "Test Automation Engineer (m/w/d) | Banking",
+      "company": "Specific-Group Austria",
+      "source": "jobspy-linkedin",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2110128,
+      "lng": 16.3721345,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4495977536",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4495977536"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-11-30T20:09:14.132483+00:00",
+      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "error",
+      "consecutiveDeadChecks": 0,
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "track": "sdet"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=bb543e9357c1bd03",
+      "title": "Software Test Engineer",
+      "company": "Speech Processing Solutions GmbH",
+      "source": "jobspy-indeed",
+      "address": "Frankenberggasse, 13, 1040, Wieden",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1974447,
+      "lng": 16.3677852,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-09-01T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-indeed-bb543e9357c1bd03",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=bb543e9357c1bd03"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-09-02T12:02:40.705969+00:00",
+      "lastSeenAt": "2026-09-22T12:29:15.293311+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10039141",
+      "title": "Softwaretester (m/w/d)",
+      "company": "Sportsbook Software GmbH",
+      "source": "Testautomatisierung Wien",
+      "track": "sdet",
+      "publishedAt": "2026-11-16T08:29:47.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 49000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Donaustadt, 1220 Wien",
+      "city": "Wien",
+      "zip": "1220",
+      "techStack": [
+        "Confluence",
+        "ISTQB",
+        "Jira",
+        "Playwright"
+      ],
+      "langReq": "de-basic",
+      "lat": 48.2143607,
+      "lng": 16.4860715,
+      "id": "job-karriere-10039141",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10039141"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "Testautomatisierung Wien"
+      ],
+      "firstSeenAt": "2026-11-15T14:38:03.620897+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10038219",
+      "title": "Software Test-Engineer (m/w/d)",
+      "company": "SV-Chipkarten Betriebs- und Errichtungsges.m.b.H.",
+      "source": "Software Tester Wien",
+      "track": "sdet",
+      "publishedAt": "2026-11-05T12:44:04.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 45738,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Leopoldstadt, 1020 Wien",
+      "city": "Wien",
+      "zip": "1020",
+      "techStack": [
+        "ISTQB",
+        "JUnit",
+        "Tosca"
+      ],
+      "langReq": "de-basic",
+      "lat": 48.2006384,
+      "lng": 16.4268953,
+      "id": "job-karriere-10038219",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10038219"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "Software Tester Wien"
+      ],
+      "firstSeenAt": "2026-11-04T15:16:25.607739+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=51e7a73ebac6c69f",
+      "title": "Test Automation Engineer Regression Testing (m/w/d)",
+      "company": "T-Mobile",
+      "source": "jobspy-indeed",
+      "address": "Wien, W, AT",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1822872,
+      "lng": 16.3923295,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-18T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "remote",
+      "id": "job-indeed-51e7a73ebac6c69f",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=51e7a73ebac6c69f"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-11-19T16:32:26.754659+00:00",
+      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=e2c9ee7b26da1019",
+      "title": "Test Engineer (m/w/d)",
+      "company": "T-Mobile",
+      "source": "jobspy-indeed",
+      "address": "Landstraßer Hauptstraße, 1030, Landstraße",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.200323,
+      "lng": 16.393364,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-10-16T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "remote",
+      "id": "job-indeed-e2c9ee7b26da1019",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=e2c9ee7b26da1019"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-10-17T11:32:05.450906+00:00",
+      "lastSeenAt": "2026-11-14T14:03:18.009626+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=0f4ed31b4f1b55de",
+      "title": "Software Tester / QA Engineer | Wien / Klagenfurt | 20h / Woche | all genders",
+      "company": "Tailored Apps GmbH",
+      "source": "jobspy-indeed",
+      "address": "Liechtensteinstraße, 12, 1090, Alsergrund",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2174991,
+      "lng": 16.3623583,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-09-22T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "parttime",
+      "remoteMode": "remote",
+      "id": "job-indeed-0f4ed31b4f1b55de",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=0f4ed31b4f1b55de"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-09-23T12:40:13.626303+00:00",
+      "lastSeenAt": "2026-10-01T14:21:32.074507+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=e0a0efc3414bfaba",
+      "title": "Senior QA Engineer",
+      "company": "TechBiz Global GmbH",
+      "source": "jobspy-indeed",
+      "address": "Wien, W, AT",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1822872,
+      "lng": 16.3923295,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-08-18T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "remote",
+      "id": "job-indeed-e0a0efc3414bfaba",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=e0a0efc3414bfaba"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-08-19T07:43:31.555750+00:00",
+      "lastSeenAt": "2026-08-24T08:01:18.214137+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4495472805",
+      "title": "German speaker Senior Test Automation Engineer - project",
+      "company": "techPEOPLE Group",
+      "source": "jobspy-linkedin",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": null,
+      "lng": null,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4495472805",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4495472805"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7913795",
+      "title": "AI Developer:in",
+      "company": "TECHSEARCH",
+      "source": "Python Developer Wien",
+      "track": "ai-eng",
+      "publishedAt": "2026-11-23T08:49:24.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 43400,
+      "advertisedSalaryMax": 50400,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "range",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AWS",
+        "Java",
+        "LLM",
+        "Python",
+        "RAG"
+      ],
+      "langReq": "de-fluent",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7913795",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7913795"
+      ],
+      "sources": [
+        "Python Developer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4479025464",
+      "title": "Test Engineer (m/f/d) - Tieto Tech Consulting",
+      "company": "Tieto",
+      "source": "jobspy-linkedin",
+      "address": "Thomas-Klestil-Platz 13, 1030 Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1926272,
+      "lng": 16.4131233,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-03T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-indeed-6de45ccc6a9973bf",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4479025464"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-10-14T12:48:40.482563+00:00",
+      "lastSeenAt": "2026-11-23T19:08:54.911116+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4475038110",
+      "title": "Senior Software Test Engineer - Industrial IoT & Edge Solutions (m/w/d)",
+      "company": "TTTECH",
+      "source": "jobspy-linkedin",
+      "address": "Schönbrunner Straße, 1040, Wieden",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1956123,
+      "lng": 16.3619001,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4475038110",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4475038110"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-10-03T12:21:52.483888+00:00",
+      "lastSeenAt": "2026-10-29T14:03:51.899255+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "error",
+      "consecutiveDeadChecks": 0,
+      "publishedAt": "2026-10-24T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "track": "sdet"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=0c2a2ff3dfc5bd03",
+      "title": "Senior Software Test Engineer - Industrial IoT & Edge Solutions (m/w/d)",
+      "company": "TTTech Computertechnik AG",
+      "source": "jobspy-indeed",
+      "address": "Schönbrunner Straße, 7, 1040, Wieden",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1950348,
+      "lng": 16.3613907,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-10-02T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "remote",
+      "id": "job-indeed-0c2a2ff3dfc5bd03",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=0c2a2ff3dfc5bd03"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-10-03T12:21:52.483888+00:00",
+      "lastSeenAt": "2026-10-04T13:09:14.430031+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7902928",
+      "title": "DevOps Engineer (f/m/d) - Release & Transition AI Observability",
+      "company": "UNIQA Insurance Group AG",
+      "source": "SRE Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-11-28T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 50000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": null,
+      "zip": null,
+      "techStack": [
+        "Azure DevOps",
+        "CI/CD",
+        "Confluence",
+        "GitHub Actions",
+        "Jira",
+        "Python"
+      ],
+      "langReq": "en",
+      "lat": 48.2356659,
+      "lng": 16.4226884,
+      "id": "job-karriere-7902928",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7902928"
+      ],
+      "sources": [
+        "SRE Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7867456",
+      "title": "DevOps Engineer Observability & Logging (f/m/d)",
+      "company": "UNIQA Insurance Group AG",
+      "source": "SRE Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-11-26T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 80000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AWS",
+        "Azure DevOps",
+        "CI/CD",
+        "Git",
+        "GitHub Actions",
+        "Jenkins",
+        "Kubernetes",
+        "OpenTelemetry",
+        "Terraform"
+      ],
+      "langReq": "de-fluent",
+      "lat": 48.2356659,
+      "lng": 16.4226884,
+      "id": "job-karriere-7867456",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7867456"
+      ],
+      "sources": [
+        "SRE Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7906838",
+      "title": "DevOps Engineer Observability, Automation & AI (f/m/d)",
+      "company": "UNIQA Insurance Group AG",
+      "source": "SRE Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-11-29T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 50000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AWS",
+        "CI/CD",
+        "JavaScript",
+        "Kubernetes",
+        "OpenTelemetry",
+        "Python",
+        "Terraform"
+      ],
+      "langReq": "de-fluent",
+      "lat": 48.2356659,
+      "lng": 16.4226884,
+      "id": "job-karriere-7906838",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7906838"
+      ],
+      "sources": [
+        "AI Engineer Wien",
+        "SRE Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7900711",
+      "title": "Senior DevOps Engineer (f/m/d) - AI Observability",
+      "company": "UNIQA Insurance Group AG",
+      "source": "SRE Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-05T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 80000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "CI/CD",
+        "GitHub Actions",
+        "Kubernetes",
+        "MCP",
+        "Python",
+        "Terraform"
+      ],
+      "langReq": "en",
+      "lat": 48.2356659,
+      "lng": 16.4226884,
+      "id": "job-karriere-7900711",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7900711"
+      ],
+      "sources": [
+        "SRE Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10036423",
+      "title": "Automation Engineer (f|m|d)",
+      "company": "UpNano GmbH",
+      "source": "SRE Wien",
+      "track": "sdet",
+      "publishedAt": "2026-11-25T23:00:00.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 47810,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "C++",
+        "Python"
+      ],
+      "langReq": "en",
+      "lat": 48.1875724,
+      "lng": 16.4172,
+      "id": "job-karriere-10036423",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10036423"
+      ],
+      "sources": [
+        "SRE Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7916732",
+      "title": "Automation & Integration Platform Engineer (w/m/d)",
+      "company": "VOLKSBANK WIEN AG",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-11-27T08:46:33.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 65926,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "1070, Katastralgemeinde Mariahilf",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "CI/CD",
+        "Git",
+        "LLM",
+        "Python"
+      ],
+      "langReq": "de-fluent",
+      "lat": 48.2007036,
+      "lng": 16.3581455,
+      "id": "job-karriere-7916732",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7916732"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10034271",
+      "title": "Software and MLOps Engineer – GenAI, Semantic Search",
+      "company": "webLyzard technology gmbh",
+      "source": "MLOps Wien",
+      "track": "ai-eng",
+      "publishedAt": "2026-11-26T23:00:00.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 47796,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Alsergrund, 1090 Wien",
+      "city": "Wien",
+      "zip": "1090",
+      "techStack": [
+        "AI Agents",
+        "CI/CD",
+        "Docker",
+        "Java",
+        "Kubernetes",
+        "LLM",
+        "PostgreSQL",
+        "Python",
+        "RAG"
+      ],
+      "langReq": "en",
+      "lat": 48.2218063,
+      "lng": 16.3593063,
+      "id": "job-karriere-10034271",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10034271"
+      ],
+      "sources": [
+        "MLOps Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10035911",
+      "title": "Senior Cybersecurity Platforms & Automation Engineer (m/w/d) mit Schwerpunkt Elastic",
+      "company": "x-tention Informationstechnologie GmbH",
+      "source": "Platform Engineer Wien",
+      "track": "sdet",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 55356,
+      "advertisedSalaryMax": 72800,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "range",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Leopold-Böhm-Straße 12, 1030 Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "CI/CD",
+        "Kubernetes",
+        "Python"
+      ],
+      "langReq": "de-fluent",
+      "lat": 48.184324,
+      "lng": 16.4127281,
+      "id": "job-karriere-10035911",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10035911"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7919729",
+      "title": "Cloud Platform Engineer (m/w/d)",
+      "company": "XXXLdigital – Part of XXXL Group",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-03T08:11:20.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 65000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AWS",
+        "CI/CD",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "langReq": "de-fluent",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7919729",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7919729"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7919771",
+      "title": "QA Engineer (m/w/d)",
+      "company": "XXXLdigital – Part of XXXL Group",
+      "source": "QA Engineer Wien",
+      "track": "sdet",
+      "publishedAt": "2026-08-09T03:30:05.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 35000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "C#",
+        "Python"
+      ],
+      "langReq": "de-fluent",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7852610",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7852610",
+        "https://www.karriere.at/jobs/7919771"
+      ],
+      "sources": [
+        "QA Engineer Wien",
+        "Test Automation Wien"
+      ],
+      "firstSeenAt": "2026-08-14T08:21:12.807882+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-05T16:16:58.350Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7919753",
+      "title": "Senior Data Platform Engineer (m/w/d)",
+      "company": "XXXLdigital – Part of XXXL Group",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-03T08:11:23.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 70000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "Python",
+        "SQL",
+        "Terraform"
+      ],
+      "langReq": "de-fluent",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7919753",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7919753"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T22:32:21.331Z",
+      "status": "open",
+      "consecutiveMisses": 0
     }
   ],
   "searchLinks": [
@@ -2842,22 +3967,23 @@
     }
   ],
   "validation": {
-    "accepted": 35,
-    "rejected": 35,
+    "accepted": 76,
+    "rejected": 50,
     "reasons": {
-      "not-sdet-role": 31,
-      "non-software-domain": 4
+      "not-sdet-role": 43,
+      "non-software-domain": 4,
+      "blocklisted-company": 3
     },
-    "deduplicated": 17
+    "deduplicated": 25
   },
-  "lastVerified": "2026-12-05T16:16:58.350Z",
-  "contentUpdatedAt": "2026-12-05T16:16:28.730931+00:00",
-  "lastFullySuccessfulAt": "2026-12-05T16:16:28.730931+00:00",
+  "lastVerified": "2026-12-04T15:52:48.883Z",
+  "contentUpdatedAt": "2026-12-05T22:32:21.331Z",
+  "lastFullySuccessfulAt": "2026-12-04T15:52:43.956428+00:00",
   "partial": false,
   "sourceHealth": {
     "scraper": {
       "status": "healthy-with-warnings",
-      "checkedAt": "2026-12-05T16:09:27.942Z",
+      "checkedAt": "2026-12-05T22:32:21.331Z",
       "queries": {
         "Test Automation Wien": {
           "status": "healthy",
@@ -2865,7 +3991,7 @@
           "count": 16,
           "previousCount": 12,
           "error": null,
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "SDET Wien": {
           "status": "healthy",
@@ -2873,7 +3999,7 @@
           "count": 0,
           "previousCount": 0,
           "error": null,
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "QA Engineer Wien": {
           "status": "healthy",
@@ -2881,7 +4007,7 @@
           "count": 7,
           "previousCount": 2,
           "error": null,
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "Software Tester Wien": {
           "status": "healthy",
@@ -2889,7 +4015,7 @@
           "count": 16,
           "previousCount": 15,
           "error": null,
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "Testautomatisierung Wien": {
           "status": "healthy",
@@ -2897,7 +4023,7 @@
           "count": 16,
           "previousCount": 10,
           "error": null,
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "Quality Assurance Wien": {
           "status": "healthy",
@@ -2905,7 +4031,47 @@
           "count": 15,
           "previousCount": 0,
           "error": null,
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "AI Engineer Wien": {
+          "status": "healthy",
+          "required": true,
+          "count": 15,
+          "previousCount": 0,
+          "error": null,
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "MLOps Wien": {
+          "status": "healthy",
+          "required": true,
+          "count": 5,
+          "previousCount": 0,
+          "error": null,
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "Python Developer Wien": {
+          "status": "healthy",
+          "required": true,
+          "count": 15,
+          "previousCount": 0,
+          "error": null,
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "Platform Engineer Wien": {
+          "status": "healthy",
+          "required": true,
+          "count": 16,
+          "previousCount": 0,
+          "error": null,
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "SRE Wien": {
+          "status": "healthy",
+          "required": true,
+          "count": 5,
+          "previousCount": 0,
+          "error": null,
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "kununu: Test Automation": {
           "status": "unavailable",
@@ -2913,7 +4079,7 @@
           "count": 0,
           "previousCount": 0,
           "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "kununu: QA Engineer": {
           "status": "unavailable",
@@ -2921,7 +4087,7 @@
           "count": 0,
           "previousCount": 0,
           "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "kununu: SDET": {
           "status": "unavailable",
@@ -2929,7 +4095,7 @@
           "count": 0,
           "previousCount": 0,
           "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "kununu: Testautomatisierung": {
           "status": "unavailable",
@@ -2937,7 +4103,7 @@
           "count": 0,
           "previousCount": 0,
           "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "kununu: Quality Assurance": {
           "status": "unavailable",
@@ -2945,7 +4111,7 @@
           "count": 0,
           "previousCount": 0,
           "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "kununu: Software Tester": {
           "status": "unavailable",
@@ -2953,7 +4119,31 @@
           "count": 0,
           "previousCount": 0,
           "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "kununu: AI Engineer": {
+          "status": "unavailable",
+          "required": false,
+          "count": 0,
+          "previousCount": 0,
+          "error": "incomplete pagination or request",
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "kununu: Python Developer": {
+          "status": "unavailable",
+          "required": false,
+          "count": 0,
+          "previousCount": 0,
+          "error": "incomplete pagination or request",
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "kununu: Platform Engineer": {
+          "status": "unavailable",
+          "required": false,
+          "count": 0,
+          "previousCount": 0,
+          "error": "incomplete pagination or request",
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "devjobs.at: QA Engineer Wien": {
           "status": "unavailable",
@@ -2961,7 +4151,7 @@
           "count": 0,
           "previousCount": 0,
           "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "devjobs.at: Test/QA Engineer Wien": {
           "status": "unavailable",
@@ -2969,7 +4159,7 @@
           "count": 0,
           "previousCount": 0,
           "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "devjobs.at: Software Tester Wien": {
           "status": "unavailable",
@@ -2977,7 +4167,7 @@
           "count": 0,
           "previousCount": 0,
           "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "devjobs.at: Test Automation Engineer Wien": {
           "status": "unavailable",
@@ -2985,7 +4175,7 @@
           "count": 0,
           "previousCount": 0,
           "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         },
         "devjobs.at: Test Automation Developer Wien": {
           "status": "unavailable",
@@ -2993,7 +4183,47 @@
           "count": 0,
           "previousCount": 0,
           "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-05T16:09:27.942Z"
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "devjobs.at: AI Engineer Wien": {
+          "status": "unavailable",
+          "required": false,
+          "count": 0,
+          "previousCount": 0,
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "devjobs.at: Python Developer Wien": {
+          "status": "unavailable",
+          "required": false,
+          "count": 0,
+          "previousCount": 0,
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "devjobs.at: Backend Developer Wien": {
+          "status": "unavailable",
+          "required": false,
+          "count": 0,
+          "previousCount": 0,
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "devjobs.at: Platform Engineer Wien": {
+          "status": "unavailable",
+          "required": false,
+          "count": 0,
+          "previousCount": 0,
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
+          "checkedAt": "2026-12-05T22:32:21.331Z"
+        },
+        "devjobs.at: DevOps/SRE Wien": {
+          "status": "unavailable",
+          "required": false,
+          "count": 0,
+          "previousCount": 0,
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
+          "checkedAt": "2026-12-05T22:32:21.331Z"
         }
       }
     },
@@ -3038,5 +4268,5 @@
     "closedThisRun": 1,
     "retainedJobSpy": 61
   },
-  "datasetHash": "9e007d63d9ba6fb30acb5ec39a6f00c64bd2e849e245dcf5d9d7d51cbeb7172a"
+  "datasetHash": "ca751d5b29697719dcd2a46ec0903a76eac3e400156ca8e7fee161e0e2721b25"
 }

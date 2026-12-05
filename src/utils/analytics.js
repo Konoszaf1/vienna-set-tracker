@@ -3,6 +3,8 @@
  * All functions are pure — they return chart-ready data shapes.
  */
 
+import { TRACK_BY_ID, resolveRoleTrack } from "./roleTrack";
+
 const DAY_MS = 86400000;
 
 /**
@@ -286,6 +288,21 @@ export function sourceBreakdown(jobs) {
       // ignore invalid URLs
     }
     counts.set(name, (counts.get(name) || 0) + 1);
+  }
+  return [...counts.entries()]
+    .map(([name, value]) => ({ name, value }))
+    .sort((a, b) => b.value - a.value);
+}
+
+/**
+ * Count listings by career track (SDET / AI / Python SWE / Platform).
+ */
+export function trackBreakdown(jobs) {
+  const counts = new Map();
+  for (const job of jobs || []) {
+    const id = resolveRoleTrack(job);
+    const label = TRACK_BY_ID[id]?.label || id;
+    counts.set(label, (counts.get(label) || 0) + 1);
   }
   return [...counts.entries()]
     .map(([name, value]) => ({ name, value }))

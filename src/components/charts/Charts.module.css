@@ -1,8 +1,8 @@
 .svg {
   width: 100%;
-  height: 220px;
+  height: auto;
   display: block;
-  font-family: 'DM Sans', sans-serif;
+  font-family: var(--font-sans, 'DM Sans', sans-serif);
 }
 
 .axis {
@@ -11,61 +11,64 @@
 }
 
 .gridline {
-  stroke: #18181b;
+  stroke: #232329;
   stroke-width: 1;
 }
 
 .tick {
   fill: #a1a1aa;
   font-size: 10px;
+  font-variant-numeric: tabular-nums;
 }
 
 .line {
   fill: none;
   stroke: #6366f1;
-  stroke-width: 2;
+  stroke-width: 2.25;
 }
 
 .lineAlt {
   fill: none;
   stroke: #10b981;
-  stroke-width: 2;
+  stroke-width: 2.25;
 }
 
 .area {
   fill: url(#area-grad);
-  opacity: 0.18;
+  opacity: 0.2;
 }
 
 .bar {
   fill: #6366f1;
-  transition: fill 120ms ease;
+  transition: opacity 120ms ease;
 }
 
 .bar:hover {
-  fill: #818cf8;
+  opacity: 0.85;
 }
 
 .barLabel {
   fill: #fafafa;
   font-size: 11px;
   font-weight: 600;
+  font-family: var(--font-mono, 'DM Mono', monospace);
 }
 
 .point {
   fill: #fafafa;
   stroke: #6366f1;
   stroke-width: 2;
+  transition: r 120ms ease;
 }
 
 .empty {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 220px;
+  height: 180px;
   color: #a1a1aa;
   font-size: 13px;
-  font-style: italic;
-  background: #0c0c0f;
-  border-radius: 8px;
+  background: var(--bg-inset, #0d0d11);
+  border: 1px dashed #27272a;
+  border-radius: 10px;
 }

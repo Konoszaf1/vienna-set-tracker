@@ -1,5 +1,6 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
+import './styles/tokens.css'
 import ErrorBoundary from './components/ErrorBoundary.jsx'
 import App from './App.jsx'
 

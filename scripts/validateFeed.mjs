@@ -6,6 +6,7 @@ import { datasetHash } from "./jobLifecycle.mjs";
 const LANGUAGES = new Set(["en", "de-basic", "de-fluent", "unknown"]);
 const DATE_CONFIDENCE = new Set(["high", "medium", "low"]);
 const SALARY_KINDS = new Set(["range", "minimum"]);
+const TRACKS = new Set(["sdet", "ai-eng", "swe-python", "swe-platform"]);
 
 export function validateFeed(data, { now = new Date(), maxFullySuccessfulAgeHours = 72 } = {}) {
   const errors = [];
@@ -28,6 +29,7 @@ export function validateFeed(data, { now = new Date(), maxFullySuccessfulAgeHour
       errors.push(`${prefix}.url is invalid`);
     }
     if (!LANGUAGES.has(job?.langReq)) errors.push(`${prefix}.langReq is invalid`);
+    if (job?.track != null && !TRACKS.has(job.track)) errors.push(`${prefix}.track is invalid`);
     if (!Array.isArray(job?.techStack)) errors.push(`${prefix}.techStack must be an array`);
     if (job?.publishedAt) {
       const published = new Date(job.publishedAt);

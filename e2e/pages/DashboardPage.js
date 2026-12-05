@@ -67,6 +67,18 @@ export class DashboardPage {
     await this.page.route('**/company-locations-manual.json*', route => {
       route.fulfill({ contentType: 'application/json', body: '{}' });
     });
+    await this.page.route('**/company-ratings.json*', route => {
+      route.fulfill({ contentType: 'application/json', body: '{}' });
+    });
+    await this.page.route('**/company-ratings-manual.json*', route => {
+      route.fulfill({ contentType: 'application/json', body: '{}' });
+    });
+    await this.page.route('**/company-intel-auto.json*', route => {
+      route.fulfill({ contentType: 'application/json', body: '{}' });
+    });
+    await this.page.route('**/company-intel-manual.json*', route => {
+      route.fulfill({ contentType: 'application/json', body: '{}' });
+    });
     await this.page.addInitScript(() => localStorage.clear());
     await this.page.goto('/vienna-set-tracker/');
   }
