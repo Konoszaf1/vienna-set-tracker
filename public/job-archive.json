@@ -1,6 +1,55 @@
 {
   "jobs": [
     {
+      "url": "https://www.karriere.at/jobs/7904489",
+      "title": "Senior Softwaretester (m/w/d)",
+      "company": "IVM Technical Consultants",
+      "source": "Testautomatisierung Wien",
+      "publishedAt": "2026-12-01T04:30:05.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 53200,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        ".NET",
+        "Azure DevOps",
+        "C#",
+        "CI/CD",
+        "Git",
+        "ISTQB",
+        "Jira",
+        "Playwright",
+        "TypeScript"
+      ],
+      "langReq": "de-fluent",
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7904489",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7904489"
+      ],
+      "sources": [
+        "Testautomatisierung Wien"
+      ],
+      "firstSeenAt": "2026-11-30T20:09:14.132483+00:00",
+      "lastSeenAt": "2026-12-03T08:44:58.285Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "lastCheckedAt": "2026-12-04T15:52:48.883Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "sourceStatus": "missing-probation",
+      "closedAt": "2026-12-05T16:09:27.942Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
       "url": "https://www.linkedin.com/jobs/view/4468629746",
       "title": "Software Testingenieur (Embedded Systems)",
       "company": "Schiebel",
@@ -1767,5 +1816,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-04T15:52:48.883Z"
+  "lastUpdated": "2026-12-05T16:09:27.942Z"
 }

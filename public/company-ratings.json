@@ -94,7 +94,7 @@
   },
   "sv chipkarten betriebs und errichtungsges m b h": {
     "kununu": null,
-    "fetchedAt": "2026-11-20T16:06:49.120Z",
+    "fetchedAt": "2026-12-05T16:16:32.990Z",
     "lastErrorAt": null,
     "lastError": "HTTP 405"
   },
@@ -179,8 +179,8 @@
   },
   "adesso": {
     "kununu": null,
-    "fetchedAt": "2026-11-14T14:03:18.364Z",
-    "lastErrorAt": "2026-12-04T15:52:44.264Z",
+    "fetchedAt": "2026-12-05T16:16:28.960Z",
+    "lastErrorAt": null,
     "lastError": "HTTP 405"
   },
   "ringana": {
@@ -316,7 +316,7 @@
   },
   "scientific games": {
     "kununu": null,
-    "fetchedAt": "2026-11-20T16:06:47.114Z",
+    "fetchedAt": "2026-12-05T16:16:30.978Z",
     "lastErrorAt": null,
     "lastError": "HTTP 405"
   },
@@ -931,8 +931,8 @@
   },
   "techpeople": {
     "kununu": null,
-    "fetchedAt": "2026-11-16T16:53:18.482Z",
-    "lastErrorAt": "2026-12-04T15:52:46.272Z",
+    "fetchedAt": "2026-12-05T16:16:35.003Z",
+    "lastErrorAt": null,
     "lastError": "HTTP 405"
   },
   "dewetron": {
