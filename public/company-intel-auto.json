@@ -1173,5 +1173,356 @@
       "jd-signals"
     ],
     "fetchedAt": "2026-12-05T23:09:04.180Z"
+  },
+  "accenture dach": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:23.180Z"
+  },
+  "alpega": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:23.712Z"
+  },
+  "austrian lotteries": {
+    "archetype": "critical-infra",
+    "engineeringBar": 3.7,
+    "brandSignal": 3.8,
+    "mobilityIntoSweAi": 3.9,
+    "compTier": 3.6,
+    "summary": "Auto-classified critical infrastructure / public tech organization",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:24.248Z"
+  },
+  "avanade": {
+    "archetype": "consultancy",
+    "engineeringBar": 3,
+    "brandSignal": 4.1,
+    "mobilityIntoSweAi": 2.9,
+    "compTier": 3.1,
+    "summary": "joint venture between Accenture and Microsoft",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://www.avanade.com",
+    "wikidataId": "Q2277744",
+    "sitelinks": 11,
+    "fetchedAt": "2026-12-06T16:24:25.335Z"
+  },
+  "bcg x": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:25.870Z"
+  },
+  "boston consulting": {
+    "archetype": "consultancy",
+    "engineeringBar": 3,
+    "brandSignal": 4.5,
+    "mobilityIntoSweAi": 2.9,
+    "compTier": 3.1,
+    "summary": "global management consulting firm",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://www.bcg.com",
+    "wikidataId": "Q135635",
+    "sitelinks": 31,
+    "fetchedAt": "2026-12-06T16:24:27.007Z"
+  },
+  "canonical": {
+    "archetype": "product-tech",
+    "engineeringBar": 4.5,
+    "brandSignal": 5,
+    "mobilityIntoSweAi": 5,
+    "compTier": 4,
+    "summary": "London-based software company, developer of Ubuntu",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website",
+      "jd-signals"
+    ],
+    "website": "https://canonical.com",
+    "wikidataId": "Q39064",
+    "sitelinks": 50,
+    "fetchedAt": "2026-12-06T16:24:28.329Z"
+  },
+  "computer futures": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:28.886Z"
+  },
+  "enery": {
+    "archetype": "critical-infra",
+    "engineeringBar": 3.7,
+    "brandSignal": 3.8,
+    "mobilityIntoSweAi": 3.9,
+    "compTier": 3.6,
+    "summary": "Austrian renewable energy developer",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://enery.energy",
+    "wikidataId": "Q140623891",
+    "sitelinks": 0,
+    "fetchedAt": "2026-12-06T16:24:31.921Z"
+  },
+  "europa search": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:32.462Z"
+  },
+  "eversports": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:32.961Z"
+  },
+  "gamblingcareers com": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:33.472Z"
+  },
+  "helvetia insurance": {
+    "archetype": "bank-insurance",
+    "engineeringBar": 3.1,
+    "brandSignal": 3.3,
+    "mobilityIntoSweAi": 3.3,
+    "compTier": 3.5,
+    "summary": "Auto-classified banking / insurance enterprise",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:33.982Z"
+  },
+  "hoerbiger": {
+    "archetype": "industrial-hw",
+    "engineeringBar": 2.6,
+    "brandSignal": 2.8,
+    "mobilityIntoSweAi": 2.1,
+    "compTier": 3.1,
+    "summary": "Manufacturing company",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://www.hoerbiger.com",
+    "wikidataId": "Q1622826",
+    "sitelinks": 2,
+    "fetchedAt": "2026-12-06T16:24:35.730Z"
+  },
+  "ibm": {
+    "archetype": "product-tech",
+    "engineeringBar": 4.2,
+    "brandSignal": 5,
+    "mobilityIntoSweAi": 4.7,
+    "compTier": 4.3,
+    "summary": "American multinational technology company",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://www.ibm.com",
+    "wikidataId": "Q37156",
+    "sitelinks": 113,
+    "fetchedAt": "2026-12-06T16:24:36.623Z"
+  },
+  "myexpat": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:37.185Z"
+  },
+  "phactum softwareentwicklung": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:37.904Z"
+  },
+  "raiffeisen bank": {
+    "archetype": "bank-insurance",
+    "engineeringBar": 3.1,
+    "brandSignal": 4.2,
+    "mobilityIntoSweAi": 3.3,
+    "compTier": 3.8,
+    "summary": "central institution of Austrian co-operative banking group Raiffeisen",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://www.rbinternational.com",
+    "wikidataId": "Q2127528",
+    "sitelinks": 13,
+    "fetchedAt": "2026-12-06T16:24:39.468Z"
+  },
+  "rewe": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "German retail company",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://jobs.rewe-group.com",
+    "wikidataId": "Q62269015",
+    "sitelinks": 0,
+    "fetchedAt": "2026-12-06T16:24:40.797Z"
+  },
+  "scalable capital": {
+    "archetype": "bank-insurance",
+    "engineeringBar": 3.1,
+    "brandSignal": 3.3,
+    "mobilityIntoSweAi": 3.3,
+    "compTier": 3.5,
+    "summary": "German digital banking and investment platform",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://de.scalable.capital",
+    "wikidataId": "Q112245017",
+    "sitelinks": 2,
+    "fetchedAt": "2026-12-06T16:24:42.555Z"
+  },
+  "schrankerl": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:43.509Z"
+  },
+  "sportradar": {
+    "archetype": "product-tech",
+    "engineeringBar": 4.2,
+    "brandSignal": 4.1,
+    "mobilityIntoSweAi": 4.7,
+    "compTier": 4,
+    "summary": "multinational corporation with headquarters in Switzerland that collects and analyzes sports data",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://sportradar.com",
+    "wikidataId": "Q15652240",
+    "sitelinks": 9,
+    "fetchedAt": "2026-12-06T16:24:44.662Z"
+  },
+  "springtime technologies": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:45.230Z"
+  },
+  "squer": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 4.1,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Traditional boatyard complex for building gondolas in Venice, Italy",
+    "confidence": "auto-medium",
+    "sources": [
+      "wikidata"
+    ],
+    "wikidataId": "Q741242",
+    "sitelinks": 8,
+    "fetchedAt": "2026-12-06T16:24:45.942Z"
+  },
+  "w talent": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:46.456Z"
+  },
+  "zeb consulting": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-06T16:24:47.011Z"
   }
 }

@@ -18,7 +18,7 @@
   },
   "michael page": {
     "kununu": null,
-    "fetchedAt": "2026-09-01T12:27:21.670Z",
+    "fetchedAt": "2026-12-06T16:23:40.421Z",
     "lastErrorAt": null
   },
   "qnit": {
@@ -264,7 +264,8 @@
   },
   "ibm": {
     "kununu": null,
-    "fetchedAt": "2026-06-11T11:27:49.070Z"
+    "fetchedAt": "2026-12-06T16:23:32.364Z",
+    "lastErrorAt": null
   },
   "dynatrace": {
     "glassdoor": 4.5,
@@ -274,7 +275,11 @@
     "glassdoor": 4,
     "reportedSalary": 70
   },
-  "sportradar": {},
+  "sportradar": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:58.556Z",
+    "lastErrorAt": null
+  },
   "raiffeisen": {},
   "ebcont": {
     "kununu": null,
@@ -488,7 +493,8 @@
   },
   "x tention informationstechnologie": {
     "kununu": null,
-    "fetchedAt": "2026-06-27T09:33:15.639Z"
+    "fetchedAt": "2026-12-06T16:24:14.675Z",
+    "lastErrorAt": null
   },
   "loytec": {
     "kununu": null,
@@ -527,7 +533,8 @@
   },
   "fronius": {
     "kununu": null,
-    "fetchedAt": "2026-07-30T09:36:45.149Z"
+    "fetchedAt": "2026-12-06T16:23:18.262Z",
+    "lastErrorAt": null
   },
   "ivm technical consultants vienna the technical experts": {
     "kununu": null,
@@ -607,7 +614,8 @@
   },
   "computer futures": {
     "kununu": null,
-    "fetchedAt": "2026-07-24T09:27:17.757Z"
+    "fetchedAt": "2026-12-06T16:23:04.155Z",
+    "lastErrorAt": null
   },
   "wiener stadtwerke": {
     "kununu": null,
@@ -621,7 +629,7 @@
   },
   "uniqa insurance": {
     "kununu": null,
-    "fetchedAt": "2026-09-03T12:02:13.267Z",
+    "fetchedAt": "2026-12-06T16:24:06.615Z",
     "lastErrorAt": null
   },
   "qualysoft": {
@@ -661,7 +669,7 @@
   },
   "epunkt": {
     "kununu": null,
-    "fetchedAt": "2026-09-16T12:32:04.552Z",
+    "fetchedAt": "2026-12-06T16:23:08.185Z",
     "lastErrorAt": null
   },
   "ximes": {
@@ -863,7 +871,7 @@
     "lastErrorAt": null,
     "lastError": "HTTP 405",
     "kununu": null,
-    "fetchedAt": "2026-11-22T15:14:58.272Z"
+    "fetchedAt": "2026-12-06T16:23:28.334Z"
   },
   "t mobile": {
     "kununu": null,
@@ -909,7 +917,7 @@
   },
   "itsv": {
     "kununu": null,
-    "fetchedAt": "2026-11-22T15:15:00.283Z",
+    "fetchedAt": "2026-12-06T16:23:34.378Z",
     "lastErrorAt": null,
     "lastError": "HTTP 405"
   },
@@ -927,7 +935,7 @@
     "lastErrorAt": null,
     "lastError": "HTTP 405",
     "kununu": null,
-    "fetchedAt": "2026-11-22T15:15:02.295Z"
+    "fetchedAt": "2026-12-06T16:23:38.406Z"
   },
   "techpeople": {
     "kununu": null,
@@ -953,6 +961,185 @@
   "dolpheen it solutions": {
     "kununu": null,
     "fetchedAt": "2026-12-03T08:52:46.761Z",
+    "lastErrorAt": null
+  },
+  "accenture dach": {
+    "lastErrorAt": "2026-12-06T16:22:46.014Z",
+    "lastError": "HTTP 405"
+  },
+  "acp": {
+    "lastErrorAt": "2026-12-06T16:22:48.031Z",
+    "lastError": "HTTP 405"
+  },
+  "alpega": {
+    "lastErrorAt": "2026-12-06T16:22:50.046Z",
+    "lastError": "HTTP 405"
+  },
+  "apg austrian power grid": {
+    "lastErrorAt": "2026-12-06T16:22:52.061Z",
+    "lastError": "HTTP 405"
+  },
+  "austrian lotteries": {
+    "lastErrorAt": "2026-12-06T16:22:54.076Z",
+    "lastError": "HTTP 405"
+  },
+  "avanade": {
+    "lastErrorAt": "2026-12-06T16:22:56.091Z",
+    "lastError": "HTTP 405"
+  },
+  "bcg x": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:22:58.110Z",
+    "lastErrorAt": null
+  },
+  "boston consulting": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:00.124Z",
+    "lastErrorAt": null
+  },
+  "canonical": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:02.139Z",
+    "lastErrorAt": null
+  },
+  "enery": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:06.170Z",
+    "lastErrorAt": null
+  },
+  "erste bank": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:10.202Z",
+    "lastErrorAt": null
+  },
+  "europa search": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:12.217Z",
+    "lastErrorAt": null
+  },
+  "eversports": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:14.231Z",
+    "lastErrorAt": null
+  },
+  "fivesquare": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:16.247Z",
+    "lastErrorAt": null
+  },
+  "gamblingcareers com": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:20.276Z",
+    "lastErrorAt": null
+  },
+  "hdi versicherung": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:22.290Z",
+    "lastErrorAt": null
+  },
+  "helvetia insurance": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:24.305Z",
+    "lastErrorAt": null
+  },
+  "helvetia versicherungen": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:26.319Z",
+    "lastErrorAt": null
+  },
+  "hoerbiger": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:30.348Z",
+    "lastErrorAt": null
+  },
+  "iw": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:36.392Z",
+    "lastErrorAt": null
+  },
+  "mp corporate finance": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:42.436Z",
+    "lastErrorAt": null
+  },
+  "myexpat": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:44.451Z",
+    "lastErrorAt": null
+  },
+  "phactum softwareentwicklung": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:46.466Z",
+    "lastErrorAt": null
+  },
+  "porr": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:48.482Z",
+    "lastErrorAt": null
+  },
+  "raiffeisen bank": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:50.496Z",
+    "lastErrorAt": null
+  },
+  "rewe": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:52.512Z",
+    "lastErrorAt": null
+  },
+  "scalable capital": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:54.527Z",
+    "lastErrorAt": null
+  },
+  "schrankerl": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:23:56.542Z",
+    "lastErrorAt": null
+  },
+  "springtime technologies": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:24:00.571Z",
+    "lastErrorAt": null
+  },
+  "squer": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:24:02.586Z",
+    "lastErrorAt": null
+  },
+  "techsearch": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:24:04.601Z",
+    "lastErrorAt": null
+  },
+  "volksbank wien": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:24:08.630Z",
+    "lastErrorAt": null
+  },
+  "w talent": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:24:10.645Z",
+    "lastErrorAt": null
+  },
+  "weblyzard technology": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:24:12.660Z",
+    "lastErrorAt": null
+  },
+  "zeb consulting": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:24:16.689Z",
+    "lastErrorAt": null
+  },
+  "österreichische glasfaser infrastrukturgesellschaft": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:24:18.703Z",
+    "lastErrorAt": null
+  },
+  "österreichische lotterien": {
+    "kununu": null,
+    "fetchedAt": "2026-12-06T16:24:20.717Z",
     "lastErrorAt": null
   }
 }
