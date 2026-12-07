@@ -1524,5 +1524,89 @@
     "confidence": "auto-low",
     "sources": [],
     "fetchedAt": "2026-12-06T16:24:47.011Z"
+  },
+  "apsa personnel concepts": {
+    "archetype": "recruiter",
+    "engineeringBar": 1,
+    "brandSignal": 1,
+    "mobilityIntoSweAi": 1,
+    "compTier": 2,
+    "summary": "Wir finden genau die KandidatInnen die Unternehmen suchen und entdecken für BewerberInnen das passende Unternehmen. Das ist unsere Passion.",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://www.apsa.at",
+    "wikidataId": "Q108266309",
+    "sitelinks": 0,
+    "fetchedAt": "2026-12-07T20:44:42.158Z"
+  },
+  "equip": {
+    "archetype": "recruiter",
+    "engineeringBar": 1,
+    "brandSignal": 1,
+    "mobilityIntoSweAi": 1,
+    "compTier": 2,
+    "summary": "Since 2002 we have been connecting IT experts and companies in Vienna: people first, five times kununu Top Company and ISO 9001 certified.",
+    "confidence": "auto-high",
+    "sources": [
+      "website",
+      "jd-signals"
+    ],
+    "website": "https://equip.co.at",
+    "fetchedAt": "2026-12-07T20:44:46.333Z"
+  },
+  "hoerbiger wien": {
+    "archetype": "product-tech",
+    "engineeringBar": 4.5,
+    "brandSignal": 3.3,
+    "mobilityIntoSweAi": 4.8,
+    "compTier": 3.6,
+    "summary": "Auto-classified software / product engineering organization",
+    "confidence": "auto-medium",
+    "sources": [
+      "jd-signals"
+    ],
+    "fetchedAt": "2026-12-07T20:44:47.023Z"
+  },
+  "myexpattaxes": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-07T20:44:47.558Z"
+  },
+  "raiffeisen digital bank": {
+    "archetype": "bank-insurance",
+    "engineeringBar": 3.1,
+    "brandSignal": 3.3,
+    "mobilityIntoSweAi": 3.3,
+    "compTier": 3.5,
+    "summary": "Our mission is to bring the benefits of modern technology to our customers by providing simplicity and convenience.",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://www.raiffeisendigital.com",
+    "wikidataId": "Q89652961",
+    "sitelinks": 1,
+    "fetchedAt": "2026-12-07T20:44:48.947Z"
+  },
+  "talenthawk": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-07T20:44:49.512Z"
   }
 }

@@ -912,13 +912,13 @@
     "lat": null,
     "lng": null,
     "address": null,
-    "lastTried": "2026-07-30T09:37:00.356Z"
+    "lastTried": "2026-12-07T20:45:03.081Z"
   },
   "equip gmbh": {
     "lat": null,
     "lng": null,
     "address": null,
-    "lastTried": "2026-07-30T09:37:00.356Z"
+    "lastTried": "2026-12-07T20:45:03.081Z"
   },
   "ergo versicherung": {
     "lat": 48.1837603,
@@ -1600,7 +1600,7 @@
   "austrian lotteries": {
     "lat": 48.210337,
     "lng": 16.3614778,
-    "address": "Universitätsring, 2, 1010, Innere Stadt"
+    "address": "Wien"
   },
   "avanade": {
     "lat": null,
@@ -1639,7 +1639,7 @@
   "europa search": {
     "lat": 48.2080497,
     "lng": 16.3405618,
-    "address": "131-133, 1080, Katastralgemeinde Neubau"
+    "address": "Wien"
   },
   "eversports": {
     "lat": null,
@@ -1758,5 +1758,38 @@
     "lng": null,
     "address": null,
     "lastTried": "2026-12-06T16:27:23.352Z"
+  },
+  "apsa personnel concepts": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-07T20:44:56.020Z"
+  },
+  "hoerbiger wien": {
+    "lat": 48.2218117,
+    "lng": 16.5105423,
+    "address": "Seestadtstraße, 25, 1220, Katastralgemeinde Aspern"
+  },
+  "hoerbiger wien gmbh": {
+    "lat": 48.2218117,
+    "lng": 16.5105423,
+    "address": "Seestadtstraße, 25, 1220, Katastralgemeinde Aspern"
+  },
+  "myexpattaxes": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-07T20:45:14.259Z"
+  },
+  "raiffeisen digital bank": {
+    "lat": 48.193171,
+    "lng": 16.3912115,
+    "address": "Rennweg, 1030, Katastralgemeinde Landstraße"
+  },
+  "talenthawk": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-07T20:45:28.423Z"
   }
 }

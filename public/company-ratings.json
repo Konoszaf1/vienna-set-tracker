@@ -644,7 +644,8 @@
   },
   "equip": {
     "kununu": null,
-    "fetchedAt": "2026-07-30T09:36:43.139Z"
+    "fetchedAt": "2026-12-07T20:44:30.440Z",
+    "lastErrorAt": null
   },
   "ergo versicherung": {
     "kununu": null,
@@ -964,28 +965,30 @@
     "lastErrorAt": null
   },
   "accenture dach": {
-    "lastErrorAt": "2026-12-06T16:22:46.014Z",
+    "lastErrorAt": "2026-12-07T20:44:16.285Z",
     "lastError": "HTTP 405"
   },
   "acp": {
-    "lastErrorAt": "2026-12-06T16:22:48.031Z",
+    "lastErrorAt": "2026-12-07T20:44:18.309Z",
     "lastError": "HTTP 405"
   },
   "alpega": {
-    "lastErrorAt": "2026-12-06T16:22:50.046Z",
+    "lastErrorAt": "2026-12-07T20:44:20.330Z",
     "lastError": "HTTP 405"
   },
   "apg austrian power grid": {
-    "lastErrorAt": "2026-12-06T16:22:52.061Z",
+    "lastErrorAt": "2026-12-07T20:44:22.352Z",
     "lastError": "HTTP 405"
   },
   "austrian lotteries": {
-    "lastErrorAt": "2026-12-06T16:22:54.076Z",
+    "lastErrorAt": "2026-12-07T20:44:26.393Z",
     "lastError": "HTTP 405"
   },
   "avanade": {
-    "lastErrorAt": "2026-12-06T16:22:56.091Z",
-    "lastError": "HTTP 405"
+    "lastErrorAt": null,
+    "lastError": "HTTP 405",
+    "kununu": null,
+    "fetchedAt": "2026-12-07T20:44:28.416Z"
   },
   "bcg x": {
     "kununu": null,
@@ -1140,6 +1143,30 @@
   "österreichische lotterien": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:24:20.717Z",
+    "lastErrorAt": null
+  },
+  "apsa personnel concepts": {
+    "lastErrorAt": "2026-12-07T20:44:24.372Z",
+    "lastError": "HTTP 405"
+  },
+  "hoerbiger wien": {
+    "kununu": null,
+    "fetchedAt": "2026-12-07T20:44:32.461Z",
+    "lastErrorAt": null
+  },
+  "myexpattaxes": {
+    "kununu": null,
+    "fetchedAt": "2026-12-07T20:44:34.481Z",
+    "lastErrorAt": null
+  },
+  "raiffeisen digital bank": {
+    "kununu": null,
+    "fetchedAt": "2026-12-07T20:44:36.502Z",
+    "lastErrorAt": null
+  },
+  "talenthawk": {
+    "kununu": null,
+    "fetchedAt": "2026-12-07T20:44:38.522Z",
     "lastErrorAt": null
   }
 }
