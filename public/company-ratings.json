@@ -174,7 +174,7 @@
   },
   "ketryx": {
     "kununu": null,
-    "fetchedAt": "2026-11-24T18:49:45.030Z",
+    "fetchedAt": "2026-12-08T19:31:25.000Z",
     "lastErrorAt": null
   },
   "adesso": {
@@ -226,7 +226,7 @@
   },
   "bybit eu": {
     "kununu": null,
-    "fetchedAt": "2026-11-24T18:49:43.017Z",
+    "fetchedAt": "2026-12-08T19:31:22.981Z",
     "lastErrorAt": null,
     "lastError": "HTTP 405"
   },
@@ -965,23 +965,23 @@
     "lastErrorAt": null
   },
   "accenture dach": {
-    "lastErrorAt": "2026-12-07T20:44:16.285Z",
+    "lastErrorAt": "2026-12-08T19:31:10.859Z",
     "lastError": "HTTP 405"
   },
   "acp": {
-    "lastErrorAt": "2026-12-07T20:44:18.309Z",
+    "lastErrorAt": "2026-12-08T19:31:12.880Z",
     "lastError": "HTTP 405"
   },
   "alpega": {
-    "lastErrorAt": "2026-12-07T20:44:20.330Z",
+    "lastErrorAt": "2026-12-08T19:31:14.901Z",
     "lastError": "HTTP 405"
   },
   "apg austrian power grid": {
-    "lastErrorAt": "2026-12-07T20:44:22.352Z",
+    "lastErrorAt": "2026-12-08T19:31:16.921Z",
     "lastError": "HTTP 405"
   },
   "austrian lotteries": {
-    "lastErrorAt": "2026-12-07T20:44:26.393Z",
+    "lastErrorAt": "2026-12-08T19:31:20.958Z",
     "lastError": "HTTP 405"
   },
   "avanade": {
@@ -1146,7 +1146,7 @@
     "lastErrorAt": null
   },
   "apsa personnel concepts": {
-    "lastErrorAt": "2026-12-07T20:44:24.372Z",
+    "lastErrorAt": "2026-12-08T19:31:18.940Z",
     "lastError": "HTTP 405"
   },
   "hoerbiger wien": {

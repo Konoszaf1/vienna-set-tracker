@@ -1768,12 +1768,12 @@
   "hoerbiger wien": {
     "lat": 48.2218117,
     "lng": 16.5105423,
-    "address": "Seestadtstraße, 25, 1220, Katastralgemeinde Aspern"
+    "address": "Wien"
   },
   "hoerbiger wien gmbh": {
     "lat": 48.2218117,
     "lng": 16.5105423,
-    "address": "Seestadtstraße, 25, 1220, Katastralgemeinde Aspern"
+    "address": "Wien"
   },
   "myexpattaxes": {
     "lat": null,
@@ -1784,7 +1784,7 @@
   "raiffeisen digital bank": {
     "lat": 48.193171,
     "lng": 16.3912115,
-    "address": "Rennweg, 1030, Katastralgemeinde Landstraße"
+    "address": "Wien"
   },
   "talenthawk": {
     "lat": null,

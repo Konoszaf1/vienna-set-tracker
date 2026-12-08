@@ -1,6 +1,165 @@
 {
   "jobs": [
     {
+      "url": "https://www.linkedin.com/jobs/view/4478090068",
+      "title": "Software Test Automation Engineer",
+      "company": "BD",
+      "source": "jobspy-linkedin",
+      "address": "Wipplingerstrasse 28, 1010 Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2130534,
+      "lng": 16.3681078,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-10-10T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-indeed-ac1e9d4fb276a427",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4478090068"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-10-10T13:25:12.404087+00:00",
+      "lastSeenAt": "2026-11-09T17:19:42.209215+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-07T20:45:29.866Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 2,
+      "track": "sdet",
+      "verificationReason": "HTTP 404 via Playwright",
+      "closedAt": "2026-12-08T19:31:27.743Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4492320000",
+      "title": "DevOps Engineer",
+      "company": "PHACTUM Softwareentwicklung GmbH",
+      "source": "jobspy-linkedin",
+      "track": "swe-platform",
+      "address": "Vienna, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1857192,
+      "lng": 16.4221587,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-21T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4492320000",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4492320000"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
+      "lastSeenAt": "2026-12-06T16:22:45.666831+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-07T20:45:29.866Z",
+      "verificationStatus": "probation",
+      "verificationReason": "HTTP 404 via Playwright",
+      "consecutiveDeadChecks": 2,
+      "closedAt": "2026-12-08T19:31:27.743Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4483629039",
+      "title": "AI Software Engineer – Python (m/f/x)",
+      "company": "Scalable Capital",
+      "source": "jobspy-linkedin",
+      "track": "ai-eng",
+      "address": "Vienna, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1857192,
+      "lng": 16.4221587,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-24T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4483629039",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4483629039"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
+      "lastSeenAt": "2026-12-06T16:22:45.666831+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-07T20:45:29.866Z",
+      "verificationStatus": "probation",
+      "verificationReason": "HTTP 404 via Playwright",
+      "consecutiveDeadChecks": 2,
+      "closedAt": "2026-12-08T19:31:27.743Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10033971",
+      "title": "IT Application Manager & AI Engineer (w/m/d)",
+      "company": "IW Group GmbH",
+      "source": "AI Engineer Wien",
+      "track": "ai-eng",
+      "publishedAt": "2026-12-03T23:00:00.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 49000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "JavaScript",
+        "SQL"
+      ],
+      "langReq": "en",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-10033971",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10033971"
+      ],
+      "sources": [
+        "AI Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-06T16:11:07.490Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-07T20:45:29.866Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "closedAt": "2026-12-08T19:21:49.692Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
       "url": "https://www.karriere.at/jobs/7870450",
       "title": "Backend Developer (w/m/x)",
       "company": "epunkt GmbH",
@@ -1951,5 +2110,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-07T20:33:39.664Z"
+  "lastUpdated": "2026-12-08T19:31:27.743Z"
 }
