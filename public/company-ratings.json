@@ -561,7 +561,8 @@
   "sportsbook software": {
     "kununu": null,
     "fetchedAt": "2026-11-25T17:58:02.220Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-09T22:19:56.016Z",
+    "lastError": "HTTP 405"
   },
   "hays": {
     "kununu": null,
@@ -891,7 +892,7 @@
     "lastError": "HTTP 405"
   },
   "qestit": {
-    "lastErrorAt": null,
+    "lastErrorAt": "2026-12-09T22:19:54.009Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-11-25T17:58:00.206Z"
@@ -965,23 +966,23 @@
     "lastErrorAt": null
   },
   "accenture dach": {
-    "lastErrorAt": "2026-12-08T19:31:10.859Z",
+    "lastErrorAt": "2026-12-09T22:19:39.959Z",
     "lastError": "HTTP 405"
   },
   "acp": {
-    "lastErrorAt": "2026-12-08T19:31:12.880Z",
+    "lastErrorAt": "2026-12-09T22:19:41.968Z",
     "lastError": "HTTP 405"
   },
   "alpega": {
-    "lastErrorAt": "2026-12-08T19:31:14.901Z",
+    "lastErrorAt": "2026-12-09T22:19:43.975Z",
     "lastError": "HTTP 405"
   },
   "apg austrian power grid": {
-    "lastErrorAt": "2026-12-08T19:31:16.921Z",
+    "lastErrorAt": "2026-12-09T22:19:45.981Z",
     "lastError": "HTTP 405"
   },
   "austrian lotteries": {
-    "lastErrorAt": "2026-12-08T19:31:20.958Z",
+    "lastErrorAt": "2026-12-09T22:19:49.996Z",
     "lastError": "HTTP 405"
   },
   "avanade": {
@@ -1146,7 +1147,7 @@
     "lastErrorAt": null
   },
   "apsa personnel concepts": {
-    "lastErrorAt": "2026-12-08T19:31:18.940Z",
+    "lastErrorAt": "2026-12-09T22:19:47.988Z",
     "lastError": "HTTP 405"
   },
   "hoerbiger wien": {
@@ -1168,5 +1169,9 @@
     "kununu": null,
     "fetchedAt": "2026-12-07T20:44:38.522Z",
     "lastErrorAt": null
+  },
+  "isg service": {
+    "lastErrorAt": "2026-12-09T22:19:52.002Z",
+    "lastError": "HTTP 405"
   }
 }

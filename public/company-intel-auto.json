@@ -1608,5 +1608,16 @@
     "confidence": "auto-low",
     "sources": [],
     "fetchedAt": "2026-12-07T20:44:49.512Z"
+  },
+  "isg service": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.2,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-09T22:19:58.459Z"
   }
 }

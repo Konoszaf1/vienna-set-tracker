@@ -1,6 +1,156 @@
 {
   "jobs": [
     {
+      "url": "https://www.linkedin.com/jobs/view/4489743050",
+      "title": "Senior QA Engineer (m/w/d)",
+      "company": "JTM digital GmbH",
+      "source": "jobspy-linkedin",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": null,
+      "lng": null,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4489743050",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4489743050"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-11-16T16:53:16.168876+00:00",
+      "lastSeenAt": "2026-11-29T16:12:16.996655+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-08T19:31:27.743Z",
+      "verificationStatus": "error",
+      "consecutiveDeadChecks": 2,
+      "publishedAt": "2026-11-16T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "verificationReason": "HTTP 429 via Playwright",
+      "track": "sdet",
+      "closedAt": "2026-12-09T22:20:06.831Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7911650",
+      "title": "Enterprise Platform Engineer (m/w/d)",
+      "company": "Software Daten Service Gesellschaft m.b.H.",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-06T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 55356,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "CI/CD",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "langReq": "de-basic",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [
+          "k8s-infra"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.1867515,
+      "lng": 16.4032705,
+      "id": "job-karriere-7911650",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7911650"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
+      "lastSeenAt": "2026-12-07T20:33:39.664Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "lastCheckedAt": "2026-12-08T19:31:27.743Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "sourceStatus": "missing-probation",
+      "closedAt": "2026-12-09T22:08:44.586Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7860454",
+      "title": "Test Engineer (m/w/x)",
+      "company": "ÖBB-Konzern",
+      "source": "Software Tester Wien",
+      "track": "sdet",
+      "publishedAt": "2026-08-16T22:00:00.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 56854,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Leopoldstadt, 1020 Wien",
+      "city": "Wien",
+      "zip": "1020",
+      "techStack": [
+        ".NET",
+        "C#",
+        "CI/CD",
+        "GitHub Actions",
+        "ISTQB",
+        "Kubernetes",
+        "Playwright",
+        "TypeScript"
+      ],
+      "langReq": "de-basic",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [
+          "java-services",
+          "k8s-infra"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.2006384,
+      "lng": 16.4268953,
+      "id": "job-karriere-7860454",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7860454"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "Software Tester Wien"
+      ],
+      "firstSeenAt": "2026-08-24T08:01:18.214137+00:00",
+      "lastSeenAt": "2026-12-07T20:33:39.664Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "sourceStatus": "missing-probation",
+      "reportedSalary": 62,
+      "lastCheckedAt": "2026-12-08T19:31:27.743Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "closedAt": "2026-12-09T22:08:44.586Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
       "url": "https://www.linkedin.com/jobs/view/4478090068",
       "title": "Software Test Automation Engineer",
       "company": "BD",
@@ -2110,5 +2260,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-08T19:31:27.743Z"
+  "lastUpdated": "2026-12-09T22:20:06.831Z"
 }
