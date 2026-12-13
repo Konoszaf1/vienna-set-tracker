@@ -103,7 +103,11 @@ async function fetchSearch({ slug, label }) {
       const companyEl = item.querySelector(".m-jobsListItem__companyName");
       if (!titleLink) continue;
 
-      const jobUrl = (titleLink.getAttribute("href") || "").trim();
+      const rawHref = (titleLink.getAttribute("href") || "").trim();
+      let jobUrl = "";
+      if (rawHref) {
+        try { jobUrl = new URL(rawHref, "https://www.karriere.at").toString(); } catch { jobUrl = ""; }
+      }
       const title = titleLink.text.trim();
       const company = companyEl ? companyEl.text.trim() : "";
 
@@ -225,7 +229,12 @@ export function isDevjobsBlockedPage(title, bodyText) {
 function parseMapCoordinates(mapHref) {
   const match = (mapHref || "").match(/[?&]query=(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/);
   if (!match) return { lat: null, lng: null };
-  return { lat: Number(match[1]), lng: Number(match[2]) };
+  const lat = Number(match[1]);
+  const lng = Number(match[2]);
+  if (!Number.isFinite(lat) || !Number.isFinite(lng) || Math.abs(lat) > 90 || Math.abs(lng) > 180) {
+    return { lat: null, lng: null };
+  }
+  return { lat, lng };
 }
 
 function extractDevjobsLocation(text, details, mapHref) {
@@ -744,6 +753,12 @@ async function main() {
     if (complete) completedSources.add(label);
 
     for (const job of result.jobs) {
+      if (!String(job.title || "").trim() || !String(job.company || "").trim()) continue;
+      try {
+        if (new URL(job.url).protocol !== "https:") continue;
+      } catch {
+        continue;
+      }
       const validation = classifyJob(job);
       if (validation.valid) {
         candidates.push({ ...job, track: validation.track });
@@ -760,7 +775,7 @@ async function main() {
   for (const s of KARRIERE_SEARCHES) {
     const result = await fetchSearch(s);
     console.log(`  "${s.label}": ${result.jobs.length} results${result.complete ? "" : " (partial)"}`);
-    recordResult(s.label, result);
+    recordResult(s.label, result, { required: !s.optional });
     await new Promise(r => setTimeout(r, 1000));
   }
 
@@ -871,7 +886,15 @@ async function main() {
     missingThreshold: 2,
     fallbackFirstSeen: previousData.lastUpdated,
   });
-  const jobs = [...lifecycle.jobs, ...previousJobSpyJobs].sort((a, b) =>
+  const scraperIds = new Set(lifecycle.jobs.map(j => j.id));
+  const scraperUrls = new Set(lifecycle.jobs.flatMap(j => [j.url, ...(j.urlAliases || [])]));
+  const seenRetainedIds = new Set();
+  const retainedJobSpy = previousJobSpyJobs.filter(j => {
+    if (scraperIds.has(j.id) || scraperUrls.has(j.url) || seenRetainedIds.has(j.id)) return false;
+    seenRetainedIds.add(j.id);
+    return true;
+  });
+  const jobs = [...lifecycle.jobs, ...retainedJobSpy].sort((a, b) =>
     String(a.company).localeCompare(String(b.company))
     || String(a.title).localeCompare(String(b.title))
     || String(a.id).localeCompare(String(b.id))
@@ -919,7 +942,7 @@ async function main() {
     },
     lifecycle: {
       closedThisRun: lifecycle.closed.length,
-      retainedJobSpy: previousJobSpyJobs.length,
+      retainedJobSpy: retainedJobSpy.length,
     },
     datasetHash: datasetHash(jobs),
   };

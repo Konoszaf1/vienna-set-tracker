@@ -20,6 +20,7 @@ import { parse } from "node-html-parser";
 import { deriveJobCompany, isRemoteRole } from "../src/utils/jobCompany.js";
 import { normalizeCompanyName } from "../src/utils/normalizeCompany.js";
 import { writeJsonAtomic } from "./atomicJson.mjs";
+import { datasetHash } from "./jobLifecycle.mjs";
 
 const USER_AGENT =
   "vienna-set-tracker/1.0 (+https://github.com/Konoszaf1/vienna-set-tracker)";
@@ -478,6 +479,7 @@ async function main() {
 
   if (apply) {
     data.jobs = jobs;
+    if (data.datasetHash) data.datasetHash = datasetHash(jobs);
     writeJsonAtomic(JOBS_PATH, data);
     writeJsonAtomic(CACHE_PATH, cache);
     console.log(`\nWrote updated jobs.json and company-locations.json`);

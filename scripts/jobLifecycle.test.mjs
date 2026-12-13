@@ -67,6 +67,27 @@ describe("job lifecycle", () => {
     });
   });
 
+  it("clears stale advertisedSalaryMax when refreshed listing switches from range to higher minimum", () => {
+    const previous = hydrateJob(job({
+      advertisedSalaryMin: 55_000,
+      advertisedSalaryMax: 70_000,
+      advertisedSalaryCurrency: "EUR",
+      advertisedSalaryPeriod: "year",
+      advertisedSalaryKind: "range",
+    }), { now: "2026-05-01T00:00:00.000Z" });
+    const current = job({
+      advertisedSalaryMin: 75_000,
+      advertisedSalaryMax: null,
+      advertisedSalaryCurrency: "EUR",
+      advertisedSalaryPeriod: "year",
+      advertisedSalaryKind: "minimum",
+    });
+    const result = reconcileJobs({ previous: [previous], current: [current], now: NOW });
+    expect(result.jobs[0].advertisedSalaryMin).toBe(75_000);
+    expect(result.jobs[0].advertisedSalaryMax).toBeNull();
+    expect(result.jobs[0].advertisedSalaryKind).toBe("minimum");
+  });
+
   it("retains jobs from a failed source without advancing misses", () => {
     const previous = hydrateJob(job(), { now: "2026-05-01T00:00:00.000Z" });
     const result = reconcileJobs({ previous: [previous], current: [], completedSources: [], now: NOW });

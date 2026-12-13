@@ -136,6 +136,172 @@ class JobSpyFailureTests(unittest.TestCase):
         self.assertTrue(after["sourceHealth"]["jobspy"]["countCliff"])
         self.assertEqual(after["sourceHealth"]["jobspy"]["boards"]["google"]["status"], "healthy")
 
+    def test_merges_by_stable_id_and_preserves_aliases_across_boards(self):
+        with tempfile.TemporaryDirectory() as directory:
+            jobs_file = Path(directory) / "jobs.json"
+            old_time = "2026-12-09T22:19:39+00:00"
+            jobs_file.write_text(json.dumps({
+                "lastUpdated": old_time,
+                "contentUpdatedAt": old_time,
+                "lastFullySuccessfulAt": old_time,
+                "count": 1,
+                "jobs": [{
+                    "id": "job-indeed-690d62986b6bccda",
+                    "company": "Tieto",
+                    "title": "Test Engineer (m/f/d) - Tieto Tech Consulting",
+                    "url": "https://www.linkedin.com/jobs/view/4479025464",
+                    "urlAliases": ["https://www.linkedin.com/jobs/view/4479025464"],
+                    "source": "jobspy-linkedin",
+                    "sources": ["jobspy-linkedin"],
+                    "firstSeenAt": old_time,
+                    "lastSeenAt": old_time,
+                }],
+            }))
+            rows = [
+                {
+                    "site": "indeed",
+                    "company": "Tietoevry Austria",
+                    "title": "Senior QA Automation Engineer",
+                    "job_url": "https://at.indeed.com/viewjob?jk=690d62986b6bccda",
+                    "location": "Vienna",
+                },
+                {
+                    "site": "google",
+                    "company": "Tietoevry",
+                    "title": "QA Engineer Python",
+                    "job_url": "https://www.indeed.com/viewjob?jk=690d62986b6bccda&from=google",
+                    "location": "Vienna",
+                },
+                {
+                    "site": "linkedin",
+                    "company": "Tieto",
+                    "title": "Test Engineer (m/f/d) - Tieto Tech Consulting",
+                    "job_url": "https://www.linkedin.com/jobs/view/4479025464",
+                    "location": "Vienna",
+                },
+            ]
+            with patch.object(discovery, "JOBS_FILE", jobs_file), patch.object(
+                discovery, "GEOCACHE_FILE", Path(directory) / "geocache.json"
+            ), patch.object(discovery, "SITES", ["indeed"]), patch.object(
+                discovery, "SEARCHES", ["SDET"]
+            ), patch.object(discovery, "scrape_jobs", return_value=SearchResults(rows)), patch.object(
+                sys, "argv", ["discoverJobs.py", "--apply"]
+            ):
+                discovery.main()
+            after = json.loads(jobs_file.read_text())
+
+        self.assertEqual(after["count"], 1)
+        merged = after["jobs"][0]
+        self.assertEqual(merged["id"], "job-indeed-690d62986b6bccda")
+        self.assertIn("https://at.indeed.com/viewjob?jk=690d62986b6bccda", merged["urlAliases"])
+        self.assertIn("https://www.linkedin.com/jobs/view/4479025464", merged["urlAliases"])
+        self.assertEqual(merged["sources"], ["jobspy-linkedin", "jobspy-indeed"])
+
+    def test_deduplicates_against_kept_scraper_jobs_by_id(self):
+        with tempfile.TemporaryDirectory() as directory:
+            jobs_file = Path(directory) / "jobs.json"
+            old_time = "2026-12-09T22:19:39+00:00"
+            jobs_file.write_text(json.dumps({
+                "lastUpdated": old_time,
+                "count": 2,
+                "jobs": [
+                    {
+                        "id": "job-karriere-7914773",
+                        "company": "ACP Gruppe",
+                        "title": "AI Engineer m, w, d",
+                        "url": "https://www.karriere.at/jobs/7914773",
+                        "source": "AI Engineer Wien",
+                        "firstSeenAt": old_time,
+                        "lastSeenAt": old_time,
+                    },
+                    {
+                        "id": "job-karriere-7914773",
+                        "company": "ACP IT Solutions",
+                        "title": "Applied AI Engineer",
+                        "url": "https://www.karriere.at/jobs/7914773",
+                        "source": "jobspy-google",
+                        "firstSeenAt": old_time,
+                        "lastSeenAt": old_time,
+                    },
+                ],
+            }))
+            rows = [{
+                "site": "google",
+                "company": "ACP Holding",
+                "title": "Generative AI Engineer",
+                "job_url": "https://www.karriere.at/jobs/7914773?utm_source=google",
+                "location": "Vienna",
+            }]
+            with patch.object(discovery, "JOBS_FILE", jobs_file), patch.object(
+                discovery, "GEOCACHE_FILE", Path(directory) / "geocache.json"
+            ), patch.object(discovery, "SITES", ["google"]), patch.object(
+                discovery, "SEARCHES", ["AI engineer"]
+            ), patch.object(discovery, "scrape_jobs", return_value=SearchResults(rows)), patch.object(
+                sys, "argv", ["discoverJobs.py", "--apply"]
+            ):
+                discovery.main()
+            after = json.loads(jobs_file.read_text())
+
+        self.assertEqual([j["id"] for j in after["jobs"]], ["job-karriere-7914773"])
+
+    def test_clears_stale_salary_max_on_minimum_refresh_and_uses_discovered_baseline(self):
+        with tempfile.TemporaryDirectory() as directory:
+            jobs_file = Path(directory) / "jobs.json"
+            old_time = "2026-12-09T22:19:39+00:00"
+            retained_rows = [
+                {
+                    "id": f"job-linkedin-{i}",
+                    "company": f"Retained {i}",
+                    "title": "QA Engineer",
+                    "url": f"https://www.linkedin.com/jobs/view/{1000 + i}",
+                    "source": "jobspy-linkedin",
+                    "firstSeenAt": old_time,
+                    "lastSeenAt": old_time,
+                }
+                for i in range(20)
+            ]
+            retained_rows[0].update({
+                "advertisedSalaryMin": 55000,
+                "advertisedSalaryMax": 70000,
+                "advertisedSalaryCurrency": "EUR",
+                "advertisedSalaryPeriod": "year",
+                "advertisedSalaryKind": "range",
+            })
+            jobs_file.write_text(json.dumps({
+                "lastUpdated": old_time,
+                "lastFullySuccessfulAt": old_time,
+                "count": len(retained_rows),
+                "jobs": retained_rows,
+                "sourceHealth": {"jobspy": {"discovered": 2}},
+            }))
+            rows = [{
+                "site": "linkedin",
+                "company": "Retained 0",
+                "title": "QA Engineer",
+                "job_url": "https://www.linkedin.com/jobs/view/1000",
+                "location": "Vienna",
+                "min_amount": 75000,
+                "max_amount": None,
+                "interval": "yearly",
+                "currency": "EUR",
+            }]
+            with patch.object(discovery, "JOBS_FILE", jobs_file), patch.object(
+                discovery, "GEOCACHE_FILE", Path(directory) / "geocache.json"
+            ), patch.object(discovery, "SITES", ["linkedin"]), patch.object(
+                discovery, "SEARCHES", ["QA engineer"]
+            ), patch.object(discovery, "scrape_jobs", return_value=SearchResults(rows)), patch.object(
+                sys, "argv", ["discoverJobs.py", "--apply"]
+            ):
+                discovery.main()
+            after = json.loads(jobs_file.read_text())
+
+        updated = next(j for j in after["jobs"] if j["id"] == "job-linkedin-0")
+        self.assertEqual(updated["advertisedSalaryMin"], 75000)
+        self.assertIsNone(updated["advertisedSalaryMax"])
+        self.assertEqual(updated["advertisedSalaryKind"], "minimum")
+        self.assertFalse(after["sourceHealth"]["jobspy"]["countCliff"])
+        self.assertFalse(after["partial"])
+
 
 class JobSpyMetadataTests(unittest.TestCase):
     def test_normalizes_source_publication_date(self):

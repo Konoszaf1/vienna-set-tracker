@@ -50,7 +50,7 @@ jobs:
 
       - name: Set up Python venv
         run: |
-          uv venv .venv
+          uv venv --python 3.12 .venv
           uv pip install -r requirements-job-search.txt
 
       - name: Discover jobs via JobSpy (LinkedIn, Indeed, Google)

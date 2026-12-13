@@ -82,7 +82,10 @@ function main() {
   const errors = validateFeed(data);
   if (errors.length > 0) {
     console.error("Feed validation failed:");
-    for (const error of errors) console.error(`  - ${error}`);
+    for (const error of errors) {
+      console.error(`  - ${error}`);
+      if (process.env.GITHUB_ACTIONS) console.error(`::error::Feed validation failed: ${error}`);
+    }
     process.exitCode = 1;
     return;
   }

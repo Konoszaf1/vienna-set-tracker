@@ -18,7 +18,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
-from datetime import date, datetime, time as datetime_time, timezone
+from datetime import date, datetime, time as datetime_time, timedelta, timezone
 from pathlib import Path
 
 from jobspy import scrape_jobs
@@ -309,7 +309,7 @@ def clean_scalar(value):
     return None if not text or text.lower() in {"nan", "nat", "none", "null"} else value
 
 
-def normalize_posted_at(value) -> str | None:
+def normalize_posted_at(value, now: datetime | None = None) -> str | None:
     value = clean_scalar(value)
     if value is None:
         return None
@@ -326,7 +326,11 @@ def normalize_posted_at(value) -> str | None:
             return None
     if parsed.tzinfo is None:
         parsed = parsed.replace(tzinfo=timezone.utc)
-    return parsed.astimezone(timezone.utc).isoformat()
+    normalized = parsed.astimezone(timezone.utc)
+    reference = now or datetime.now(timezone.utc)
+    if normalized > reference + timedelta(days=1):
+        return None
+    return normalized.isoformat()
 
 
 def annualize_salary(value, interval) -> int | None:
@@ -522,8 +526,14 @@ def main():
     ]
     prev_count = len(previous_jobspy)
 
-    # Dedup index from kept (karriere.at + kununu) entries
-    existing_urls = {canonicalize_url(j["url"]) for j in kept_jobs}
+    # Dedup index from kept (karriere.at + kununu + devjobs.at) entries
+    existing_ids = {j.get("id") or stable_job_id(j) for j in kept_jobs}
+    existing_urls = {
+        canonicalize_url(u)
+        for j in kept_jobs
+        for u in [j.get("url", ""), *(j.get("urlAliases") or [])]
+        if u
+    }
     dedup_pairs: list[tuple[str, str]] = [
         (normalize_company(j.get("company", "")), j.get("title", ""))
         for j in kept_jobs
@@ -544,6 +554,7 @@ def main():
 
     discovered: list[dict] = []
     seen_urls: set[str] = set()
+    seen_ids: set[str] = set()
     board_health: dict = {}
 
     for results in search_by_site(board_health):
@@ -561,9 +572,11 @@ def main():
             company = derive_company(company, title)
 
             # Basic validation
-            if not url or not title or not company:
+            parsed_url = urllib.parse.urlsplit(url)
+            if parsed_url.scheme != "https" or not parsed_url.netloc or not title or not company:
                 continue
-            if url in seen_urls or url in existing_urls:
+            job_id = stable_job_id({"url": url, "company": company, "title": title})
+            if url in seen_urls or url in existing_urls or job_id in seen_ids or job_id in existing_ids:
                 continue
 
             # Must be in Vienna
@@ -584,6 +597,7 @@ def main():
                 continue
 
             seen_urls.add(url)
+            seen_ids.add(job_id)
             dedup_pairs.append((norm, title))
 
             # Normalise address
@@ -650,38 +664,68 @@ def main():
     # --- Write -------------------------------------------------------------
     if apply:
         now = datetime.now(timezone.utc).isoformat()
-        previous_by_url = {}
-        previous_by_fingerprint = {}
-        merged_jobspy = []
+        previous_by_id: dict[str, dict] = {}
+        previous_by_url: dict[str, dict] = {}
+        previous_by_fingerprint: dict[str, dict] = {}
+        merged_jobspy: list[dict] = []
+
+        def index_job(job: dict) -> None:
+            previous_by_id[job["id"]] = job
+            for alias in [job["url"], *job.get("urlAliases", [])]:
+                if alias:
+                    previous_by_url[canonicalize_url(alias)] = job
+            previous_by_fingerprint[job_fingerprint(job)] = job
+
+        def find_existing(job: dict) -> dict | None:
+            return (
+                previous_by_id.get(job["id"])
+                or previous_by_url.get(job["url"])
+                or previous_by_fingerprint.get(job_fingerprint(job))
+            )
+
         for old in previous_jobspy:
             hydrated = hydrate_job(old, now, observed=False, fallback_first_seen=data.get("lastUpdated"))
+            if hydrated["id"] in existing_ids or hydrated["url"] in existing_urls or find_existing(hydrated):
+                continue
             hydrated["sourceStatus"] = "retained-until-verified"
             merged_jobspy.append(hydrated)
-            previous_by_url[hydrated["url"]] = hydrated
-            previous_by_fingerprint[job_fingerprint(hydrated)] = hydrated
+            index_job(hydrated)
 
         for found in discovered:
             incoming = hydrate_job(found, now, observed=True)
-            existing = previous_by_url.get(incoming["url"]) or previous_by_fingerprint.get(job_fingerprint(incoming))
+            if incoming["id"] in existing_ids or incoming["url"] in existing_urls:
+                continue
+            existing = find_existing(incoming)
             if existing:
                 stable_id = existing["id"]
                 first_seen = existing.get("firstSeenAt") or incoming["firstSeenAt"]
+                prev_aliases = existing.get("urlAliases", [])
+                prev_sources = existing.get("sources", [])
+                prev_lat, prev_lng = existing.get("lat"), existing.get("lng")
                 existing.update({k: v for k, v in incoming.items() if v not in (None, "", [])})
+                if "advertisedSalaryKind" in incoming and incoming.get("advertisedSalaryMax") is None:
+                    existing["advertisedSalaryMax"] = None
+                if isinstance(incoming.get("lat"), (int, float)) and isinstance(incoming.get("lng"), (int, float)):
+                    existing["lat"], existing["lng"] = incoming["lat"], incoming["lng"]
+                elif isinstance(prev_lat, (int, float)) and isinstance(prev_lng, (int, float)):
+                    existing["lat"], existing["lng"] = prev_lat, prev_lng
+                else:
+                    existing["lat"], existing["lng"] = None, None
                 existing["id"] = stable_id
                 existing["firstSeenAt"] = first_seen
                 existing["lastSeenAt"] = now
                 existing["sourceStatus"] = "healthy"
                 existing["urlAliases"] = list(dict.fromkeys([
-                    *existing.get("urlAliases", []), *incoming.get("urlAliases", [])
+                    *prev_aliases, *incoming.get("urlAliases", [])
                 ]))
                 existing["sources"] = list(dict.fromkeys([
-                    *existing.get("sources", []), *incoming.get("sources", [])
+                    *prev_sources, *incoming.get("sources", [])
                 ]))
+                index_job(existing)
             else:
                 incoming["sourceStatus"] = "healthy"
                 merged_jobspy.append(incoming)
-                previous_by_url[incoming["url"]] = incoming
-                previous_by_fingerprint[job_fingerprint(incoming)] = incoming
+                index_job(incoming)
 
         data["jobs"] = sorted(
             kept_jobs + merged_jobspy,
@@ -695,7 +739,8 @@ def main():
         if any_succeeded:
             data["lastUpdated"] = now
             data["contentUpdatedAt"] = now
-        count_cliff = prev_count > 0 and len(discovered) < math.ceil(prev_count * 0.25)
+        prev_discovered = data.get("sourceHealth", {}).get("jobspy", {}).get("discovered") or prev_count
+        count_cliff = prev_discovered > 0 and len(discovered) < math.ceil(prev_discovered * 0.25)
         pipeline_partial = bool(data.get("partial")) or bool(failed_terms) or count_cliff
         if not pipeline_partial:
             data["lastFullySuccessfulAt"] = now

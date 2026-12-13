@@ -8,7 +8,8 @@ import {
 
 describe("job posting metadata", () => {
   it("normalizes date-only publication values without using ingestion time", () => {
-    expect(normalizePublishedAt("2026-08-03")).toBe("2026-08-03T00:00:00.000Z");
+    expect(normalizePublishedAt("2026-08-03", Date.parse("2026-08-10T00:00:00Z"))).toBe("2026-08-03T00:00:00.000Z");
+    expect(normalizePublishedAt("2026-08-20", Date.parse("2026-08-10T00:00:00Z"))).toBeNull();
     expect(normalizePublishedAt("not-a-date")).toBeNull();
   });
 

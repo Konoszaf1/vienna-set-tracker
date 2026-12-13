@@ -114,13 +114,37 @@ export function mergeJobs(existing, incoming, now = new Date().toISOString()) {
 
   for (const field of [
     "track", "roleSignals", "companyWebsite", "companyIndustry",
-    "address", "city", "zip", "lat", "lng", "kununuScore", "glassdoorScore", "reportedSalary",
-    "publishedAtSource", "publishedAtConfidence", "advertisedSalaryMin", "advertisedSalaryMax",
-    "advertisedSalaryCurrency", "advertisedSalaryPeriod", "advertisedSalaryKind", "advertisedSalarySource",
+    "address", "city", "zip", "kununuScore", "glassdoorScore", "reportedSalary",
+    "publishedAtSource", "publishedAtConfidence",
   ]) {
     if ((next[field] == null || next[field] === "") && previous[field] != null && previous[field] !== "") {
       merged[field] = previous[field];
     }
+  }
+  if (merged.publishedAt && !["high", "medium", "low"].includes(merged.publishedAtConfidence)) {
+    merged.publishedAtConfidence = "medium";
+  }
+  if (next.advertisedSalaryMin == null && next.advertisedSalaryMax == null) {
+    for (const field of [
+      "advertisedSalaryMin", "advertisedSalaryMax",
+      "advertisedSalaryCurrency", "advertisedSalaryPeriod", "advertisedSalaryKind", "advertisedSalarySource",
+    ]) {
+      if (previous[field] != null && previous[field] !== "") merged[field] = previous[field];
+    }
+  }
+  const nextHasCoords = typeof next.lat === "number" && Number.isFinite(next.lat)
+    && typeof next.lng === "number" && Number.isFinite(next.lng);
+  const prevHasCoords = typeof previous.lat === "number" && Number.isFinite(previous.lat)
+    && typeof previous.lng === "number" && Number.isFinite(previous.lng);
+  if (nextHasCoords) {
+    merged.lat = next.lat;
+    merged.lng = next.lng;
+  } else if (prevHasCoords) {
+    merged.lat = previous.lat;
+    merged.lng = previous.lng;
+  } else {
+    merged.lat = null;
+    merged.lng = null;
   }
   if (next.langReq === "unknown" && previous.langReq !== "unknown") merged.langReq = previous.langReq;
   return merged;
@@ -170,7 +194,9 @@ export function reconcileJobs({
     const previousJob = hydrateJob(raw, { now, observed: false, fallbackFirstSeen });
     const match = findMatch(indexes, previousJob);
     if (match) {
+      const owner = indexes.byId.get(previousJob.id);
       const merged = mergeJobs(previousJob, match, now);
+      if (owner && owner !== match) merged.id = match.id;
       Object.assign(match, merged);
       indexJob(indexes, match);
       continue;

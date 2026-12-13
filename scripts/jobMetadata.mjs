@@ -18,13 +18,14 @@ function finitePositive(value) {
   return Number.isFinite(number) && number > 0 ? number : null;
 }
 
-export function normalizePublishedAt(value) {
+export function normalizePublishedAt(value, nowMs = Date.now()) {
   if (value == null || value === "") return null;
   const raw = String(value).trim();
   const date = /^\d{4}-\d{2}-\d{2}$/.test(raw)
     ? new Date(`${raw}T00:00:00.000Z`)
     : new Date(raw);
-  return Number.isNaN(date.getTime()) ? null : date.toISOString();
+  if (Number.isNaN(date.getTime()) || date.getTime() > nowMs + 86_400_000) return null;
+  return date.toISOString();
 }
 
 export function annualizeSalary(value, period = "YEAR") {
