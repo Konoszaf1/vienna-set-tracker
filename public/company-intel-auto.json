@@ -1619,5 +1619,159 @@
     "confidence": "auto-low",
     "sources": [],
     "fetchedAt": "2026-12-09T22:19:58.459Z"
+  },
+  "billa": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 4.5,
+    "mobilityIntoSweAi": 3.2,
+    "compTier": 3.2,
+    "summary": "Austrian supermarket chain that operates throughout Central, Eastern and Southeastern Europe",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://karriere.billa.at",
+    "wikidataId": "Q537781",
+    "sitelinks": 30,
+    "fetchedAt": "2026-12-18T19:56:01.997Z"
+  },
+  "codara": {
+    "archetype": "unknown",
+    "engineeringBar": 3.6,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.8,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-medium",
+    "sources": [
+      "jd-signals"
+    ],
+    "fetchedAt": "2026-12-18T19:56:02.785Z"
+  },
+  "communardo": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-18T19:56:03.286Z"
+  },
+  "expleo": {
+    "archetype": "consultancy",
+    "engineeringBar": 3,
+    "brandSignal": 2.7,
+    "mobilityIntoSweAi": 2.6,
+    "compTier": 3.1,
+    "summary": "Expleo is a trusted partner for end-to-end, integrated engineering, quality services and management consulting for digital transformation.",
+    "confidence": "auto-medium",
+    "sources": [
+      "website"
+    ],
+    "website": "https://expleo.com",
+    "fetchedAt": "2026-12-18T19:56:05.362Z"
+  },
+  "hostaway": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-18T19:56:05.866Z"
+  },
+  "post systemlogistik": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-18T19:56:06.540Z"
+  },
+  "rewe österreich": {
+    "archetype": "unknown",
+    "engineeringBar": 3.6,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-medium",
+    "sources": [
+      "website",
+      "jd-signals"
+    ],
+    "website": "https://www.rewe-group.at",
+    "fetchedAt": "2026-12-18T19:56:07.540Z"
+  },
+  "simon kucher": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 4.1,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "We help businesses put customers at the heart of their commercial growth consulting strategy. Want to unlock better growth? Reach out to our",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://www.simon-kucher.com",
+    "wikidataId": "Q442345",
+    "sitelinks": 8,
+    "fetchedAt": "2026-12-18T19:56:08.232Z"
+  },
+  "simon kucher partners": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 4.1,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "We help businesses put customers at the heart of their commercial growth consulting strategy. Want to unlock better growth? Reach out to our",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://www.simon-kucher.com",
+    "wikidataId": "Q442345",
+    "sitelinks": 8,
+    "fetchedAt": "2026-12-18T19:56:08.822Z"
+  },
+  "talentbird": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.2,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-18T19:56:09.602Z"
+  },
+  "österreichische post": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 4.2,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.5,
+    "summary": "Austrian postal service",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://www.post.at",
+    "wikidataId": "Q1763505",
+    "sitelinks": 17,
+    "fetchedAt": "2026-12-18T19:56:11.032Z"
   }
 }

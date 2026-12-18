@@ -606,13 +606,13 @@
     "lat": null,
     "lng": null,
     "address": null,
-    "lastTried": "2026-11-18T16:24:16.561Z"
+    "lastTried": "2026-12-18T19:57:13.443Z"
   },
   "techbiz global gmbh": {
     "lat": null,
     "lng": null,
     "address": null,
-    "lastTried": "2026-11-18T16:24:16.561Z"
+    "lastTried": "2026-12-18T19:57:13.443Z"
   },
   "dedalus healthcare": {
     "lat": 48.1866526,
@@ -1233,13 +1233,13 @@
     "lat": null,
     "lng": null,
     "address": null,
-    "lastTried": "2026-11-12T15:56:44.796Z"
+    "lastTried": "2026-12-18T19:56:42.916Z"
   },
   "rabcat computer graphics gmbh": {
     "lat": null,
     "lng": null,
     "address": null,
-    "lastTried": "2026-11-12T15:56:44.796Z"
+    "lastTried": "2026-12-18T19:56:42.916Z"
   },
   "tieto": {
     "lat": 48.1926272,
@@ -1375,13 +1375,13 @@
     "lat": null,
     "lng": null,
     "address": null,
-    "lastTried": "2026-11-16T16:53:43.093Z"
+    "lastTried": "2026-12-18T19:57:19.854Z"
   },
   "techpeople group": {
     "lat": null,
     "lng": null,
     "address": null,
-    "lastTried": "2026-11-16T16:53:43.093Z"
+    "lastTried": "2026-12-18T19:57:19.854Z"
   },
   "dewetron": {
     "lat": null,
@@ -1803,5 +1803,89 @@
     "lng": null,
     "address": null,
     "lastTried": "2026-12-09T22:20:05.198Z"
+  },
+  "billa": {
+    "lat": 48.2120292,
+    "lng": 16.3292899,
+    "address": "Neulerchenfelder Straße, 1160, Katastralgemeinde Ottakring"
+  },
+  "codara": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T19:56:18.399Z"
+  },
+  "codara group gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T19:56:18.399Z"
+  },
+  "communardo": {
+    "lat": 48.1975384,
+    "lng": 16.3541896,
+    "address": "Gumpendorfer Straße, 59-61/2/R1-Lokal, 1060, Mariahilf"
+  },
+  "communardo group": {
+    "lat": 48.1975384,
+    "lng": 16.3541896,
+    "address": "Gumpendorfer Straße, 59-61/2/R1-Lokal, 1060, Mariahilf"
+  },
+  "expleo": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T19:56:29.769Z"
+  },
+  "expleo group": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T19:56:29.769Z"
+  },
+  "post systemlogistik": {
+    "lat": 48.2858825,
+    "lng": 16.3764507,
+    "address": "Czeija-Nissl-Gasse, 8, 1210, Katastralgemeinde Strebersdorf"
+  },
+  "post systemlogistik gmbh": {
+    "lat": 48.2858825,
+    "lng": 16.3764507,
+    "address": "Czeija-Nissl-Gasse, 8, 1210, Katastralgemeinde Strebersdorf"
+  },
+  "rewe international ag": {
+    "lat": 48.1390789,
+    "lng": 16.3669174,
+    "address": "Heizwerkstraße, 5, 1230, Katastralgemeinde Inzersdorf"
+  },
+  "rewe österreich": {
+    "lat": 48.1390789,
+    "lng": 16.3669174,
+    "address": "Heizwerkstraße, 5, 1230, Katastralgemeinde Inzersdorf"
+  },
+  "rewe group österreich": {
+    "lat": 48.1390789,
+    "lng": 16.3669174,
+    "address": "Heizwerkstraße, 5, 1230, Katastralgemeinde Inzersdorf"
+  },
+  "simon kucher": {
+    "lat": 48.2258033,
+    "lng": 16.3594456,
+    "address": "Simon-Denk-Gasse, 1090, Alsergrund"
+  },
+  "simon-kucher": {
+    "lat": 48.2258033,
+    "lng": 16.3594456,
+    "address": "Simon-Denk-Gasse, 1090, Alsergrund"
+  },
+  "simon kucher partners": {
+    "lat": 48.2258033,
+    "lng": 16.3594456,
+    "address": "Simon-Denk-Gasse, 1090, Alsergrund"
+  },
+  "simon-kucher & partners": {
+    "lat": 48.2258033,
+    "lng": 16.3594456,
+    "address": "Simon-Denk-Gasse, 1090, Alsergrund"
   }
 }

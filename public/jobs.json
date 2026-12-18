@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T22:19:39.676982+00:00",
-  "count": 139,
+  "lastUpdated": "2026-12-18T19:53:42.458807+00:00",
+  "count": 160,
   "jobs": [
     {
       "url": "https://www.linkedin.com/jobs/view/4486316393",
@@ -15,7 +15,7 @@
       "lng": 16.3663224,
       "techStack": [],
       "langReq": "unknown",
-      "publishedAt": "2026-11-25T00:00:00+00:00",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "remoteMode": "onsite-or-hybrid",
@@ -27,11 +27,11 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-08T19:31:10.432923+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "verificationReason": "HTTP 429 via Playwright"
@@ -87,9 +87,9 @@
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -113,11 +113,11 @@
       "techStack": [],
       "langReq": "unknown",
       "firstSeenAt": "2026-08-14T08:21:12.807882+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-11-27T00:00:00+00:00",
@@ -151,7 +151,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-08-31T00:00:00+00:00",
@@ -162,7 +162,7 @@
       "verificationReason": "HTTP 429 via Playwright"
     },
     {
-      "url": "https://at.indeed.com/viewjob?jk=bf83ca07b3eb366e",
+      "url": "https://at.indeed.com/viewjob?jk=28ede027e14d5ac1",
       "title": "Test Automation Engineer C# (m/f/x)",
       "company": "ADMIRAL",
       "source": "jobspy-indeed",
@@ -173,24 +173,25 @@
       "lng": 16.3391832,
       "techStack": [],
       "langReq": "unknown",
-      "publishedAt": "2026-12-09T00:00:00+00:00",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
       "publishedAtSource": "jobspy-indeed-date-posted",
       "publishedAtConfidence": "high",
       "employmentType": "fulltime",
       "remoteMode": "remote",
       "id": "job-indeed-28ede027e14d5ac1",
       "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=bf83ca07b3eb366e"
+        "https://at.indeed.com/viewjob?jk=bf83ca07b3eb366e",
+        "https://at.indeed.com/viewjob?jk=28ede027e14d5ac1"
       ],
       "sources": [
         "jobspy-indeed"
       ],
       "firstSeenAt": "2026-12-03T08:52:32.357341+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -249,11 +250,11 @@
         "Testautomatisierung Wien"
       ],
       "firstSeenAt": "2026-11-30T20:09:14.132483+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -285,8 +286,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "verificationReason": "HTTP 403 via Playwright"
     },
@@ -343,9 +344,9 @@
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -353,7 +354,7 @@
       "url": "https://www.karriere.at/jobs/7919186",
       "title": "Senior DevOps Engineer – Developer Platform & CI/CD (w/m/d)",
       "company": "APG - Austrian Power Grid AG",
-      "source": "Platform Engineer Wien",
+      "source": "Python Developer Wien",
       "track": "swe-platform",
       "publishedAt": "2026-12-02T14:44:50.000Z",
       "publishedAtSource": "job-posting-structured-data",
@@ -401,11 +402,11 @@
         "Platform Engineer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -437,8 +438,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "verificationReason": "HTTP 429 via Playwright",
       "consecutiveDeadChecks": 0
@@ -468,11 +469,11 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "verificationReason": "HTTP 429 via Playwright",
       "consecutiveDeadChecks": 0
@@ -499,11 +500,11 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-07T20:44:15.979491+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-12-07T00:00:00+00:00",
@@ -538,10 +539,76 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
       "verificationReason": "HTTP 429 via Playwright",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4501828928",
+      "title": "DevOps Platform Engineer (w/m/d)",
+      "company": "Austrian Federal Computing Centre",
+      "source": "jobspy-linkedin",
+      "track": "swe-platform",
+      "address": "Vienna, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1857192,
+      "lng": 16.4221587,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4501828928",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4501828928"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 429 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4501847259",
+      "title": "Site Reliability Engineer (w/m/d)",
+      "company": "Austrian Federal Computing Centre",
+      "source": "jobspy-linkedin",
+      "track": "swe-platform",
+      "address": "Vienna, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1857192,
+      "lng": 16.4221587,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4501847259",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4501847259"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
     {
@@ -569,13 +636,13 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 1,
       "publishedAt": "2026-10-21T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
-      "verificationReason": "HTTP 429 via Playwright",
+      "verificationReason": "HTTP 404 via Playwright",
       "track": "sdet"
     },
     {
@@ -603,11 +670,11 @@
         "jobspy-indeed"
       ],
       "firstSeenAt": "2026-12-08T19:31:10.432923+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "verificationReason": "HTTP 403 via Playwright"
     },
@@ -640,7 +707,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -659,7 +726,7 @@
       "lng": 16.3614778,
       "techStack": [],
       "langReq": "unknown",
-      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "remoteMode": "onsite-or-hybrid",
@@ -671,47 +738,49 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "verificationReason": "HTTP 429 via Playwright"
     },
     {
-      "url": "https://at.indeed.com/viewjob?jk=68aaa8f1f262822b",
+      "url": "https://www.linkedin.com/jobs/view/4490343086",
       "title": "AI Engineer (w/m/x)",
       "company": "Avanade",
-      "source": "jobspy-indeed",
+      "source": "jobspy-linkedin",
       "track": "ai-eng",
-      "address": "Wien, W, AT",
+      "address": "Vienna, Vienna",
       "city": "Wien",
       "zip": null,
-      "lat": 48.1822872,
-      "lng": 16.3923295,
+      "lat": 48.1857192,
+      "lng": 16.4221587,
       "techStack": [],
       "langReq": "unknown",
-      "publishedAt": "2026-11-12T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "remoteMode": "onsite-or-hybrid",
       "id": "job-indeed-68aaa8f1f262822b",
       "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=68aaa8f1f262822b"
+        "https://at.indeed.com/viewjob?jk=68aaa8f1f262822b",
+        "https://www.linkedin.com/jobs/view/4490343086"
       ],
       "sources": [
-        "jobspy-indeed"
+        "jobspy-indeed",
+        "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
-      "verificationReason": "HTTP 403 via Playwright"
+      "verificationReason": "HTTP 429 via Playwright"
     },
     {
       "url": "https://www.karriere.at/jobs/7894414",
@@ -762,11 +831,11 @@
         "Platform Engineer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -795,14 +864,14 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 1,
       "publishedAt": "2026-10-01T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "track": "sdet",
-      "verificationReason": "HTTP 429 via Playwright"
+      "verificationReason": "HTTP 404 via Playwright"
     },
     {
       "url": "https://www.karriere.at/jobs/7916882",
@@ -868,11 +937,11 @@
         "QA Engineer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -889,7 +958,7 @@
       "lng": 16.4221587,
       "techStack": [],
       "langReq": "unknown",
-      "publishedAt": "2026-11-25T00:00:00+00:00",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "remoteMode": "onsite-or-hybrid",
@@ -901,12 +970,12 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "verificationReason": "HTTP 429 via Playwright"
     },
@@ -938,8 +1007,8 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
       "verificationReason": "HTTP 429 via Playwright"
@@ -969,8 +1038,8 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-10-12T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
@@ -1004,14 +1073,84 @@
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
       "kununuScore": 3.8,
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-10-06T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "track": "sdet",
       "verificationReason": "HTTP 429 via Playwright"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=bbce94529c1470d7",
+      "title": "AI-First Quality Engineer – Web (m/f/x)",
+      "company": "BILLA",
+      "source": "jobspy-indeed",
+      "track": "sdet",
+      "address": "Neulerchenfelder Straße, 1160, Katastralgemeinde Ottakring",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2120292,
+      "lng": 16.3292899,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "remote",
+      "companyWebsite": "https://karriere.billa.at",
+      "id": "job-indeed-bbce94529c1470d7",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=bbce94529c1470d7"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 403 via Playwright"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=5e0731372bffbfd7",
+      "title": "(Senior) Forward Deployed AI Engineer - AI Safety, Germany & Austria - BCG X",
+      "company": "Boston Consulting Group",
+      "source": "jobspy-indeed",
+      "track": "ai-eng",
+      "address": "Wien, W, AT",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1822872,
+      "lng": 16.3923295,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "onsite-or-hybrid",
+      "companyWebsite": "https://on.bcg.com",
+      "id": "job-indeed-5e0731372bffbfd7",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=5e0731372bffbfd7"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 403 via Playwright"
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=d4e5ed91fbfd6895",
@@ -1043,8 +1182,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "verificationReason": "HTTP 403 via Playwright"
     },
@@ -1108,9 +1247,62 @@
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7926530",
+      "title": "Site Reliability Engineer (w/m/d)",
+      "company": "Bundesrechenzentrum GmbH",
+      "source": "SRE Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-15T23:09:59.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 69012,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "Kubernetes",
+        "Python"
+      ],
+      "langReq": "de-fluent",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [
+          "agentic"
+        ],
+        "codingDepth": [
+          "python-backend",
+          "k8s-infra"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7926530",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7926530"
+      ],
+      "sources": [
+        "SRE Wien"
+      ],
+      "firstSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
+      "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -1160,11 +1352,11 @@
       "firstSeenAt": "2026-10-12T16:39:07.633310+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "sourceStatus": "healthy"
+      "sourceStatus": "missing-probation"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4497186394",
@@ -1190,9 +1382,9 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-12-03T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
@@ -1225,12 +1417,12 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "verificationReason": "HTTP 429 via Playwright",
       "consecutiveDeadChecks": 0
     },
@@ -1259,11 +1451,11 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "verificationReason": "HTTP 429 via Playwright",
       "consecutiveDeadChecks": 0
@@ -1297,14 +1489,116 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
       "verificationReason": "HTTP 403 via Playwright"
     },
     {
-      "url": "https://www.linkedin.com/jobs/view/4493692614",
+      "url": "https://at.indeed.com/viewjob?jk=6c8db0436387a21c",
+      "title": "AI Engineer (m/w/d)",
+      "company": "Codara Group GmbH",
+      "source": "jobspy-indeed",
+      "track": "ai-eng",
+      "address": "Wien, W, AT",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1822872,
+      "lng": 16.3923295,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "remote",
+      "id": "job-indeed-6c8db0436387a21c",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=6c8db0436387a21c"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 403 via Playwright"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=6347536b50408003",
+      "title": "Backend Software Engineer (m/w/d)",
+      "company": "Codara Group GmbH",
+      "source": "jobspy-indeed",
+      "track": "swe-python",
+      "address": "Wien, W, AT",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1822872,
+      "lng": 16.3923295,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "remote",
+      "id": "job-indeed-6347536b50408003",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=6347536b50408003"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 403 via Playwright"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=b1fe666d452fb374",
+      "title": "Site Reliability Engineer (m/w/d)",
+      "company": "Communardo Group",
+      "source": "jobspy-indeed",
+      "track": "swe-platform",
+      "address": "Gumpendorfer Straße, 59-61/2/R1-Lokal, 1060, Mariahilf",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1975384,
+      "lng": 16.3541896,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "remote",
+      "id": "job-indeed-b1fe666d452fb374",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=b1fe666d452fb374"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 403 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4503079106",
       "title": "Cloud Platform Engineer (m/w/d)",
       "company": "Computer Futures",
       "source": "jobspy-linkedin",
@@ -1316,29 +1610,30 @@
       "lng": 16.3822635,
       "techStack": [],
       "langReq": "unknown",
-      "publishedAt": "2026-11-23T00:00:00+00:00",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "remoteMode": "onsite-or-hybrid",
       "id": "job-linkedin-4493692614",
       "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4493692614"
+        "https://www.linkedin.com/jobs/view/4493692614",
+        "https://www.linkedin.com/jobs/view/4503079106"
       ],
       "sources": [
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "verificationReason": "HTTP 429 via Playwright",
       "consecutiveDeadChecks": 0
     },
     {
-      "url": "https://www.linkedin.com/jobs/view/4487896392",
+      "url": "https://www.linkedin.com/jobs/view/4499137035",
       "title": "Software Test Engineer & Documentation Writer (w/m/d)",
       "company": "Delegate Group",
       "source": "jobspy-linkedin",
@@ -1352,20 +1647,21 @@
       "remoteMode": "onsite-or-hybrid",
       "id": "job-linkedin-4464269508",
       "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4487896392"
+        "https://www.linkedin.com/jobs/view/4487896392",
+        "https://www.linkedin.com/jobs/view/4499137035"
       ],
       "sources": [
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-09-12T11:34:10.835180+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "publishedAt": "2026-11-11T00:00:00+00:00",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "track": "sdet",
@@ -1395,8 +1691,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-11-26T00:00:00+00:00",
@@ -1434,7 +1730,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -1465,8 +1761,8 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
       "verificationReason": "HTTP 429 via Playwright"
@@ -1522,11 +1818,11 @@
         "Testautomatisierung Wien"
       ],
       "firstSeenAt": "2026-12-02T04:16:02.589769+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -1555,13 +1851,73 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
       "verificationReason": "HTTP 429 via Playwright",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7870450",
+      "title": "Backend Developer (w/m/x)",
+      "company": "epunkt GmbH",
+      "source": "Python Developer Wien",
+      "track": "swe-python",
+      "publishedAt": "2026-12-11T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 53200,
+      "advertisedSalaryMax": 70000,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "range",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        ".NET",
+        "C#",
+        "CI/CD",
+        "Django",
+        "GraphQL",
+        "Java",
+        "Kubernetes",
+        "PostgreSQL",
+        "Python",
+        "Ruby"
+      ],
+      "langReq": "de-fluent",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [
+          "python-backend",
+          "java-services",
+          "k8s-infra",
+          "api-systems"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7870450",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7870450"
+      ],
+      "sources": [
+        "Python Developer Wien"
+      ],
+      "firstSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
     {
@@ -1617,9 +1973,9 @@
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -1657,7 +2013,9 @@
       ],
       "langReq": "de-fluent",
       "roleSignals": {
-        "ownership": [],
+        "ownership": [
+          "architecture"
+        ],
         "aiDepth": [
           "rag",
           "mlops"
@@ -1684,11 +2042,11 @@
         "Platform Engineer Wien"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -1716,7 +2074,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-07-30T00:00:00+00:00",
@@ -1778,9 +2136,9 @@
       "firstSeenAt": "2026-10-11T13:54:50.133386+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -1812,8 +2170,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -1865,9 +2223,9 @@
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -1899,11 +2257,11 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "verificationReason": "HTTP 429 via Playwright"
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 1,
+      "verificationReason": "HTTP 404 via Playwright"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4492000935",
@@ -1934,10 +2292,10 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
-      "verificationReason": "HTTP 429 via Playwright",
-      "consecutiveDeadChecks": 0
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "probation",
+      "verificationReason": "HTTP 404 via Playwright",
+      "consecutiveDeadChecks": 1
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=27fb82d3c296ae5e",
@@ -1965,11 +2323,45 @@
         "jobspy-indeed"
       ],
       "firstSeenAt": "2026-12-09T22:19:39.676982+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 403 via Playwright"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=3b46fa88938de145",
+      "title": "TOSCA Automation Engineer (all genders)",
+      "company": "Expleo Group",
+      "source": "jobspy-indeed",
+      "track": "sdet",
+      "address": "Wien, W, AT",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1822872,
+      "lng": 16.3923295,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "companyWebsite": "https://www.expleo.com",
+      "id": "job-indeed-3b46fa88938de145",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=3b46fa88938de145"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "verificationReason": "HTTP 403 via Playwright"
     },
@@ -2031,11 +2423,66 @@
         "AI Engineer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7928768",
+      "title": "Data Platform Engineer - Infrastructure Operations (m/w/d)",
+      "company": "Fronius",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-18T08:51:21.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 54439,
+      "advertisedSalaryMax": 69905,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "range",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "CI/CD",
+        "GitLab CI/CD",
+        "Grafana",
+        "Kubernetes",
+        "Prometheus",
+        "Python"
+      ],
+      "langReq": "de-basic",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [
+          "python-backend",
+          "k8s-infra",
+          "observability"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7928768",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7928768"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -2083,11 +2530,67 @@
         "Platform Engineer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7924070",
+      "title": "Software Tester für API und Integration Testing (m/w/d)",
+      "company": "Fronius",
+      "source": "Software Tester Wien",
+      "track": "sdet",
+      "publishedAt": "2026-12-13T23:04:01.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 54439,
+      "advertisedSalaryMax": 69905,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "range",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        ".NET",
+        "C#",
+        "CI/CD",
+        "ISTQB",
+        "Java",
+        "Jenkins",
+        "Playwright"
+      ],
+      "langReq": "de-fluent",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [
+          "java-services"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7924070",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7924070"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "Software Tester Wien"
+      ],
+      "firstSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -2119,8 +2622,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -2146,16 +2649,17 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-08T19:31:10.432923+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-12-08T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high"
+      "publishedAtConfidence": "high",
+      "verificationReason": "HTTP 429 via Playwright"
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=1cb4f5fff7ff3cf1",
@@ -2185,7 +2689,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -2243,11 +2747,11 @@
         "Python Developer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -2276,11 +2780,11 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "verificationReason": "HTTP 429 via Playwright",
       "consecutiveDeadChecks": 0
@@ -2315,7 +2819,9 @@
       ],
       "langReq": "de-fluent",
       "roleSignals": {
-        "ownership": [],
+        "ownership": [
+          "architecture"
+        ],
         "aiDepth": [],
         "codingDepth": [
           "python-backend"
@@ -2334,11 +2840,11 @@
         "AI Engineer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -2371,7 +2877,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -2398,23 +2904,24 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-10-20T12:40:06.024894+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-12-02T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
-      "track": "sdet"
+      "track": "sdet",
+      "verificationReason": "HTTP 429 via Playwright"
     },
     {
-      "url": "https://at.indeed.com/viewjob?jk=87a158ecda78bdfa",
-      "title": "AI Platform Architect & Engineer (m/f/d)",
-      "company": "Hoerbiger",
-      "source": "jobspy-indeed",
+      "url": "https://www.linkedin.com/jobs/view/4497726932",
+      "title": "AI Platform Architect & Engineer (m/w/d)",
+      "company": "HOERBIGER",
+      "source": "jobspy-linkedin",
       "track": "ai-eng",
       "address": "Seestadtstraße, 25, 1220, Katastralgemeinde Aspern",
       "city": "Wien",
@@ -2423,26 +2930,28 @@
       "lng": 16.5105423,
       "techStack": [],
       "langReq": "unknown",
-      "publishedAt": "2026-11-30T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAt": "2026-12-05T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "remoteMode": "onsite-or-hybrid",
       "companyIndustry": "Industrial Manufacturing",
       "id": "job-indeed-87a158ecda78bdfa",
       "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=87a158ecda78bdfa"
+        "https://at.indeed.com/viewjob?jk=87a158ecda78bdfa",
+        "https://www.linkedin.com/jobs/view/4497726932"
       ],
       "sources": [
-        "jobspy-indeed"
+        "jobspy-indeed",
+        "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
-      "verificationReason": "HTTP 403 via Playwright"
+      "verificationReason": "HTTP 429 via Playwright"
     },
     {
       "url": "https://www.karriere.at/jobs/7921265",
@@ -2496,11 +3005,41 @@
         "Platform Engineer Wien"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4462876967",
+      "title": "Senior Backend Engineer, AI Platform - 100% Remote - Europe",
+      "company": "Hostaway",
+      "source": "jobspy-linkedin",
+      "track": "swe-python",
+      "address": "Vienna, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1857192,
+      "lng": 16.4221587,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "remote",
+      "id": "job-linkedin-4462876967",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4462876967"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -2529,12 +3068,12 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "verificationReason": "HTTP 429 via Playwright"
     },
@@ -2562,7 +3101,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-08-12T00:00:00+00:00",
@@ -2597,8 +3136,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "verificationReason": "HTTP 429 via Playwright"
     },
@@ -2623,11 +3162,11 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-11-06T14:54:31.679630+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-11-27T00:00:00+00:00",
@@ -2640,7 +3179,7 @@
       "url": "https://www.karriere.at/jobs/7906643",
       "title": "Software Test Engineer für Agile Entwicklung (m/w/x)",
       "company": "ITSV GmbH",
-      "source": "Software Tester Wien",
+      "source": "Testautomatisierung Wien",
       "track": "sdet",
       "publishedAt": "2026-11-06T11:46:32.000Z",
       "publishedAtSource": "job-posting-structured-data",
@@ -2692,11 +3231,11 @@
         "Testautomatisierung Wien"
       ],
       "firstSeenAt": "2026-11-05T15:17:58.051732+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -2726,14 +3265,48 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-11-03T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "track": "sdet",
       "verificationReason": "HTTP 429 via Playwright"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=4577272d8965dae1",
+      "title": "DevOps Engineer",
+      "company": "Ketryx",
+      "source": "jobspy-indeed",
+      "track": "swe-platform",
+      "address": "Webgasse 43, 1060 Wien, Mariahilf",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1961044,
+      "lng": 16.3443488,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-18T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-indeed-4577272d8965dae1",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=4577272d8965dae1"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 403 via Playwright"
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=4ff25f479e81fe88",
@@ -2760,11 +3333,11 @@
         "jobspy-indeed"
       ],
       "firstSeenAt": "2026-11-24T18:49:42.756990+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -2807,10 +3380,10 @@
         "Software Tester Wien"
       ],
       "firstSeenAt": "2026-12-02T04:16:02.589769+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "sourceStatus": "healthy"
@@ -2839,8 +3412,8 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-12-01T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
@@ -2892,11 +3465,11 @@
         "Platform Engineer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -2909,7 +3482,7 @@
       "publishedAt": "2026-12-02T11:46:49.000Z",
       "publishedAtSource": "job-posting-structured-data",
       "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 60000,
+      "advertisedSalaryMin": 56000,
       "advertisedSalaryMax": null,
       "advertisedSalaryCurrency": "EUR",
       "advertisedSalaryPeriod": "year",
@@ -2934,7 +3507,9 @@
           "python-backend",
           "java-services"
         ],
-        "redFlags": [],
+        "redFlags": [
+          "erp-legacy"
+        ],
         "workMode": "hybrid"
       },
       "lat": 48.2251975,
@@ -2950,11 +3525,11 @@
         "Python Developer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -2987,7 +3562,9 @@
       ],
       "langReq": "en",
       "roleSignals": {
-        "ownership": [],
+        "ownership": [
+          "architecture"
+        ],
         "aiDepth": [
           "agentic"
         ],
@@ -3007,11 +3584,11 @@
         "AI Engineer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -3044,8 +3621,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "verificationReason": "HTTP 403 via Playwright"
     },
@@ -3077,11 +3654,493 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "verificationReason": "HTTP 429 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4495300979",
+      "title": "Senior Software Testautomation Engineer (m/w/x) - Backend",
+      "company": "ÖBB",
+      "source": "jobspy-linkedin",
+      "address": "Leopoldstadt, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2006384,
+      "lng": 16.4268953,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-indeed-bea08858e18afb43",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=bea08858e18afb43",
+        "https://www.linkedin.com/jobs/view/4495300979"
+      ],
+      "sources": [
+        "jobspy-indeed",
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-11-27T17:25:14.006037+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "reportedSalary": 62,
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet",
+      "companyWebsite": "https://karriere.oebb.at",
+      "verificationReason": "HTTP 403 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4453567798",
+      "title": "Test Engineer (m/w/x)",
+      "company": "ÖBB",
+      "source": "jobspy-linkedin",
+      "address": "Leopoldstadt, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2006384,
+      "lng": 16.4268953,
+      "techStack": [],
+      "langReq": "unknown",
+      "id": "job-linkedin-4453567798",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4453567798"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-08-14T20:58:58.223419+00:00",
+      "lastSeenAt": "2026-09-24T12:39:18.099413+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "reportedSalary": 62,
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 1,
+      "publishedAt": "2026-08-25T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "track": "sdet",
+      "verificationReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7875520",
+      "title": "Senior Platform Engineer Data Integration (w/m/d)",
+      "company": "ÖBB-Konzern",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-11-29T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 56854,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Leopoldstadt, 1020 Wien",
+      "city": "Wien",
+      "zip": "1020",
+      "techStack": [
+        "CI/CD",
+        "Git",
+        "Kafka",
+        "SOAP"
+      ],
+      "langReq": "de-basic",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [
+          "k8s-infra",
+          "api-systems"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.2006384,
+      "lng": 16.4268953,
+      "id": "job-karriere-7875520",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7875520"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "status": "open",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "reportedSalary": 62,
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7925903",
+      "title": "Senior Software Testautomation Engineer (m/w/x) - Backend",
+      "company": "ÖBB-Konzern",
+      "source": "Testautomatisierung Wien",
+      "track": "sdet",
+      "publishedAt": "2026-11-29T23:00:00.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 56854,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": "1020",
+      "techStack": [
+        "Appium",
+        "CI/CD",
+        "Confluence",
+        "Java",
+        "JavaScript",
+        "Jira",
+        "JUnit",
+        "Playwright",
+        "Selenium",
+        "SQL"
+      ],
+      "langReq": "de-basic",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [
+          "java-services"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.2006384,
+      "lng": 16.4268953,
+      "id": "job-karriere-7917086",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7917086",
+        "https://www.karriere.at/jobs/7925903"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "Software Tester Wien",
+        "Testautomatisierung Wien"
+      ],
+      "firstSeenAt": "2026-11-29T16:12:16.996655+00:00",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "reportedSalary": 62,
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7926014",
+      "title": "Senior Software Testautomation Engineer (m/w/x) - Frontend",
+      "company": "ÖBB-Konzern",
+      "source": "Testautomatisierung Wien",
+      "track": "sdet",
+      "publishedAt": "2026-11-27T11:52:59.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 56854,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": "1020",
+      "techStack": [
+        "Angular",
+        "Appium",
+        "CI/CD",
+        "Confluence",
+        "Java",
+        "Jira",
+        "JUnit",
+        "Playwright",
+        "Selenium"
+      ],
+      "langReq": "de-basic",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [
+          "java-services"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.2006384,
+      "lng": 16.4268953,
+      "id": "job-karriere-7916954",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7916954",
+        "https://www.karriere.at/jobs/7926014"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "Software Tester Wien",
+        "Testautomatisierung Wien"
+      ],
+      "firstSeenAt": "2026-11-26T17:41:57.978754+00:00",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "reportedSalary": 62,
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4412889998",
+      "title": "Senior Software Testautomation Engineer",
+      "company": "ÖBB-Personenverkehr AG",
+      "source": "jobspy-linkedin",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": null,
+      "lng": null,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4412889998",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4412889998"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-11-30T20:09:14.132483+00:00",
+      "lastSeenAt": "2026-11-30T20:09:14.132483+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "track": "sdet",
+      "verificationReason": "HTTP 429 via Playwright"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10038944",
+      "title": "Test Automation Engineer:in (all genders)",
+      "company": "Österreichische Beamtenversicherung, VVaG (ÖBV)",
+      "source": "Testautomatisierung Wien",
+      "track": "sdet",
+      "publishedAt": "2026-11-12T09:53:01.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 51359,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Innere Stadt, 1010 Wien",
+      "city": "Wien",
+      "zip": "1010",
+      "techStack": [
+        "CI/CD",
+        "ISTQB",
+        "Java",
+        "Jenkins"
+      ],
+      "langReq": "de-fluent",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [
+          "java-services"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.2100072,
+      "lng": 16.3697034,
+      "id": "job-karriere-10038944",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10038944"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "Software Tester Wien",
+        "Testautomatisierung Wien"
+      ],
+      "firstSeenAt": "2026-11-11T15:02:06.164326+00:00",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7895806",
+      "title": "Cloud Data Platform Engineer (m/w/d)",
+      "company": "Österreichische Glasfaser-Infrastrukturgesellschaft",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-04T04:30:05.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 70000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "CI/CD",
+        "Python",
+        "SQL"
+      ],
+      "langReq": "de-fluent",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [
+          "python-backend"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.205376,
+      "lng": 16.3652818,
+      "id": "job-karriere-7895806",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7895806"
+      ],
+      "sources": [
+        "Platform Engineer Wien",
+        "Python Developer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7908338",
+      "title": "Data Scientist & AI Engineer (all genders)",
+      "company": "Österreichische Lotterien",
+      "source": "MLOps Wien",
+      "track": "ai-eng",
+      "publishedAt": "2026-11-30T04:30:04.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 55000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "AWS",
+        "CI/CD",
+        "Jira",
+        "LangChain",
+        "Python",
+        "PyTorch",
+        "RAG",
+        "SQL"
+      ],
+      "langReq": "de-fluent",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [
+          "rag",
+          "agentic",
+          "mlops"
+        ],
+        "codingDepth": [
+          "python-backend"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.205376,
+      "lng": 16.3652818,
+      "id": "job-karriere-7908338",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7908338"
+      ],
+      "sources": [
+        "AI Engineer Wien",
+        "MLOps Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4502204070",
+      "title": "IPM: AI Developer - Post Business Solutions GmbH (w/m/d)",
+      "company": "Österreichische Post AG",
+      "source": "jobspy-linkedin",
+      "track": "ai-eng",
+      "address": "Wagramer Straße, 162, 1220, KG Kagran",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2510399,
+      "lng": 16.4447756,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4502204070",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4502204070"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4492186015",
@@ -3089,14 +4148,14 @@
       "company": "PKE",
       "source": "jobspy-linkedin",
       "track": "swe-platform",
-      "address": "Computerstraße, 6, 1100, KG Inzersdorf Stadt",
+      "address": "Vienna, Vienna",
       "city": "Wien",
       "zip": null,
-      "lat": 48.1591557,
-      "lng": 16.3401205,
+      "lat": 48.1857192,
+      "lng": 16.4221587,
       "techStack": [],
       "langReq": "unknown",
-      "publishedAt": "2026-11-23T00:00:00+00:00",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "remoteMode": "onsite-or-hybrid",
@@ -3108,12 +4167,12 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-07T20:44:15.979491+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "verificationReason": "HTTP 429 via Playwright"
     },
@@ -3140,9 +4199,9 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-11-23T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
@@ -3178,9 +4237,9 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
       "verificationReason": "HTTP 429 via Playwright"
@@ -3232,13 +4291,47 @@
         "Platform Engineer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=8812387d0c24b6b5",
+      "title": "IPM: AI Developer - Post Business Solutions GmbH (w/m/d)",
+      "company": "Post Systemlogistik GmbH",
+      "source": "jobspy-indeed",
+      "track": "ai-eng",
+      "address": "Czeija-Nissl-Gasse, 8, 1210, Katastralgemeinde Strebersdorf",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2858825,
+      "lng": 16.3764507,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-indeed-8812387d0c24b6b5",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=8812387d0c24b6b5"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 403 via Playwright"
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=50dd3fedc025e899",
@@ -3268,7 +4361,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -3302,7 +4395,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "verificationReason": "HTTP 429 via Playwright",
@@ -3332,12 +4425,12 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-08-19T07:43:31.555750+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "verificationReason": "HTTP 429 via Playwright",
       "track": "sdet"
@@ -3370,7 +4463,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -3404,12 +4497,12 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
-      "verificationReason": "HTTP 403 via Playwright"
+      "verificationReason": "HTTP 429 via Playwright"
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=ec6d55f3efb2c384",
@@ -3435,7 +4528,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-07-22T00:00:00+00:00",
@@ -3491,9 +4584,9 @@
       "firstSeenAt": "2026-10-12T16:39:07.633310+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -3524,11 +4617,11 @@
         "jobspy-indeed"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "verificationReason": "HTTP 403 via Playwright"
     },
@@ -3560,16 +4653,114 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "consecutiveDeadChecks": 0,
+      "verificationReason": "HTTP 429 via Playwright"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=a217472ddd0e23c5",
+      "title": "Backend Engineer (Kotlin) – Agentic Development (m/f/x)",
+      "company": "REWE GROUP",
+      "source": "jobspy-indeed",
+      "track": "swe-python",
+      "address": "Heizwerkstraße, 5, 1230, Katastralgemeinde Inzersdorf",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1390789,
+      "lng": 16.3669174,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "remote",
+      "companyWebsite": "https://jobs.rewe-group.com",
+      "id": "job-indeed-a217472ddd0e23c5",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=a217472ddd0e23c5"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 403 via Playwright"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7927244",
+      "title": "AI-First Quality Engineer – Web (m/f/x)",
+      "company": "REWE GROUP Österreich",
+      "source": "AI Engineer Wien",
+      "track": "sdet",
+      "publishedAt": "2026-12-16T14:57:36.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "companyWebsite": "https://www.rewe-group.at",
+      "advertisedSalaryMin": 50000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Heizwerkstraße, 5, 1230, Katastralgemeinde Inzersdorf",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "Angular",
+        "CI/CD",
+        "Cypress",
+        "JavaScript",
+        "k6",
+        "Playwright",
+        "React",
+        "REST APIs",
+        "Vue.js"
+      ],
+      "langReq": "en",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [
+          "agentic"
+        ],
+        "codingDepth": [
+          "observability"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.1390789,
+      "lng": 16.3669174,
+      "id": "job-karriere-7927244",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7927244"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "AI Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
     {
-      "url": "https://at.indeed.com/viewjob?jk=3c457ef2a0c11f3e",
+      "url": "https://www.linkedin.com/jobs/view/4498509533",
       "title": "Software Developer / DevOps Engineer (m/w/d)",
-      "company": "REWE GROUP",
-      "source": "jobspy-indeed",
+      "company": "REWE International AG",
+      "source": "jobspy-linkedin",
       "track": "swe-platform",
       "address": "Heizwerkstraße, 5, 1230, Katastralgemeinde Inzersdorf",
       "city": "Wien",
@@ -3579,60 +4770,30 @@
       "techStack": [],
       "langReq": "unknown",
       "publishedAt": "2026-12-04T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
       "publishedAtConfidence": "high",
       "employmentType": "fulltime",
-      "remoteMode": "remote",
-      "companyWebsite": "https://jobs.rewe-group.com",
+      "remoteMode": "onsite-or-hybrid",
+      "companyWebsite": "https://karriere.billa.at",
       "id": "job-indeed-690d62986b6bccda",
       "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=3c457ef2a0c11f3e"
+        "https://at.indeed.com/viewjob?jk=3c457ef2a0c11f3e",
+        "https://at.indeed.com/viewjob?jk=690d62986b6bccda",
+        "https://www.linkedin.com/jobs/view/4498509533"
       ],
       "sources": [
-        "jobspy-indeed"
+        "jobspy-indeed",
+        "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4498118798",
-      "title": "Quality Engineer (m/w/d)",
-      "company": "Rheinmetall",
-      "source": "jobspy-linkedin",
-      "address": "Seybelgasse, 1230, Katastralgemeinde Liesing",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1392809,
-      "lng": 16.295877,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-12-03T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4498118798",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4498118798"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "probation",
-      "consecutiveDeadChecks": 1,
-      "track": "sdet",
-      "verificationReason": "HTTP 404 via Playwright"
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "verificationReason": "HTTP 403 via Playwright",
+      "consecutiveDeadChecks": 0
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4482125539",
@@ -3662,10 +4823,43 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
+      "verificationReason": "HTTP 429 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4483537779",
+      "title": "(Senior) Platform Engineer - Real-Time Infrastructure - Banking (m/f/x)",
+      "company": "Scalable Capital",
+      "source": "jobspy-linkedin",
+      "track": "swe-platform",
+      "address": "Vienna, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1857192,
+      "lng": 16.4221587,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-10T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4483537779",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4483537779"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
       "verificationReason": "HTTP 429 via Playwright"
     },
     {
@@ -3697,7 +4891,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -3729,11 +4923,11 @@
         "jobspy-indeed"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "verificationReason": "HTTP 403 via Playwright"
     },
@@ -3761,8 +4955,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-11-18T00:00:00+00:00",
@@ -3792,12 +4986,12 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-10-12T16:39:07.633310+00:00",
-      "lastSeenAt": "2026-12-08T19:31:10.432923+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-11-20T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
@@ -3830,11 +5024,79 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
       "verificationReason": "HTTP 429 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4502013345",
+      "title": "AI Engineer (m/f/d)",
+      "company": "Simon-Kucher",
+      "source": "jobspy-linkedin",
+      "track": "ai-eng",
+      "address": "Simon-Denk-Gasse, 1090, Alsergrund",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2258033,
+      "lng": 16.3594456,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4502013345",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4502013345"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 429 via Playwright"
+    },
+    {
+      "url": "https://at.indeed.com/viewjob?jk=0097b4221460cb11",
+      "title": "AI Engineer (m/f/d)",
+      "company": "Simon-Kucher & Partners",
+      "source": "jobspy-indeed",
+      "track": "ai-eng",
+      "address": "Simon-Denk-Gasse, 1090, Alsergrund",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2258033,
+      "lng": 16.3594456,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "publishedAtSource": "jobspy-indeed-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "companyWebsite": "https://www.simon-kucher.com",
+      "companyIndustry": "Organization",
+      "id": "job-indeed-0097b4221460cb11",
+      "urlAliases": [
+        "https://at.indeed.com/viewjob?jk=0097b4221460cb11"
+      ],
+      "sources": [
+        "jobspy-indeed"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 403 via Playwright"
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4493303130",
@@ -3864,8 +5126,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -3918,17 +5180,17 @@
       "firstSeenAt": "2026-12-07T20:44:15.979491+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
-      "sourceStatus": "healthy"
+      "sourceStatus": "missing-probation"
     },
     {
       "url": "https://www.karriere.at/jobs/7901812",
       "title": "Test Engineer – Retail ERP Plattform (m/w/d)",
       "company": "SPAR ICS – Information & Communication Services",
-      "source": "Testautomatisierung Wien",
+      "source": "Software Tester Wien",
       "track": "sdet",
       "publishedAt": "2026-11-28T04:30:07.000Z",
       "publishedAtSource": "job-posting-structured-data",
@@ -3966,11 +5228,11 @@
         "Testautomatisierung Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -3995,11 +5257,11 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-11-30T20:09:14.132483+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-11-30T00:00:00+00:00",
@@ -4037,7 +5299,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -4073,8 +5335,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "verificationReason": "HTTP 403 via Playwright"
     },
@@ -4091,7 +5353,7 @@
       "lng": 16.3923295,
       "techStack": [],
       "langReq": "unknown",
-      "publishedAt": "2026-12-07T00:00:00+00:00",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
       "publishedAtSource": "jobspy-indeed-date-posted",
       "publishedAtConfidence": "high",
       "employmentType": "fulltime",
@@ -4105,11 +5367,11 @@
         "jobspy-indeed"
       ],
       "firstSeenAt": "2026-12-07T20:44:15.979491+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "verificationReason": "HTTP 403 via Playwright"
     },
@@ -4156,11 +5418,11 @@
         "Testautomatisierung Wien"
       ],
       "firstSeenAt": "2026-11-15T14:38:03.620897+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -4189,12 +5451,12 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "error",
       "verificationReason": "HTTP 429 via Playwright",
       "consecutiveDeadChecks": 0
     },
@@ -4226,8 +5488,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "verificationReason": "HTTP 429 via Playwright"
     },
@@ -4275,9 +5537,9 @@
       "firstSeenAt": "2026-11-04T15:16:25.607739+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -4309,8 +5571,8 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -4346,7 +5608,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -4381,11 +5643,44 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
       "verificationReason": "HTTP 403 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4501677716",
+      "title": "Cloud & AI Automation Engineer (m/w/d)",
+      "company": "talentbird GmbH",
+      "source": "jobspy-linkedin",
+      "track": "sdet",
+      "address": "Erzbischofgasse 61, 1130 Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1931544,
+      "lng": 16.2591554,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4501677716",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4501677716"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
     },
     {
       "url": "https://www.linkedin.com/jobs/view/4464890704",
@@ -4415,11 +5710,44 @@
       "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
       "status": "open",
       "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "verificationReason": "HTTP 429 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4464890703",
+      "title": "Site Reliability Engineer - Core Platform (f/m/d)",
+      "company": "TalentHawk",
+      "source": "jobspy-linkedin",
+      "track": "swe-platform",
+      "address": "Vienna, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1857192,
+      "lng": 16.4221587,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-13T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4464890703",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4464890703"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
     },
     {
       "url": "https://at.indeed.com/viewjob?jk=e0a0efc3414bfaba",
@@ -4450,7 +5778,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -4484,11 +5812,11 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 1,
       "track": "sdet",
-      "verificationReason": "HTTP 429 via Playwright"
+      "verificationReason": "HTTP 404 via Playwright"
     },
     {
       "url": "https://www.karriere.at/jobs/7913795",
@@ -4540,11 +5868,11 @@
         "Python Developer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -4573,11 +5901,11 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "verificationReason": "HTTP 429 via Playwright"
@@ -4611,7 +5939,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -4642,8 +5970,8 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "publishedAt": "2026-10-24T00:00:00+00:00",
       "publishedAtSource": "jobspy-linkedin-date-posted",
@@ -4679,7 +6007,7 @@
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "error",
       "consecutiveDeadChecks": 0,
       "track": "sdet",
@@ -4733,11 +6061,11 @@
         "SRE Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -4794,9 +6122,9 @@
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -4851,11 +6179,11 @@
         "SRE Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -4910,11 +6238,73 @@
         "SRE Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7928666",
+      "title": "Site Reliability Engineer - Agentic AI Platform (f/m/d)",
+      "company": "UNIQA Insurance Group AG",
+      "source": "SRE Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-18T06:58:37.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 70000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": null,
+      "city": null,
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "Grafana",
+        "Kubernetes",
+        "LLM",
+        "OpenTelemetry",
+        "Prometheus"
+      ],
+      "langReq": "en",
+      "roleSignals": {
+        "ownership": [
+          "architecture",
+          "production-systems"
+        ],
+        "aiDepth": [
+          "agentic"
+        ],
+        "codingDepth": [
+          "k8s-infra",
+          "observability"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7928666",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7928666"
+      ],
+      "sources": [
+        "AI Engineer Wien",
+        "Platform Engineer Wien",
+        "SRE Wien"
+      ],
+      "firstSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
+      "status": "open",
+      "consecutiveMisses": 0,
+      "sourceStatus": "healthy",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -4964,9 +6354,9 @@
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -5017,47 +6407,13 @@
         "Platform Engineer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4496712987",
-      "title": "Python Developer - Vienna",
-      "company": "W Talent",
-      "source": "jobspy-linkedin",
-      "track": "swe-python",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "lat": null,
-      "lng": null,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-12-01T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4496712987",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4496712987"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-07T20:44:15.979491+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 1,
-      "verificationReason": "HTTP 429 via Playwright"
     },
     {
       "url": "https://www.karriere.at/jobs/10034271",
@@ -5118,9 +6474,9 @@
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -5170,66 +6526,11 @@
         "Platform Engineer Wien"
       ],
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.karriere.at/jobs/7919729",
-      "title": "Cloud Platform Engineer (m/w/d)",
-      "company": "XXXLdigital – Part of XXXL Group",
-      "source": "Platform Engineer Wien",
-      "track": "swe-platform",
-      "publishedAt": "2026-12-03T08:11:20.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "companyWebsite": "https://xxxl.digital",
-      "advertisedSalaryMin": 65000,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "techStack": [
-        "AWS",
-        "CI/CD",
-        "Kubernetes",
-        "Terraform"
-      ],
-      "langReq": "de-fluent",
-      "roleSignals": {
-        "ownership": [
-          "architecture"
-        ],
-        "aiDepth": [],
-        "codingDepth": [
-          "k8s-infra"
-        ],
-        "redFlags": [],
-        "workMode": "hybrid"
-      },
-      "lat": null,
-      "lng": null,
-      "id": "job-karriere-7919729",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/7919729"
-      ],
-      "sources": [
-        "Platform Engineer Wien"
-      ],
-      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-08T19:21:49.692Z",
-      "status": "open",
-      "consecutiveMisses": 1,
-      "sourceStatus": "missing-probation",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -5278,11 +6579,11 @@
         "Test Automation Wien"
       ],
       "firstSeenAt": "2026-08-14T08:21:12.807882+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -5333,9 +6634,9 @@
       "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
       "lastSeenAt": "2026-12-09T22:08:44.586Z",
       "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
+      "consecutiveMisses": 1,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0
     },
@@ -5364,457 +6665,14 @@
         "jobspy-linkedin"
       ],
       "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "lastSeenAt": "2026-12-18T19:53:42.458807+00:00",
       "status": "open",
       "consecutiveMisses": 0,
       "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
+      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
+      "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "verificationReason": "HTTP 429 via Playwright"
-    },
-    {
-      "url": "https://at.indeed.com/viewjob?jk=bea08858e18afb43",
-      "title": "Senior Software Testautomation Engineer (m/w/x) - Backend",
-      "company": "ÖBB",
-      "source": "jobspy-indeed",
-      "address": "Wien, W, AT",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.1822872,
-      "lng": 16.3923295,
-      "techStack": [],
-      "langReq": "unknown",
-      "publishedAt": "2026-11-27T00:00:00+00:00",
-      "publishedAtSource": "jobspy-indeed-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-indeed-bea08858e18afb43",
-      "urlAliases": [
-        "https://at.indeed.com/viewjob?jk=bea08858e18afb43"
-      ],
-      "sources": [
-        "jobspy-indeed"
-      ],
-      "firstSeenAt": "2026-11-27T17:25:14.006037+00:00",
-      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "reportedSalary": 62,
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "track": "sdet",
-      "companyWebsite": "https://karriere.oebb.at",
-      "verificationReason": "HTTP 403 via Playwright"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4453567798",
-      "title": "Test Engineer (m/w/x)",
-      "company": "ÖBB",
-      "source": "jobspy-linkedin",
-      "address": "Leopoldstadt, Vienna",
-      "city": "Wien",
-      "zip": null,
-      "lat": 48.2006384,
-      "lng": 16.4268953,
-      "techStack": [],
-      "langReq": "unknown",
-      "id": "job-linkedin-4453567798",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4453567798"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-08-14T20:58:58.223419+00:00",
-      "lastSeenAt": "2026-09-24T12:39:18.099413+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "reportedSalary": 62,
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
-      "publishedAt": "2026-08-25T00:00:00+00:00",
-      "publishedAtSource": "jobspy-linkedin-date-posted",
-      "publishedAtConfidence": "high",
-      "remoteMode": "onsite-or-hybrid",
-      "track": "sdet",
-      "verificationReason": "HTTP 429 via Playwright"
-    },
-    {
-      "url": "https://www.karriere.at/jobs/7875520",
-      "title": "Senior Platform Engineer Data Integration (w/m/d)",
-      "company": "ÖBB-Konzern",
-      "source": "Platform Engineer Wien",
-      "track": "swe-platform",
-      "publishedAt": "2026-11-29T04:30:06.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 56854,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Leopoldstadt, 1020 Wien",
-      "city": "Wien",
-      "zip": "1020",
-      "techStack": [
-        "CI/CD",
-        "Git",
-        "Kafka",
-        "SOAP"
-      ],
-      "langReq": "de-basic",
-      "roleSignals": {
-        "ownership": [],
-        "aiDepth": [],
-        "codingDepth": [
-          "k8s-infra",
-          "api-systems"
-        ],
-        "redFlags": [],
-        "workMode": "hybrid"
-      },
-      "lat": 48.2006384,
-      "lng": 16.4268953,
-      "id": "job-karriere-7875520",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/7875520"
-      ],
-      "sources": [
-        "Platform Engineer Wien"
-      ],
-      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "reportedSalary": 62,
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.karriere.at/jobs/7917086",
-      "title": "Senior Software Testautomation Engineer (m/w/x) - Backend",
-      "company": "ÖBB-Konzern",
-      "source": "Testautomatisierung Wien",
-      "track": "sdet",
-      "publishedAt": "2026-11-29T23:00:00.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 56854,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Leopoldstadt, 1020 Wien",
-      "city": "Wien",
-      "zip": "1020",
-      "techStack": [
-        "Appium",
-        "CI/CD",
-        "Confluence",
-        "Java",
-        "JavaScript",
-        "Jira",
-        "JUnit",
-        "Playwright",
-        "Selenium",
-        "SQL"
-      ],
-      "langReq": "de-basic",
-      "roleSignals": {
-        "ownership": [],
-        "aiDepth": [],
-        "codingDepth": [
-          "java-services"
-        ],
-        "redFlags": [],
-        "workMode": "hybrid"
-      },
-      "lat": 48.2006384,
-      "lng": 16.4268953,
-      "id": "job-karriere-7917086",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/7917086"
-      ],
-      "sources": [
-        "Test Automation Wien",
-        "Software Tester Wien",
-        "Testautomatisierung Wien"
-      ],
-      "firstSeenAt": "2026-11-29T16:12:16.996655+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "reportedSalary": 62,
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.karriere.at/jobs/7916954",
-      "title": "Senior Software Testautomation Engineer (m/w/x) - Frontend",
-      "company": "ÖBB-Konzern",
-      "source": "Testautomatisierung Wien",
-      "track": "sdet",
-      "publishedAt": "2026-11-27T11:52:59.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 56854,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Leopoldstadt, 1020 Wien",
-      "city": "Wien",
-      "zip": "1020",
-      "techStack": [
-        "Appium",
-        "CI/CD",
-        "Confluence",
-        "Java",
-        "Jira",
-        "JUnit",
-        "Playwright",
-        "Selenium"
-      ],
-      "langReq": "de-basic",
-      "roleSignals": {
-        "ownership": [],
-        "aiDepth": [],
-        "codingDepth": [
-          "java-services"
-        ],
-        "redFlags": [],
-        "workMode": "hybrid"
-      },
-      "lat": 48.2006384,
-      "lng": 16.4268953,
-      "id": "job-karriere-7916954",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/7916954"
-      ],
-      "sources": [
-        "Test Automation Wien",
-        "Software Tester Wien",
-        "Testautomatisierung Wien"
-      ],
-      "firstSeenAt": "2026-11-26T17:41:57.978754+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "reportedSalary": 62,
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/4412889998",
-      "title": "Senior Software Testautomation Engineer",
-      "company": "ÖBB-Personenverkehr AG",
-      "source": "jobspy-linkedin",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "lat": null,
-      "lng": null,
-      "techStack": [],
-      "langReq": "unknown",
-      "remoteMode": "onsite-or-hybrid",
-      "id": "job-linkedin-4412889998",
-      "urlAliases": [
-        "https://www.linkedin.com/jobs/view/4412889998"
-      ],
-      "sources": [
-        "jobspy-linkedin"
-      ],
-      "firstSeenAt": "2026-11-30T20:09:14.132483+00:00",
-      "lastSeenAt": "2026-11-30T20:09:14.132483+00:00",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "retained-until-verified",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "error",
-      "consecutiveDeadChecks": 0,
-      "track": "sdet",
-      "verificationReason": "HTTP 429 via Playwright"
-    },
-    {
-      "url": "https://www.karriere.at/jobs/10038944",
-      "title": "Test Automation Engineer:in (all genders)",
-      "company": "Österreichische Beamtenversicherung, VVaG (ÖBV)",
-      "source": "Testautomatisierung Wien",
-      "track": "sdet",
-      "publishedAt": "2026-11-12T09:53:01.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 51359,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Innere Stadt, 1010 Wien",
-      "city": "Wien",
-      "zip": "1010",
-      "techStack": [
-        "CI/CD",
-        "ISTQB",
-        "Java",
-        "Jenkins"
-      ],
-      "langReq": "de-fluent",
-      "roleSignals": {
-        "ownership": [],
-        "aiDepth": [],
-        "codingDepth": [
-          "java-services"
-        ],
-        "redFlags": [],
-        "workMode": "hybrid"
-      },
-      "lat": 48.2100072,
-      "lng": 16.3697034,
-      "id": "job-karriere-10038944",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/10038944"
-      ],
-      "sources": [
-        "Test Automation Wien",
-        "Software Tester Wien",
-        "Testautomatisierung Wien"
-      ],
-      "firstSeenAt": "2026-11-11T15:02:06.164326+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.karriere.at/jobs/7895806",
-      "title": "Cloud Data Platform Engineer (m/w/d)",
-      "company": "Österreichische Glasfaser-Infrastrukturgesellschaft",
-      "source": "Platform Engineer Wien",
-      "track": "swe-platform",
-      "publishedAt": "2026-12-04T04:30:05.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 70000,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "techStack": [
-        "CI/CD",
-        "Python",
-        "SQL"
-      ],
-      "langReq": "de-fluent",
-      "roleSignals": {
-        "ownership": [],
-        "aiDepth": [],
-        "codingDepth": [
-          "python-backend"
-        ],
-        "redFlags": [],
-        "workMode": "hybrid"
-      },
-      "lat": 48.205376,
-      "lng": 16.3652818,
-      "id": "job-karriere-7895806",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/7895806"
-      ],
-      "sources": [
-        "Platform Engineer Wien"
-      ],
-      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
-    },
-    {
-      "url": "https://www.karriere.at/jobs/7908338",
-      "title": "Data Scientist & AI Engineer (all genders)",
-      "company": "Österreichische Lotterien",
-      "source": "MLOps Wien",
-      "track": "ai-eng",
-      "publishedAt": "2026-11-30T04:30:04.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 55000,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "techStack": [
-        "AI Agents",
-        "AWS",
-        "CI/CD",
-        "Jira",
-        "LangChain",
-        "Python",
-        "PyTorch",
-        "RAG",
-        "SQL"
-      ],
-      "langReq": "de-fluent",
-      "roleSignals": {
-        "ownership": [],
-        "aiDepth": [
-          "rag",
-          "agentic",
-          "mlops"
-        ],
-        "codingDepth": [
-          "python-backend"
-        ],
-        "redFlags": [],
-        "workMode": "hybrid"
-      },
-      "lat": 48.205376,
-      "lng": 16.3652818,
-      "id": "job-karriere-7908338",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/7908338"
-      ],
-      "sources": [
-        "AI Engineer Wien",
-        "MLOps Wien"
-      ],
-      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
-      "status": "open",
-      "consecutiveMisses": 0,
-      "sourceStatus": "healthy",
-      "lastCheckedAt": "2026-12-09T22:20:06.831Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0
     }
   ],
   "searchLinks": [
@@ -5844,31 +6702,31 @@
     }
   ],
   "validation": {
-    "accepted": 73,
-    "rejected": 58,
+    "accepted": 63,
+    "rejected": 62,
     "reasons": {
-      "not-sdet-role": 45,
+      "not-sdet-role": 50,
       "non-software-domain": 8,
-      "blocklisted-company": 5
+      "blocklisted-company": 4
     },
-    "deduplicated": 27
+    "deduplicated": 26
   },
-  "lastVerified": "2026-12-09T22:20:06.831Z",
-  "contentUpdatedAt": "2026-12-09T22:19:39.676982+00:00",
-  "lastFullySuccessfulAt": "2026-12-09T22:19:39.676982+00:00",
+  "lastVerified": "2026-12-18T19:57:21.325Z",
+  "contentUpdatedAt": "2026-12-18T19:53:42.458807+00:00",
+  "lastFullySuccessfulAt": "2026-12-18T19:53:42.458807+00:00",
   "partial": false,
   "sourceHealth": {
     "scraper": {
       "status": "healthy-with-warnings",
-      "checkedAt": "2026-12-09T22:08:44.586Z",
+      "checkedAt": "2026-12-18T19:46:32.575Z",
       "queries": {
         "Test Automation Wien": {
           "status": "healthy",
           "required": true,
-          "count": 16,
-          "previousCount": 16,
+          "count": 15,
+          "previousCount": 15,
           "error": null,
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "SDET Wien": {
           "status": "healthy",
@@ -5876,7 +6734,7 @@
           "count": 0,
           "previousCount": 0,
           "error": null,
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "QA Engineer Wien": {
           "status": "healthy",
@@ -5884,15 +6742,15 @@
           "count": 8,
           "previousCount": 4,
           "error": null,
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "Software Tester Wien": {
           "status": "healthy",
           "required": true,
-          "count": 15,
-          "previousCount": 14,
+          "count": 12,
+          "previousCount": 13,
           "error": null,
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "Testautomatisierung Wien": {
           "status": "healthy",
@@ -5900,7 +6758,7 @@
           "count": 15,
           "previousCount": 11,
           "error": null,
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "Quality Assurance Wien": {
           "status": "healthy",
@@ -5908,47 +6766,47 @@
           "count": 15,
           "previousCount": 0,
           "error": null,
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "AI Engineer Wien": {
           "status": "healthy",
-          "required": true,
-          "count": 18,
+          "required": false,
+          "count": 17,
           "previousCount": 8,
           "error": null,
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "MLOps Wien": {
           "status": "healthy",
-          "required": true,
-          "count": 6,
+          "required": false,
+          "count": 5,
           "previousCount": 3,
           "error": null,
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "Python Developer Wien": {
           "status": "healthy",
-          "required": true,
+          "required": false,
           "count": 17,
           "previousCount": 7,
           "error": null,
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "Platform Engineer Wien": {
           "status": "healthy",
-          "required": true,
+          "required": false,
           "count": 16,
-          "previousCount": 15,
+          "previousCount": 14,
           "error": null,
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "SRE Wien": {
           "status": "healthy",
-          "required": true,
+          "required": false,
           "count": 5,
           "previousCount": 5,
           "error": null,
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "kununu: Test Automation": {
           "status": "unavailable",
@@ -5956,7 +6814,7 @@
           "count": 0,
           "previousCount": 0,
           "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "kununu: QA Engineer": {
           "status": "unavailable",
@@ -5964,63 +6822,63 @@
           "count": 0,
           "previousCount": 0,
           "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "kununu: SDET": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "kununu: Testautomatisierung": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "kununu: Quality Assurance": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "kununu: Software Tester": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "kununu: AI Engineer": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "kununu: Python Developer": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "kununu: Platform Engineer": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "incomplete pagination or request",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "devjobs.at: QA Engineer Wien": {
           "status": "unavailable",
@@ -6028,7 +6886,7 @@
           "count": 0,
           "previousCount": 0,
           "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "devjobs.at: Test/QA Engineer Wien": {
           "status": "unavailable",
@@ -6036,81 +6894,81 @@
           "count": 0,
           "previousCount": 0,
           "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "devjobs.at: Software Tester Wien": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "devjobs.at: Test Automation Engineer Wien": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "devjobs.at: Test Automation Developer Wien": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "devjobs.at: AI Engineer Wien": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "devjobs.at: Python Developer Wien": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "devjobs.at: Backend Developer Wien": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "devjobs.at: Platform Engineer Wien": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         },
         "devjobs.at: DevOps/SRE Wien": {
           "status": "unavailable",
           "required": false,
           "count": 0,
           "previousCount": 0,
-          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/job/\"], a[href^=\"https://devjobs.at/job/\"]') to be visible\n",
-          "checkedAt": "2026-12-09T22:08:44.586Z"
+          "error": "skipped after repeated board failures",
+          "checkedAt": "2026-12-18T19:46:32.575Z"
         }
       }
     },
     "jobspy": {
       "status": "healthy",
-      "checkedAt": "2026-12-09T22:19:39.676982+00:00",
+      "checkedAt": "2026-12-18T19:53:42.458807+00:00",
       "failedQueries": [],
       "countCliff": false,
-      "discovered": 55,
-      "retained": 39,
+      "discovered": 53,
+      "retained": 58,
       "boards": {
         "indeed": {
           "status": "healthy",
@@ -6134,16 +6992,16 @@
     },
     "verification": {
       "status": "partial",
-      "checkedAt": "2026-12-09T22:20:06.831Z",
-      "alive": 75,
-      "probation": 1,
-      "closed": 1,
-      "errors": 63
+      "checkedAt": "2026-12-18T19:57:21.325Z",
+      "alive": 86,
+      "probation": 6,
+      "closed": 2,
+      "errors": 68
     }
   },
   "lifecycle": {
-    "closedThisRun": 2,
-    "retainedJobSpy": 91
+    "closedThisRun": 1,
+    "retainedJobSpy": 92
   },
-  "datasetHash": "cbf4421cc97d0c2ee79b8acc1644302183fef1ee1dc97274236c923fabef56bf"
+  "datasetHash": "76d8fe2381c02643aeb6ca297d78f14da27f3f7f9ec530ef514e7597229b3535"
 }
