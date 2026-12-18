@@ -1,30 +1,13 @@
 {
-  "automators gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null
-  },
-  "beko solutions gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:00.271Z"
-  },
   "michael page international austria gmbh": {
     "lat": 48.2251975,
     "lng": 16.3559533,
-    "address": "Wien"
+    "address": "Alserbachstraße, 5, 1090, Alsergrund"
   },
   "qnit austria gmbh": {
     "lat": 48.2364804,
     "lng": 16.4133714,
     "address": "Wien"
-  },
-  "xxxldigital – part of xxxl group": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-28T16:10:16.317Z"
   },
   "schrack technik gmbh": {
     "lat": 48.1409112,
@@ -37,39 +20,31 @@
     "address": "Wagramer Straße, 162, 1220, KG Kagran"
   },
   "admiral technologies": {
-    "lat": 48.1858518,
-    "lng": 16.3539754,
-    "address": "Wien"
+    "lat": 48.1778909,
+    "lng": 16.3769071,
+    "address": "Favoritenstraße, 1100, Katastralgemeinde Favoriten"
   },
   "software daten service gesellschaft m.b.h.": {
-    "lat": 48.1867515,
-    "lng": 16.4032705,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:17:04.460Z"
   },
   "melecs ews gmbh": {
     "lat": 48.203565,
     "lng": 16.4352268,
-    "address": "Wien"
+    "address": "Handelskai, 388, 1020, Katastralgemeinde Leopoldstadt"
   },
   "ivm technical consultants": {
-    "lat": 48.1345908,
-    "lng": 16.3256384,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:14:04.348Z"
   },
   "softcom consulting gmbh": {
     "lat": 48.2123002,
     "lng": 16.3738138,
     "address": "Wien"
-  },
-  "rhi magnesita gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null
-  },
-  "sv-chipkarten betriebs- und errichtungsges.m.b.h.": {
-    "lat": 48.2006384,
-    "lng": 16.4268953,
-    "address": "Leopoldstadt, 1020 Wien"
   },
   "frequentis ag": {
     "lat": 48.1639426,
@@ -112,9 +87,10 @@
     "address": "Handelskai 94-96, 1200 Wien, Brigittenau"
   },
   "qestit dach": {
-    "lat": 48.2117568,
-    "lng": 16.3728768,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:15:31.605Z"
   },
   "pke holding ag": {
     "lat": 48.1591557,
@@ -132,9 +108,10 @@
     "address": "Webgasse 43, 1060 Wien, Mariahilf"
   },
   "adesso austria gmbh": {
-    "lat": 48.1833424,
-    "lng": 16.4142072,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:09:47.230Z"
   },
   "ringana": {
     "lat": 48.185219,
@@ -166,40 +143,21 @@
     "lng": 16.2530127,
     "address": "Viktor Kaplan-Straße 2, 2700 Wiener Neustadt, Niederösterreich"
   },
-  "akkodis": {
+  "bybit eu": {
     "lat": null,
     "lng": null,
-    "address": null
-  },
-  "bybit eu": {
-    "lat": 48.2319522,
-    "lng": 16.4137062,
-    "address": "Wien"
+    "address": null,
+    "lastTried": "2026-12-18T20:11:11.205Z"
   },
   "raiffeisen group it gmbh": {
     "lat": 48.2380565,
     "lng": 16.366175,
     "address": "Adalbert-Stifter-Straße, 1200, Brigittenau"
   },
-  "allaboutapps": {
-    "lat": null,
-    "lng": null,
-    "address": null
-  },
-  "journi": {
-    "lat": null,
-    "lng": null,
-    "address": null
-  },
   "pineapple recruiting gmbh": {
     "lat": 48.2237941,
     "lng": 16.3968471,
     "address": "Wien"
-  },
-  "öbb": {
-    "lat": 48.2006384,
-    "lng": 16.4268953,
-    "address": "Leopoldstadt, Vienna"
   },
   "frequentis comsoft gmbh": {
     "lat": 48.1639426,
@@ -221,32 +179,10 @@
     "lng": 16.3766853,
     "address": "Obere Donaustraße 95, 1020 Wien, Leopoldstadt"
   },
-  "ebcont": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-06-16T12:17:30.123Z"
-  },
-  "hirebuddy": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-06-16T12:17:19.416Z"
-  },
   "raiffeisen bank international ag (rbi)": {
     "lat": 48.2581603,
     "lng": 16.398154,
     "address": "Schloßhofer Straße, 1210, KG Floridsdorf"
-  },
-  "ringana gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null
-  },
-  "cronos unternehmensberatung gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null
   },
   "hilti austria gmbh": {
     "lat": 48.1548061,
@@ -262,11 +198,6 @@
     "lat": 48.1686875,
     "lng": 16.3336346,
     "address": "Technologiestraße, 10, 1120, KG Altmannsdorf"
-  },
-  "devjobs": {
-    "lat": null,
-    "lng": null,
-    "address": null
   },
   "scientific games international gmbh": {
     "lat": 48.1669135,
@@ -328,27 +259,15 @@
     "lng": 16.423696,
     "address": "Speditionsstraße, 1110, Katastralgemeinde Simmering"
   },
-  "nan": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-05-15T09:52:25.863Z"
-  },
   "bundesrechenzentrum gmbh": {
     "lat": 48.2087649,
     "lng": 16.385966,
-    "address": "Wien"
+    "address": "Hintere Zollamtsstraße, 4, 1030, Katastralgemeinde Landstraße"
   },
   "fb consulting & trade gmbh": {
     "lat": 48.1991777,
     "lng": 16.3500903,
     "address": "Wien"
-  },
-  "reasunta technology": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-05-15T09:52:42.609Z"
   },
   "isi group": {
     "lat": 48.263822,
@@ -365,31 +284,16 @@
     "lng": 16.3501252,
     "address": "Neubaugasse, 12-14/25, 1070, Neubau"
   },
-  "consourcive": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-05-15T09:52:20.098Z"
-  },
-  "bairesdev": {
-    "lat": null,
-    "lng": null,
-    "address": null
-  },
   "michael page": {
     "lat": 48.2251975,
     "lng": 16.3559533,
-    "address": "Wien"
-  },
-  "öbb-konzern": {
-    "lat": 48.2006384,
-    "lng": 16.4268953,
-    "address": "Leopoldstadt, Vienna"
+    "address": "Alserbachstraße, 5, 1090, Alsergrund"
   },
   "software daten service": {
-    "lat": 48.1867515,
-    "lng": 16.4032705,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:17:04.460Z"
   },
   "qnit": {
     "lat": 48.2364804,
@@ -414,12 +318,12 @@
   "bundesrechenzentrum": {
     "lat": 48.2087649,
     "lng": 16.385966,
-    "address": "Wien"
+    "address": "Hintere Zollamtsstraße, 4, 1030, Katastralgemeinde Landstraße"
   },
   "melecs ews": {
     "lat": 48.203565,
     "lng": 16.4352268,
-    "address": "Wien"
+    "address": "Handelskai, 388, 1020, Katastralgemeinde Leopoldstadt"
   },
   "3 s it dienstleistungen": {
     "lat": 48.2052416,
@@ -430,16 +334,6 @@
     "lat": 48.2052416,
     "lng": 16.432395,
     "address": "Johann-Boehm-Platz 1, 1020 Wien"
-  },
-  "kontron": {
-    "lat": 48.1719649,
-    "lng": 16.3286908,
-    "address": "Wien"
-  },
-  "kontron ag": {
-    "lat": 48.1719649,
-    "lng": 16.3286908,
-    "address": "Wien"
   },
   "bev bundesamt für eich und vermessungswesen": {
     "lat": 48.2188239,
@@ -472,14 +366,16 @@
     "address": "Computerstraße, 6, 1100, KG Inzersdorf Stadt"
   },
   "bybit": {
-    "lat": 48.2319522,
-    "lng": 16.4137062,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:11:11.205Z"
   },
   "adesso": {
-    "lat": 48.1833424,
-    "lng": 16.4142072,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:09:47.230Z"
   },
   "fluidtime data services": {
     "lat": 48.1993835,
@@ -500,12 +396,6 @@
     "lat": 48.1991777,
     "lng": 16.3500903,
     "address": "Wien"
-  },
-  "xxxldigital": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-28T16:10:16.317Z"
   },
   "isi": {
     "lat": 48.263822,
@@ -552,16 +442,6 @@
     "lng": 16.4159904,
     "address": "Platz der Vereinten Nationen, 1220, Katastralgemeinde Kaisermühlen"
   },
-  "atomic energy agency iaea": {
-    "lat": 48.2100072,
-    "lng": 16.3697034,
-    "address": "Innere Stadt, Vienna"
-  },
-  "international atomic energy agency (iaea)": {
-    "lat": 48.2100072,
-    "lng": 16.3697034,
-    "address": "Innere Stadt, Vienna"
-  },
   "bosch österreich": {
     "lat": 48.2004858,
     "lng": 16.4007318,
@@ -602,18 +482,6 @@
     "lng": 16.3735294,
     "address": "Salztorgasse 7/16, 1010 Wien"
   },
-  "techbiz global": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-18T19:57:13.443Z"
-  },
-  "techbiz global gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-18T19:57:13.443Z"
-  },
   "dedalus healthcare": {
     "lat": 48.1866526,
     "lng": 16.3781692,
@@ -630,14 +498,16 @@
     "address": "Herrengasse, 2-4, 1010, Innere Stadt"
   },
   "x tention informationstechnologie": {
-    "lat": 48.184324,
-    "lng": 16.4127281,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:18:52.296Z"
   },
   "x-tention informationstechnologie gmbh": {
-    "lat": 48.184324,
-    "lng": 16.4127281,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:18:52.296Z"
   },
   "loytec": {
     "lat": 48.2205116,
@@ -648,12 +518,6 @@
     "lat": 48.1769482,
     "lng": 16.4138082,
     "address": "Simmeringer Hauptstraße, 87, 1110, Katastralgemeinde Simmering"
-  },
-  "dedalus": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-07-23T09:30:49.441Z"
   },
   "atos": {
     "lat": 48.1878925,
@@ -670,18 +534,6 @@
     "lng": 16.432395,
     "address": "Johann-Böhm-Platz 1, 1020 Wien"
   },
-  "fonio ai": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-18T16:23:56.958Z"
-  },
-  "fonio.ai": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-18T16:23:56.958Z"
-  },
   "alstom": {
     "lat": 48.265492,
     "lng": 16.4718943,
@@ -690,19 +542,7 @@
   "fronius": {
     "lat": 48.1653639,
     "lng": 16.375847,
-    "address": "Wien"
-  },
-  "ivm technical consultants vienna the technical experts": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-22T15:15:16.659Z"
-  },
-  "ivm technical consultants vienna - the technical experts": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-22T15:15:16.659Z"
+    "address": "Daumegasse, 1100, Katastralgemeinde Favoriten"
   },
   "fronius usa llc": {
     "lat": 48.1653639,
@@ -719,47 +559,16 @@
     "lng": 16.2591554,
     "address": "Erzbischofgasse 61, 1130 Wien"
   },
-  "evva sicherheitstechnologie": {
-    "lat": 48.1713977,
-    "lng": 16.3289387,
-    "address": "Wien"
-  },
-  "evva sicherheitstechnologie gmbh": {
-    "lat": 48.1713977,
-    "lng": 16.3289387,
-    "address": "Wien"
-  },
   "sbg associates": {
     "lat": 48.1395494,
     "lng": 16.3440133,
     "address": "Wien"
   },
-  "annny": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-07-23T09:30:39.644Z"
-  },
-  "annny gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-07-23T09:30:39.644Z"
-  },
   "scientific games": {
-    "lat": 48.1669135,
-    "lng": 16.2851061,
-    "address": "Wien"
-  },
-  "sportsbook software": {
-    "lat": 48.2143607,
-    "lng": 16.4860715,
-    "address": "Donaustadt, 1220 Wien"
-  },
-  "sportsbook software gmbh": {
-    "lat": 48.2143607,
-    "lng": 16.4860715,
-    "address": "Donaustadt, 1220 Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:16:20.874Z"
   },
   "hays": {
     "lat": 48.1961765,
@@ -771,50 +580,22 @@
     "lng": 16.331851,
     "address": "Lehrbachgasse 11, 1120 Wien"
   },
-  "ge vernova": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-09-02T12:03:19.781Z"
-  },
-  "zellner personal lösungen": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-07-03T10:10:55.932Z"
-  },
   "specific": {
-    "lat": 48.2110128,
-    "lng": 16.3721345,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:17:18.017Z"
   },
   "specific-group austria": {
-    "lat": 48.2110128,
-    "lng": 16.3721345,
-    "address": "Wien"
-  },
-  "plasmateria": {
     "lat": null,
     "lng": null,
     "address": null,
-    "lastTried": "2026-07-06T11:33:31.019Z"
-  },
-  "plasmateria gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-07-06T11:33:31.019Z"
+    "lastTried": "2026-12-18T20:17:18.017Z"
   },
   "delegate": {
     "lat": 48.2223709,
     "lng": 16.392406,
     "address": "Jakov-Lind-Straße 2, 1020 Wien, Leopoldstadt"
-  },
-  "zooplus": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-07-07T10:31:35.196Z"
   },
   "delegate technology": {
     "lat": 48.2233945,
@@ -866,22 +647,10 @@
     "lng": 16.3595505,
     "address": "Nordbergbrücke, 1090, Katastralgemeinde Alsergrund"
   },
-  "capture": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-10-10T13:26:40.510Z"
-  },
-  "capture group": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-10-10T13:26:40.510Z"
-  },
   "uniqa insurance": {
-    "lat": 48.2356659,
-    "lng": 16.4226884,
-    "address": "Wien"
+    "lat": 48.2626562,
+    "lng": 16.4628097,
+    "address": "Rautenweg, 37, 1220, Katastralgemeinde Kagran"
   },
   "uniqa insurance group": {
     "lat": 48.2356659,
@@ -889,9 +658,9 @@
     "address": "Wagramer Straße, 23, 1220, Katastralgemeinde Kaisermühlen"
   },
   "uniqa insurance group ag": {
-    "lat": 48.2356659,
-    "lng": 16.4226884,
-    "address": "Wien"
+    "lat": 48.2626562,
+    "lng": 16.4628097,
+    "address": "Rautenweg, 37, 1220, Katastralgemeinde Kagran"
   },
   "qualysoft": {
     "lat": 48.2146932,
@@ -908,27 +677,15 @@
     "lng": 16.4628097,
     "address": "Rautenweg, 37, 1220, Katastralgemeinde Kagran"
   },
-  "equip": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-07T20:45:03.081Z"
-  },
-  "equip gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-07T20:45:03.081Z"
-  },
   "ergo versicherung": {
     "lat": 48.1837603,
     "lng": 16.4139441,
-    "address": "Wien"
+    "address": "Modecenterstraße, 17, 1110, Katastralgemeinde Simmering"
   },
   "ergo versicherung ag": {
     "lat": 48.1837603,
     "lng": 16.4139441,
-    "address": "Wien"
+    "address": "Modecenterstraße, 17, 1110, Katastralgemeinde Simmering"
   },
   "ergo": {
     "lat": 48.1837603,
@@ -950,27 +707,15 @@
     "lng": 16.3810293,
     "address": "Dresdner Straße, 70, 1200, Brigittenau"
   },
-  "evolit schweiz": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-09-02T12:03:09.668Z"
-  },
-  "evolit schweiz ag": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-09-02T12:03:09.668Z"
-  },
   "epunkt": {
     "lat": 48.2121007,
     "lng": 16.361668,
-    "address": "Wien"
+    "address": "Universitätsring, 8, 1010, Innere Stadt"
   },
   "epunkt gmbh": {
     "lat": 48.2121007,
     "lng": 16.361668,
-    "address": "Wien"
+    "address": "Universitätsring, 8, 1010, Innere Stadt"
   },
   "ximes": {
     "lat": 48.2156598,
@@ -982,39 +727,10 @@
     "lng": 16.3767547,
     "address": "Wien"
   },
-  "ivm consulting co": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-08-06T09:44:46.358Z"
-  },
-  "sv chipkarten betriebs und errichtungsges": {
-    "lat": 48.2006384,
-    "lng": 16.4268953,
-    "address": "Leopoldstadt, 1020 Wien"
-  },
   "österreichische post": {
     "lat": 48.2510399,
     "lng": 16.4447756,
     "address": "Wagramer Straße, 162, 1220, KG Kagran"
-  },
-  "regionalmedien ober": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-08-18T07:42:09.647Z"
-  },
-  "regionalmedien oberösterreich": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-08-18T07:42:09.647Z"
-  },
-  "cellcube energy storage": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-09-27T12:55:45.183Z"
   },
   "viewpointsystem": {
     "lat": 48.2228259,
@@ -1040,16 +756,6 @@
     "lat": 48.2131934,
     "lng": 16.367351,
     "address": "Wipplingerstraße, 27, 1010, Innere Stadt"
-  },
-  "aaa all about apps": {
-    "lat": 48.1954752,
-    "lng": 16.3470234,
-    "address": "Mariahilf, 1060 Wien"
-  },
-  "aaa - all about apps gmbh": {
-    "lat": 48.1954752,
-    "lng": 16.3470234,
-    "address": "Mariahilf, 1060 Wien"
   },
   "philips dictation | speech processing solutions": {
     "lat": 48.1630906,
@@ -1080,16 +786,6 @@
     "lat": 48.1699953,
     "lng": 16.331851,
     "address": "Lehrbachgasse 11, 1120 Wien"
-  },
-  "rexel": {
-    "lat": 48.2006384,
-    "lng": 16.4268953,
-    "address": "Leopoldstadt, 1020 Wien"
-  },
-  "rexel austria gmbh": {
-    "lat": 48.2006384,
-    "lng": 16.4268953,
-    "address": "Leopoldstadt, 1020 Wien"
   },
   "schiebel elektronische geräte": {
     "lat": 48.213192,
@@ -1130,12 +826,6 @@
     "lat": 48.2174991,
     "lng": 16.3623583,
     "address": "Liechtensteinstraße, 12, 1090, Alsergrund"
-  },
-  "hcltech": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-24T18:49:52.255Z"
   },
   "snap": {
     "lat": 48.1908055,
@@ -1187,22 +877,10 @@
     "lng": 16.3944588,
     "address": "Wien"
   },
-  "beko solutions": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:00.271Z"
-  },
   "genetec": {
     "lat": 48.2120772,
     "lng": 16.415016,
     "address": "Stella-Klein-Löw-Weg, 13, 1020, Leopoldstadt"
-  },
-  "dolpheen it": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:18.120Z"
   },
   "bd": {
     "lat": 48.2130534,
@@ -1210,36 +888,19 @@
     "address": "Wipplingerstrasse 28, 1010 Wien"
   },
   "sea ai": {
-    "lat": 48.1976026,
-    "lng": 16.3597565,
-    "address": "Wien"
+    "lat": 48.1971151,
+    "lng": 16.3616195,
+    "address": "Rechte Wienzeile 29, 1040 Vienna"
   },
   "sea.ai": {
-    "lat": 48.1976026,
-    "lng": 16.3597565,
-    "address": "Wien"
+    "lat": 48.1971151,
+    "lng": 16.3616195,
+    "address": "Rechte Wienzeile 29, 1040 Vienna"
   },
   "ait austrian institute of technology gmbh": {
     "lat": 48.269137,
     "lng": 16.4266762,
     "address": "Giefinggasse, 4, 1210, Katastralgemeinde Leopoldau"
-  },
-  "austrian federal computing centre": {
-    "lat": 48.210337,
-    "lng": 16.3614778,
-    "address": "Universitätsring, 2, 1010, Innere Stadt"
-  },
-  "rabcat computer graphics": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-18T19:56:42.916Z"
-  },
-  "rabcat computer graphics gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-18T19:56:42.916Z"
   },
   "tieto": {
     "lat": 48.1926272,
@@ -1266,63 +927,29 @@
     "lng": 16.393364,
     "address": "Landstraßer Hauptstraße, 1030, Landstraße"
   },
-  "senior quality jobplattform 45plus": {
-    "lat": 48.2006384,
-    "lng": 16.4268953,
-    "address": "Leopoldstadt, Vienna"
-  },
-  "senior quality - jobplattform 45plus": {
-    "lat": 48.2006384,
-    "lng": 16.4268953,
-    "address": "Leopoldstadt, Vienna"
-  },
-  "corda business information engineering": {
-    "lat": 48.1411061,
-    "lng": 16.2939161,
-    "address": "Liesing, 1230 Wien"
-  },
-  "corda business & information engineering gmbh": {
-    "lat": 48.1411061,
-    "lng": 16.2939161,
-    "address": "Liesing, 1230 Wien"
-  },
-  "qestit": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-27T17:25:39.537Z"
-  },
-  "cns solutions support": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-28T16:10:09.887Z"
-  },
-  "cns-solutions & support gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-28T16:10:09.887Z"
-  },
   "spar ics information communication services": {
-    "lat": 48.1662603,
-    "lng": 16.3818866,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:17:11.560Z"
   },
   "spar ics – information & communication services": {
-    "lat": 48.1662603,
-    "lng": 16.3818866,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:17:11.560Z"
   },
   "upnano": {
-    "lat": 48.1875724,
-    "lng": 16.4172,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:18:36.201Z"
   },
   "upnano gmbh": {
-    "lat": 48.1875724,
-    "lng": 16.4172,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:18:36.201Z"
   },
   "eaton": {
     "lat": 48.2837084,
@@ -1337,282 +964,52 @@
   "itsv": {
     "lat": 48.2056608,
     "lng": 16.4321116,
-    "address": "Wien"
+    "address": "Johann-Böhm-Platz, 1, 1020, Katastralgemeinde Leopoldstadt"
   },
   "itsv gmbh": {
     "lat": 48.2056608,
     "lng": 16.4321116,
-    "address": "Wien"
-  },
-  "österreichische beamtenversicherung vvag öbv": {
-    "lat": 48.2100072,
-    "lng": 16.3697034,
-    "address": "Innere Stadt, 1010 Wien"
-  },
-  "österreichische beamtenversicherung, vvag (öbv)": {
-    "lat": 48.2100072,
-    "lng": 16.3697034,
-    "address": "Innere Stadt, 1010 Wien"
+    "address": "Johann-Böhm-Platz, 1, 1020, Katastralgemeinde Leopoldstadt"
   },
   "ergo versicherung aktiengesellschaft": {
     "lat": 48.1837603,
     "lng": 16.4139441,
     "address": "Modecenterstraße, 17, 1110, Katastralgemeinde Simmering"
   },
-  "jtm digital": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-16T16:53:26.753Z"
-  },
-  "jtm digital gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-16T16:53:26.753Z"
-  },
-  "techpeople": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-18T19:57:19.854Z"
-  },
-  "techpeople group": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-18T19:57:19.854Z"
-  },
-  "dewetron": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-22T15:15:10.025Z"
-  },
-  "dewetron gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-22T15:15:10.025Z"
-  },
-  "qestit gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-27T17:25:39.537Z"
-  },
-  "öbb personenverkehr": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-30T20:09:38.634Z"
-  },
-  "öbb-personenverkehr ag": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-11-30T20:09:38.634Z"
-  },
   "admiral": {
     "lat": 48.2086782,
     "lng": 16.3391832,
     "address": "Blindengasse, 1, 1080, Katastralgemeinde Josefstadt"
   },
-  "dolpheen it solutions": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-03T08:53:01.942Z"
-  },
-  "dolpheen it solutions gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-03T08:53:01.942Z"
-  },
-  "acp": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:36:44.431Z"
-  },
-  "acp gruppe": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:36:44.431Z"
-  },
-  "apg austrian power grid": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:25:09.472Z"
-  },
-  "apg - austrian power grid ag": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:25:09.472Z"
-  },
-  "bloch3 projektentwicklung": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:07.805Z"
-  },
-  "bloch3 projektentwicklung gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:07.805Z"
-  },
   "erste bank": {
-    "lat": 48.1986724,
-    "lng": 16.3513178,
-    "address": "Wien"
-  },
-  "fivesquare": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:26.356Z"
-  },
-  "fivesquare gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:26.356Z"
-  },
-  "hdi versicherung": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:33.454Z"
-  },
-  "hdi versicherung ag": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:33.454Z"
-  },
-  "helvetia versicherungen": {
-    "lat": 48.2100072,
-    "lng": 16.3697034,
-    "address": "Wien"
-  },
-  "helvetia versicherungen ag": {
-    "lat": 48.2100072,
-    "lng": 16.3697034,
-    "address": "Wien"
-  },
-  "iw": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:36.231Z"
-  },
-  "iw group gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:36.231Z"
-  },
-  "mp corporate finance": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:42.643Z"
-  },
-  "mp corporate finance gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:37:42.643Z"
-  },
-  "österreichische glasfaser infrastrukturgesellschaft": {
-    "lat": 48.205376,
-    "lng": 16.3652818,
-    "address": "Wien"
-  },
-  "österreichische glasfaser-infrastrukturgesellschaft": {
-    "lat": 48.205376,
-    "lng": 16.3652818,
-    "address": "Wien"
-  },
-  "österreichische lotterien": {
-    "lat": 48.205376,
-    "lng": 16.3652818,
-    "address": "Wien"
+    "lat": 48.138186,
+    "lng": 16.3986871,
+    "address": "Oberlaaer Straße, 72, 1100, Oberlaa"
   },
   "porr": {
     "lat": 48.2273756,
     "lng": 16.5107786,
-    "address": "Wien"
+    "address": "Sonnenallee, 122, 1220, Katastralgemeinde Aspern"
   },
   "porr group": {
     "lat": 48.2273756,
     "lng": 16.5107786,
-    "address": "Wien"
-  },
-  "techsearch": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-05T22:38:05.234Z"
+    "address": "Sonnenallee, 122, 1220, Katastralgemeinde Aspern"
   },
   "volksbank wien": {
-    "lat": 48.2007036,
-    "lng": 16.3581455,
-    "address": "Wien"
+    "lat": 48.2108936,
+    "lng": 16.3621182,
+    "address": "Löwelstraße, 1010, Innere Stadt"
   },
   "volksbank wien ag": {
-    "lat": 48.2007036,
-    "lng": 16.3581455,
-    "address": "Wien"
-  },
-  "weblyzard technology": {
-    "lat": 48.2218063,
-    "lng": 16.3593063,
-    "address": "Alsergrund, 1090 Wien"
-  },
-  "weblyzard technology gmbh": {
-    "lat": 48.2218063,
-    "lng": 16.3593063,
-    "address": "Alsergrund, 1090 Wien"
+    "lat": 48.2108936,
+    "lng": 16.3621182,
+    "address": "Löwelstraße, 1010, Innere Stadt"
   },
   "accenture dach": {
     "lat": 48.2152969,
     "lng": 16.3663224,
     "address": "Schottenring, 16, 1010, Innere Stadt"
-  },
-  "alpega": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:25:00.029Z"
-  },
-  "apg austrian power grid ag": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:25:09.472Z"
-  },
-  "austrian lotteries": {
-    "lat": 48.210337,
-    "lng": 16.3614778,
-    "address": "Wien"
-  },
-  "avanade": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:25:23.027Z"
-  },
-  "bcg x": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:25:29.816Z"
   },
   "boston consulting": {
     "lat": 48.2116749,
@@ -1624,40 +1021,10 @@
     "lng": 16.3675565,
     "address": "Am Hof, 8, 1010, Innere Stadt"
   },
-  "canonical": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:25:37.870Z"
-  },
-  "enery": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:25:44.462Z"
-  },
   "europa search": {
     "lat": 48.2080497,
     "lng": 16.3405618,
-    "address": "Wien"
-  },
-  "eversports": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:25:58.613Z"
-  },
-  "gamblingcareers com": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:26:08.057Z"
-  },
-  "gamblingcareers.com": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:26:08.057Z"
+    "address": "Lerchenfelder Straße, 131-133, 1080, Katastralgemeinde Neubau"
   },
   "helvetia insurance": {
     "lat": 48.2136281,
@@ -1673,24 +1040,6 @@
     "lat": 48.2218117,
     "lng": 16.5105423,
     "address": "Seestadtstraße, 25, 1220, Katastralgemeinde Aspern"
-  },
-  "myexpat": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:26:20.666Z"
-  },
-  "phactum softwareentwicklung": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:26:30.267Z"
-  },
-  "phactum softwareentwicklung gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:26:30.267Z"
   },
   "raiffeisen bank": {
     "lat": 48.242417,
@@ -1712,114 +1061,30 @@
     "lng": 16.3669174,
     "address": "Heizwerkstraße, 5, 1230, Katastralgemeinde Inzersdorf"
   },
-  "scalable capital": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:26:49.327Z"
-  },
-  "schrankerl": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:26:55.763Z"
-  },
-  "schrankerl gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:26:55.763Z"
-  },
-  "sportradar": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:27:02.297Z"
-  },
-  "springtime technologies": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:27:11.310Z"
-  },
   "squer": {
     "lat": 48.2067933,
     "lng": 16.3908434,
     "address": "Marxergasse, 17/1/33-34, 1030, Katastralgemeinde Landstraße"
   },
-  "w talent": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:27:19.520Z"
-  },
-  "zeb consulting": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-06T16:27:23.352Z"
-  },
-  "apsa personnel concepts": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-07T20:44:56.020Z"
-  },
   "hoerbiger wien": {
     "lat": 48.2218117,
     "lng": 16.5105423,
-    "address": "Wien"
+    "address": "Seestadtstraße, 25, 1220, Katastralgemeinde Aspern"
   },
   "hoerbiger wien gmbh": {
     "lat": 48.2218117,
     "lng": 16.5105423,
-    "address": "Wien"
-  },
-  "myexpattaxes": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-07T20:45:14.259Z"
+    "address": "Seestadtstraße, 25, 1220, Katastralgemeinde Aspern"
   },
   "raiffeisen digital bank": {
-    "lat": 48.193171,
-    "lng": 16.3912115,
-    "address": "Wien"
-  },
-  "talenthawk": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-07T20:45:28.423Z"
-  },
-  "isg service": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-09T22:20:05.198Z"
-  },
-  "isg international service group": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-09T22:20:05.198Z"
+    "lat": 48.1895893,
+    "lng": 16.33646,
+    "address": "Sechshauser Straße, 3, 1150, Katastralgemeinde Sechshaus"
   },
   "billa": {
     "lat": 48.2120292,
     "lng": 16.3292899,
     "address": "Neulerchenfelder Straße, 1160, Katastralgemeinde Ottakring"
-  },
-  "codara": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-18T19:56:18.399Z"
-  },
-  "codara group gmbh": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-18T19:56:18.399Z"
   },
   "communardo": {
     "lat": 48.1975384,
@@ -1830,18 +1095,6 @@
     "lat": 48.1975384,
     "lng": 16.3541896,
     "address": "Gumpendorfer Straße, 59-61/2/R1-Lokal, 1060, Mariahilf"
-  },
-  "expleo": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-18T19:56:29.769Z"
-  },
-  "expleo group": {
-    "lat": null,
-    "lng": null,
-    "address": null,
-    "lastTried": "2026-12-18T19:56:29.769Z"
   },
   "post systemlogistik": {
     "lat": 48.2858825,
@@ -1887,5 +1140,437 @@
     "lat": 48.2258033,
     "lng": 16.3594456,
     "address": "Simon-Denk-Gasse, 1090, Alsergrund"
+  },
+  "acp": {
+    "lat": 48.1701162,
+    "lng": 16.3325948,
+    "address": "Wagenseilgasse 3, 1120 Wien"
+  },
+  "acp gruppe": {
+    "lat": 48.1701162,
+    "lng": 16.3325948,
+    "address": "Wagenseilgasse 3, 1120 Wien"
+  },
+  "alpega": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:10:00.540Z"
+  },
+  "apg austrian power grid": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:10:10.119Z"
+  },
+  "apg - austrian power grid ag": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:10:10.119Z"
+  },
+  "apg austrian power grid ag": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:10:10.119Z"
+  },
+  "apsa personnel concepts": {
+    "lat": 48.1988984,
+    "lng": 16.3497232,
+    "address": "Neubaugasse 43/4, 1070 Vienna"
+  },
+  "austrian federal computing centre": {
+    "lat": 48.2087649,
+    "lng": 16.385966,
+    "address": "Hintere Zollamtsstraße 4, 1030 Wien"
+  },
+  "austrian lotteries": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:10:31.744Z"
+  },
+  "avanade": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:10:43.622Z"
+  },
+  "bcg x": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:10:50.394Z"
+  },
+  "beko solutions": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:11:00.140Z"
+  },
+  "beko solutions gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:11:00.140Z"
+  },
+  "canonical": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:11:19.808Z"
+  },
+  "cns solutions support": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:11:27.441Z"
+  },
+  "cns-solutions & support gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:11:27.441Z"
+  },
+  "codara": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:11:34.279Z"
+  },
+  "codara group gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:11:34.279Z"
+  },
+  "dolpheen it": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:11:44.820Z"
+  },
+  "dolpheen it solutions": {
+    "lat": 48.2334338,
+    "lng": 16.4112505,
+    "address": "Donau-City-Straße 11, 1220 Wien"
+  },
+  "dolpheen it solutions gmbh": {
+    "lat": 48.2334338,
+    "lng": 16.4112505,
+    "address": "Donau-City-Straße 11, 1220 Wien"
+  },
+  "enery": {
+    "lat": 48.1984466,
+    "lng": 16.3757312,
+    "address": "Schwarzenbergplatz 5/5, 1030 Vienna"
+  },
+  "equip": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:12:26.926Z"
+  },
+  "equip gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:12:26.926Z"
+  },
+  "eversports": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:12:43.366Z"
+  },
+  "expleo": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:12:56.786Z"
+  },
+  "expleo group": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:12:56.786Z"
+  },
+  "fivesquare": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:13:04.169Z"
+  },
+  "fivesquare gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:13:04.169Z"
+  },
+  "gamblingcareers com": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:13:13.843Z"
+  },
+  "gamblingcareers.com": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:13:13.843Z"
+  },
+  "hdi versicherung": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:13:26.488Z"
+  },
+  "hdi versicherung ag": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:13:26.488Z"
+  },
+  "helvetia versicherungen": {
+    "lat": 48.2185691,
+    "lng": 16.381035,
+    "address": "Taborstraße, 36, 1020, Leopoldstadt"
+  },
+  "helvetia versicherungen ag": {
+    "lat": 48.2185691,
+    "lng": 16.381035,
+    "address": "Taborstraße, 36, 1020, Leopoldstadt"
+  },
+  "isg service": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:13:44.531Z"
+  },
+  "isg international service group": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:13:44.531Z"
+  },
+  "mp corporate finance": {
+    "lat": 48.1898639,
+    "lng": 16.3676634,
+    "address": "Wiedner Hauptstraße 63, 1040 Wien"
+  },
+  "mp corporate finance gmbh": {
+    "lat": 48.1898639,
+    "lng": 16.3676634,
+    "address": "Wiedner Hauptstraße 63, 1040 Wien"
+  },
+  "myexpat": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:14:32.410Z"
+  },
+  "myexpattaxes": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:14:39.016Z"
+  },
+  "öbb": {
+    "lat": 48.1967842,
+    "lng": 16.337569,
+    "address": "Europaplatz, 1150, Katastralgemeinde Fünfhaus"
+  },
+  "öbb-konzern": {
+    "lat": 48.1967842,
+    "lng": 16.337569,
+    "address": "Europaplatz, 1150, Katastralgemeinde Fünfhaus"
+  },
+  "öbb personenverkehr": {
+    "lat": 48.18407,
+    "lng": 16.3765063,
+    "address": "Am Hauptbahnhof 2, 1100 Wien"
+  },
+  "öbb-personenverkehr ag": {
+    "lat": 48.18407,
+    "lng": 16.3765063,
+    "address": "Am Hauptbahnhof 2, 1100 Wien"
+  },
+  "österreichische beamtenversicherung vvag öbv": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:14:57.140Z"
+  },
+  "österreichische beamtenversicherung, vvag (öbv)": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:14:57.140Z"
+  },
+  "österreichische glasfaser infrastrukturgesellschaft": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:15:03.620Z"
+  },
+  "österreichische glasfaser-infrastrukturgesellschaft": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:15:03.620Z"
+  },
+  "österreichische lotterien": {
+    "lat": 48.1934722,
+    "lng": 16.3902421,
+    "address": "Rennweg 44, 1038 Wien"
+  },
+  "qestit": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:15:22.898Z"
+  },
+  "rabcat computer graphics": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:15:40.679Z"
+  },
+  "rabcat computer graphics gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:15:40.679Z"
+  },
+  "scalable capital": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:15:59.148Z"
+  },
+  "schrankerl": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:16:05.662Z"
+  },
+  "schrankerl gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:16:05.662Z"
+  },
+  "senior quality jobplattform 45plus": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:16:56.510Z"
+  },
+  "senior quality - jobplattform 45plus": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:16:56.510Z"
+  },
+  "sportradar": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:17:28.473Z"
+  },
+  "sportsbook software": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:17:37.346Z"
+  },
+  "sportsbook software gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:17:37.346Z"
+  },
+  "springtime technologies": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:17:46.717Z"
+  },
+  "sv chipkarten betriebs und errichtungsges": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:17:53.881Z"
+  },
+  "sv-chipkarten betriebs- und errichtungsges.m.b.h.": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:17:53.881Z"
+  },
+  "talenthawk": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:18:00.923Z"
+  },
+  "techbiz global": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:18:11.572Z"
+  },
+  "techbiz global gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:18:11.572Z"
+  },
+  "techpeople": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:18:18.194Z"
+  },
+  "techpeople group": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:18:18.194Z"
+  },
+  "techsearch": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:18:25.075Z"
+  },
+  "weblyzard technology": {
+    "lat": 48.2214502,
+    "lng": 16.3593579,
+    "address": "Liechtensteinstraße, 41/26, 1090, Alsergrund"
+  },
+  "weblyzard technology gmbh": {
+    "lat": 48.2214502,
+    "lng": 16.3593579,
+    "address": "Liechtensteinstraße, 41/26, 1090, Alsergrund"
+  },
+  "xxxldigital": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:19:01.309Z"
+  },
+  "xxxldigital – part of xxxl group": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:19:01.309Z"
+  },
+  "zeb consulting": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-18T20:19:05.347Z"
   }
 }

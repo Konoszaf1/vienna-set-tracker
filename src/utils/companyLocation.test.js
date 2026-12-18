@@ -89,13 +89,24 @@ describe("resolveCompanyLocation", () => {
     expect(out.source).toBe("role-specific");
   });
 
-  it("falls back to a generic role coord when nothing better exists", () => {
+  it("treats generic Vienna city centroids as unresolved instead of pinning them on a fake spot", () => {
     const roles = [
       { company: "Epsilon", lat: 48.1857192, lng: 16.4221587, address: "Vienna" },
     ];
     const out = resolveCompanyLocation(roles, {}, {});
-    expect(out.lat).toBe(48.1857192);
-    expect(out.source).toBe("role-generic");
+    expect(out.lat).toBeNull();
+    expect(out.lng).toBeNull();
+    expect(out.address).toBe("Vienna");
+    expect(out.source).toBe("unresolved");
+  });
+
+  it("ignores generic Vienna city centroids even if present in cache", () => {
+    const roles = [{ company: "Zeta", lat: null, lng: null }];
+    const cache = { zeta: { lat: 48.1822872, lng: 16.3923295, address: "Wien, W, AT" } };
+    const out = resolveCompanyLocation(roles, cache, {});
+    expect(out.lat).toBeNull();
+    expect(out.lng).toBeNull();
+    expect(out.source).toBe("unresolved");
   });
 
   it("matches case-insensitively against cache keys", () => {

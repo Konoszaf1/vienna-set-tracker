@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useMemo } from "react";
 import { DEFAULT_HOME, DEFAULT_HOME_ADDRESS } from "../constants";
+import { isGenericViennaCoord } from "../utils/companyLocation";
 import { escapeHtml } from "../utils/escape";
 import { MAP_STYLES, mapTileConfig } from "../utils/mapTiles";
 import { TRACK_BY_ID, resolveCompanyTracks } from "../utils/roleTrack";
@@ -72,7 +73,7 @@ export default function MapView({
     const unmapped = [];
     const remote = [];
     for (const c of companies) {
-      if (c.lat != null && c.lng != null) {
+      if (c.lat != null && c.lng != null && !isGenericViennaCoord(c.lat, c.lng)) {
         const km = commuteMap?.[c.id]?.distanceKm ?? haversine(home[0], home[1], c.lat, c.lng);
         if (radiusKm == null || km <= radiusKm) {
           mapped.push({ ...c, _distanceKm: km });

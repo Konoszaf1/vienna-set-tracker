@@ -27,7 +27,7 @@ function cacheLookup(cache, name) {
 
   for (const key of [...new Set(keys)]) {
     const hit = cache[key];
-    if (hit && hit.lat != null && hit.lng != null) {
+    if (hit && hit.lat != null && hit.lng != null && !isGenericViennaCoord(hit.lat, hit.lng)) {
       return { lat: hit.lat, lng: hit.lng, address: hit.address || null };
     }
   }
@@ -35,7 +35,11 @@ function cacheLookup(cache, name) {
   const normalized = normalizeCompanyName(name);
   if (normalized) {
     for (const [cacheKey, hit] of Object.entries(cache)) {
-      if (normalizeCompanyName(cacheKey) === normalized && hit?.lat != null && hit?.lng != null) {
+      if (
+        normalizeCompanyName(cacheKey) === normalized
+        && hit?.lat != null && hit?.lng != null
+        && !isGenericViennaCoord(hit.lat, hit.lng)
+      ) {
         return { lat: hit.lat, lng: hit.lng, address: hit.address || null };
       }
     }
@@ -76,7 +80,8 @@ export function resolveCompanyLocation(roles, locationsCache, manualOverrides) {
 
   const generic = roles.find(r => r.lat != null && r.lng != null);
   if (generic) {
-    return { lat: generic.lat, lng: generic.lng, address: generic.address || null, source: "role-generic" };
+    // Do not pin generic Vienna city centroids onto the map as fake offices.
+    return { lat: null, lng: null, address: generic.address || null, source: "unresolved" };
   }
 
   return { lat: null, lng: null, address: null, source: "unresolved" };

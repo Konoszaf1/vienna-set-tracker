@@ -20,6 +20,7 @@ import { parse } from "node-html-parser";
 import { deriveJobCompany, isRemoteRole } from "../src/utils/jobCompany.js";
 import { normalizeCompanyName } from "../src/utils/normalizeCompany.js";
 import { writeJsonAtomic } from "./atomicJson.mjs";
+import { validatePublicHttpsUrl } from "./enrichCompanyIntel.mjs";
 import { datasetHash } from "./jobLifecycle.mjs";
 
 const USER_AGENT =
@@ -28,8 +29,32 @@ const USER_AGENT =
 const JOBS_PATH = "public/jobs.json";
 const CACHE_PATH = "public/company-locations.json";
 const MANUAL_LOCATIONS_PATH = "public/company-locations-manual.json";
+const AUTO_INTEL_PATH = "public/company-intel-auto.json";
 const MISS_RETRY_DAYS = 30;
 const ADDRESS_DISCOVERY_RESULT_LIMIT = 6;
+
+// Generic geographic/industry words that must never be used alone as a Nominatim query
+const GENERIC_FIRST_WORDS = new Set([
+  "austrian", "austria", "österreichische", "österreichischer", "österreichisches",
+  "wiener", "vienna", "wien", "german", "european", "international", "global",
+  "national", "federal", "united", "software", "digital", "systems", "solutions",
+  "services", "service", "tech", "technology", "technologies", "senior", "quality",
+  "smart", "cloud", "data", "media", "bank", "first", "group", "holding",
+  "consulting", "partners", "capital", "energy", "mobile", "direct", "open",
+  "future", "next", "prime", "core", "talent", "career", "careers", "people",
+  "human", "business", "corporate", "enterprise", "management", "financial",
+  "medical", "health", "online", "virtual", "remote", "secure", "security",
+  "cyber", "central", "general", "public", "private", "smart", "modern",
+  "innovative", "creative", "advanced", "applied", "pro", "all",
+]);
+
+const VIENNA_DISTRICT_NAMES = new Set([
+  "innere stadt", "leopoldstadt", "landstraße", "landstrasse", "wieden",
+  "margareten", "mariahilf", "neubau", "josefstadt", "alsergrund", "favoriten",
+  "simmering", "meidling", "hietzing", "penzing", "rudolfsheim-fünfhaus",
+  "rudolfsheim-fuenfhaus", "ottakring", "hernals", "währing", "waehring",
+  "döbling", "doebling", "brigittenau", "floridsdorf", "donaustadt", "liesing",
+]);
 
 const SEARCH_RESULT_BLOCKLIST = [
   "duckduckgo.com",
@@ -61,6 +86,29 @@ function isGenericCoord(lat, lng) {
   );
 }
 
+const STREET_HINT_RE = /(?:strasse|straße|str\.|gasse|platz|weg|allee|ring|kai|zeile|markt|gürtel|guertel|damm|promenade|ufer|bogen|steige|campus|\bam\s+\p{L})/iu;
+
+function isDistrictOnlyAddress(address) {
+  if (!address) return true;
+  const compact = String(address).trim();
+  if (!compact) return true;
+  if (STREET_HINT_RE.test(compact)) return false;
+  const cleaned = compact
+    .toLowerCase()
+    .replace(/\b(?:a-)?1\d{3}\b/g, "")
+    .replace(/\b(?:wien|vienna|austria|österreich|at|w|\d+\.\s*bezirk)\b/gi, "")
+    .replace(/[,;/|()-]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  return !cleaned || VIENNA_DISTRICT_NAMES.has(cleaned);
+}
+
+function isSpecificJobLocation(job) {
+  if (isGenericCoord(job?.lat, job?.lng)) return false;
+  if (isDistrictOnlyAddress(job?.address)) return false;
+  return true;
+}
+
 function isInVienna(lat, lng) {
   return (
     lat >= VIENNA_BOUNDS.latMin && lat <= VIENNA_BOUNDS.latMax &&
@@ -69,7 +117,7 @@ function isInVienna(lat, lng) {
 }
 
 function isUsableLocation(entry) {
-  return entry?.lat != null && entry?.lng != null;
+  return entry?.lat != null && entry?.lng != null && !isGenericCoord(entry.lat, entry.lng);
 }
 
 function locationCacheKeys(companyNames) {
@@ -133,19 +181,50 @@ function applyLocation(companyJobList, location) {
   }
 }
 
+function distinctiveTokens(companyNames) {
+  const tokens = [];
+  for (const name of companyNames) {
+    const normalized = normalizeCompanyName(name);
+    for (const raw of normalized.split(/\s+/)) {
+      const token = raw.replace(/^[^a-zäöüß0-9]+|[^a-zäöüß0-9]+$/gi, "").toLowerCase();
+      if (token.length >= 3 && !GENERIC_FIRST_WORDS.has(token)) {
+        tokens.push(token);
+      }
+    }
+  }
+  return [...new Set(tokens)];
+}
+
 function companyQueryVariants(companyNames) {
   const variants = [];
 
   for (const name of companyNames) {
     const normalized = normalizeCompanyName(name);
-    const firstWord = normalized.split(/\s+/)[0] || "";
+    const words = normalized.split(/\s+/).filter(Boolean);
+    const firstWord = words[0] || "";
 
     variants.push(name);
     variants.push(normalized);
-    if (firstWord.length >= 4) variants.push(firstWord);
+    if (
+      firstWord.length >= 4
+      && !GENERIC_FIRST_WORDS.has(firstWord.toLowerCase())
+      && words.length <= 3
+    ) {
+      variants.push(firstWord);
+    }
   }
 
   return [...new Set(variants.map(v => v.trim()).filter(v => v.length >= 3))];
+}
+
+function matchesNominatimResult(result, companyNames) {
+  const haystack = `${result?.name || ""} ${result?.display_name || ""}`.toLowerCase();
+  const tokens = distinctiveTokens(companyNames);
+  if (tokens.length === 0) {
+    const normalizedNames = companyNames.map(normalizeCompanyName).filter(Boolean);
+    return normalizedNames.some(n => haystack.includes(n));
+  }
+  return tokens.some(token => haystack.includes(token));
 }
 
 function decodeDuckDuckGoHref(href) {
@@ -196,11 +275,13 @@ function extractViennaAddressFromText(text) {
     .replace(/\s*\n\s*/g, "\n")
     .trim();
 
+  const streetSuffix = "(?:strasse|straße|str\\.|gasse|platz|weg|allee|ring|kai|zeile|markt|gürtel|damm|promenade|ufer)";
+  const streetBody = `(?:[A-ZÄÖÜ][\\p{L} .'-]+${streetSuffix}|Am\\s+[A-ZÄÖÜ][\\p{L} .'-]+)\\s+\\d+[A-Za-z0-9/ .-]*`;
   const patterns = [
-    /([A-ZÄÖÜ][\p{L} .'-]+(?:strasse|straße|gasse|platz|weg|allee|ring|kai|zeile|markt)\s+\d+[A-Za-z0-9/ .-]*,\s*(?:A-)?1\d{3}\s+Wien)/iu,
-    /((?:A-)?1\d{3}\s+Wien,\s*[A-ZÄÖÜ][\p{L} .'-]+(?:strasse|straße|gasse|platz|weg|allee|ring|kai|zeile|markt)\s+\d+[A-Za-z0-9/ .-]*)/iu,
-    /([A-ZÄÖÜ][\p{L} .'-]+(?:strasse|straße|gasse|platz|weg|allee|ring|kai|zeile|markt)\s+\d+[A-Za-z0-9/ .-]*\n(?:A-)?1\d{3}\s+Wien)/iu,
-    /((?:A-)?1\d{3}\s+Wien\n[A-ZÄÖÜ][\p{L} .'-]+(?:strasse|straße|gasse|platz|weg|allee|ring|kai|zeile|markt)\s+\d+[A-Za-z0-9/ .-]*)/iu,
+    new RegExp(`(${streetBody},\\s*(?:A-)?1\\d{3}\\s+(?:Wien|Vienna))`, "iu"),
+    new RegExp(`((?:A-)?1\\d{3}\\s+(?:Wien|Vienna),\\s*${streetBody})`, "iu"),
+    new RegExp(`(${streetBody}\\n(?:A-)?1\\d{3}\\s+(?:Wien|Vienna))`, "iu"),
+    new RegExp(`((?:A-)?1\\d{3}\\s+(?:Wien|Vienna)\\n${streetBody})`, "iu"),
   ];
 
   for (const pattern of patterns) {
@@ -258,15 +339,39 @@ async function searchCompanyPages(companyNames) {
     .map(item => item.candidate);
 }
 
-async function discoverCompanyAddress(companyNames) {
+async function discoverAddressFromWebsite(websiteOrigin) {
+  const checked = await validatePublicHttpsUrl(websiteOrigin);
+  if (!checked.ok) return null;
+  const paths = ["/impressum", "/de/impressum", "/at/impressum", "/kontakt", "/contact", "/imprint", "/"];
+  for (const path of paths) {
+    try {
+      const candidate = `${checked.origin}${path}`;
+      const html = await fetchText(candidate);
+      if (!html) continue;
+      const address = extractViennaAddressFromText(stripHtmlToText(html));
+      if (address) return { address, sourceUrl: candidate };
+    } catch {
+      // Try next standard Impressum/contact path.
+    }
+  }
+  return null;
+}
+
+async function discoverCompanyAddress(companyNames, websiteOrigin = null) {
+  if (websiteOrigin) {
+    const direct = await discoverAddressFromWebsite(websiteOrigin);
+    if (direct) return direct;
+  }
   try {
     const pages = await searchCompanyPages(companyNames);
     for (const pageUrl of pages) {
-      const html = await fetchText(pageUrl);
+      const safe = await validatePublicHttpsUrl(pageUrl);
+      if (!safe.ok) continue;
+      const html = await fetchText(safe.url);
       if (!html) continue;
 
       const address = extractViennaAddressFromText(stripHtmlToText(html));
-      if (address) return { address, sourceUrl: pageUrl };
+      if (address) return { address, sourceUrl: safe.url };
 
       await new Promise(r => setTimeout(r, 500));
     }
@@ -331,10 +436,11 @@ async function searchCompanyLocation(companyNames) {
       for (const r of results) {
         const lat = parseFloat(r.lat);
         const lng = parseFloat(r.lon);
-        if (!isInVienna(lat, lng)) continue;
+        if (!isInVienna(lat, lng) || isGenericCoord(lat, lng)) continue;
         // Skip if result is itself a generic city/state-level match
-        if (["city", "state", "country", "county"].includes(r.type)) continue;
+        if (["city", "state", "country", "county", "suburb", "city_district"].includes(r.type)) continue;
         if (r.class === "boundary" || r.class === "place") continue;
+        if (!matchesNominatimResult(r, companyNames)) continue;
 
         const addr = r.address || {};
         const road = addr.road || "";
@@ -384,6 +490,11 @@ async function main() {
     try { manualLocations = JSON.parse(readFileSync(MANUAL_LOCATIONS_PATH, "utf-8")); } catch { /* ignore corrupt manual overlay */ }
   }
 
+  let autoIntel = {};
+  if (existsSync(AUTO_INTEL_PATH)) {
+    try { autoIntel = JSON.parse(readFileSync(AUTO_INTEL_PATH, "utf-8")); } catch { /* ignore corrupt intel cache */ }
+  }
+
   // Group jobs by the same normalized company key used by the frontend.
   const companyJobs = new Map();
   for (const job of jobs) {
@@ -408,14 +519,23 @@ async function main() {
       continue;
     }
 
-    // Check if any job in this group already has a specific (non-generic) location
-    const specific = companyJobList.find(j => !isGenericCoord(j.lat, j.lng));
+    // Clear any generic city-centroid placeholder coordinates on jobs before resolution
+    for (const j of companyJobList) {
+      if (isGenericCoord(j.lat, j.lng)) {
+        j.lat = null;
+        j.lng = null;
+      }
+    }
+
+    // Check if any job in this group already has a real street-level location
+    const specific = companyJobList.find(isSpecificJobLocation);
     if (specific) {
       rememberLocation(cache, cacheKeys, {
         lat: specific.lat,
         lng: specific.lng,
         address: specific.address || null,
       });
+      applyLocation(companyJobList, specific);
       alreadyGood++;
       continue;
     }
@@ -428,9 +548,9 @@ async function main() {
       continue;
     }
 
-    // Check cache first
+    // Check cache first (ignoring district-only cached centroids so we can upgrade them)
     const cachedLocation = findCachedLocation(cache, cacheKeys);
-    if (cachedLocation) {
+    if (cachedLocation && !isDistrictOnlyAddress(cachedLocation.address)) {
       rememberLocation(cache, cacheKeys, cachedLocation);
       applyLocation(companyJobList, cachedLocation);
       cached++;
@@ -442,7 +562,11 @@ async function main() {
       continue;
     }
 
-    // Search Nominatim
+    const websiteOrigin = companyJobList.find(j => j.companyWebsite)?.companyWebsite
+      || autoIntel[key]?.website
+      || null;
+
+    // Search Nominatim first, then direct company website Impressum, then web search
     console.log(`  Searching: ${names.join(" / ")} ...`);
     const result = await searchCompanyLocation(names);
 
@@ -452,7 +576,7 @@ async function main() {
       console.log(`    Found: ${result.address} (${result.lat.toFixed(5)}, ${result.lng.toFixed(5)})`);
       resolved++;
     } else {
-      const address = await discoverCompanyAddress(names);
+      const address = await discoverCompanyAddress(names, websiteOrigin);
       const addressLocation = address ? await geocodeAddress(address.address) : null;
       if (addressLocation) {
         rememberLocation(cache, cacheKeys, addressLocation);
@@ -492,6 +616,8 @@ export {
   companyQueryVariants,
   decodeDuckDuckGoHref,
   extractViennaAddressFromText,
+  isDistrictOnlyAddress,
+  matchesNominatimResult,
   scoreCandidateUrl,
 };
 

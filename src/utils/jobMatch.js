@@ -1,4 +1,5 @@
 import { haversine } from "./mapHelpers";
+import { isGenericViennaCoord } from "./companyLocation";
 import { ageInDays, listingDate } from "./listingRecency";
 import { buildTransitionBridge, resolveCompanyTracks } from "./roleTrack";
 
@@ -20,7 +21,7 @@ export function computeCommuteInfo(company, home) {
       tier: "remote",
     };
   }
-  if (!home || company?.lat == null || company?.lng == null) {
+  if (!home || company?.lat == null || company?.lng == null || isGenericViennaCoord(company.lat, company.lng)) {
     return null;
   }
   const distanceKm = haversine(home[0], home[1], company.lat, company.lng);

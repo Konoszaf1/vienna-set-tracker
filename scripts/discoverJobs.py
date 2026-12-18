@@ -434,11 +434,41 @@ def atomic_write_json(path: Path, value) -> None:
     temporary.replace(path)
 
 
+GENERIC_VIENNA_POINTS = (
+    (48.1857192, 16.4221587),
+    (48.1822872, 16.3923295),
+    (48.2083537, 16.3725042),
+)
+
+
+def is_generic_vienna_address(address: str | None) -> bool:
+    """True when an address only names Vienna/Austria without a street or district."""
+    if not address:
+        return True
+    tokens = [
+        token for token in re.split(r"[\s,;/|()-]+", str(address).strip().lower())
+        if token
+    ]
+    return not tokens or all(
+        token in {"wien", "vienna", "w", "at", "aut", "austria", "österreich", "osterreich"}
+        for token in tokens
+    )
+
+
+def is_generic_vienna_coord(lat: float | None, lng: float | None) -> bool:
+    if lat is None or lng is None:
+        return True
+    return any(abs(lat - glat) < 0.001 and abs(lng - glng) < 0.001 for glat, glng in GENERIC_VIENNA_POINTS)
+
+
 def geocode(address: str, cache: dict):
     """Geocode via Nominatim with cache.  Returns (lat, lng) or (None, None)."""
+    if is_generic_vienna_address(address):
+        return None, None
     key = address.lower().strip()
     if key in cache:
-        return cache[key].get("lat"), cache[key].get("lng")
+        lat, lng = cache[key].get("lat"), cache[key].get("lng")
+        return (None, None) if is_generic_vienna_coord(lat, lng) else (lat, lng)
     try:
         q = urllib.parse.quote(f"{address}, Vienna, Austria")
         url = (
@@ -450,8 +480,8 @@ def geocode(address: str, cache: dict):
             data = json.loads(resp.read())
         if data:
             lat, lng = float(data[0]["lat"]), float(data[0]["lon"])
-            # Vienna bounding-box sanity check
-            if 48.12 <= lat <= 48.33 and 16.18 <= lng <= 16.58:
+            # Vienna bounding-box sanity check (and reject generic city centroids)
+            if 48.12 <= lat <= 48.33 and 16.18 <= lng <= 16.58 and not is_generic_vienna_coord(lat, lng):
                 cache[key] = {"lat": lat, "lng": lng}
                 return lat, lng
     except Exception as e:
@@ -603,7 +633,8 @@ def main():
             # Normalise address
             addr = location or "Wien"
             addr = re.sub(r",?\s*Austria$", "", addr, flags=re.IGNORECASE)
-            addr = re.sub(r"^Vienna$", "Wien", addr, flags=re.IGNORECASE)
+            if is_generic_vienna_address(addr):
+                addr = "Wien"
 
             discovered.append({
                 "url": url,
@@ -643,7 +674,7 @@ def main():
     print(f"Discovered {len(discovered)} jobs across {', '.join(SITES)}")
 
     # --- Geocode -----------------------------------------------------------
-    to_geocode = [j for j in discovered if j["address"] and j["address"] != "Wien"]
+    to_geocode = [j for j in discovered if not is_generic_vienna_address(j["address"])]
     if to_geocode:
         print(f"\nGeocoding {len(to_geocode)} addresses ...")
         ok = 0

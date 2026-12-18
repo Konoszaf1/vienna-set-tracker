@@ -3,6 +3,8 @@ import {
   companyQueryVariants,
   decodeDuckDuckGoHref,
   extractViennaAddressFromText,
+  isDistrictOnlyAddress,
+  matchesNominatimResult,
   scoreCandidateUrl,
 } from "./geocodeCompanies.mjs";
 
@@ -30,5 +32,30 @@ describe("geocodeCompanies helpers", () => {
   it("prioritizes contact and impressum pages over generic URLs", () => {
     expect(scoreCandidateUrl("https://acme.at/impressum/", ["Acme GmbH"]))
       .toBeGreaterThan(scoreCandidateUrl("https://jobs.example.com/acme", ["Acme GmbH"]));
+  });
+
+  it("never emits generic single-word geographic or industry terms as Nominatim queries", () => {
+    expect(companyQueryVariants(["Austrian Federal Computing Centre"])).not.toContain("austrian");
+    expect(companyQueryVariants(["Österreichische Lotterien"])).not.toContain("österreichische");
+    expect(companyQueryVariants(["Software Daten Service GmbH"])).not.toContain("software");
+  });
+
+  it("rejects Nominatim results that do not match distinctive company tokens", () => {
+    expect(matchesNominatimResult(
+      { name: "Universitätsring 2", display_name: "Universitätsring 2, Innere Stadt, Wien" },
+      ["Austrian Federal Computing Centre"]
+    )).toBe(false);
+    expect(matchesNominatimResult(
+      { name: "Dynatrace", display_name: "Dynatrace, Am Europlatz 2, 1120 Wien" },
+      ["Dynatrace Austria GmbH"]
+    )).toBe(true);
+  });
+
+  it("identifies district-only Vienna addresses vs street addresses", () => {
+    expect(isDistrictOnlyAddress("Leopoldstadt, 1020 Wien")).toBe(true);
+    expect(isDistrictOnlyAddress("Innere Stadt, Vienna")).toBe(true);
+    expect(isDistrictOnlyAddress("Wien")).toBe(true);
+    expect(isDistrictOnlyAddress("Am Hauptbahnhof 2, 1100 Wien")).toBe(false);
+    expect(isDistrictOnlyAddress("Rennweg 97-99, 1030 Wien")).toBe(false);
   });
 });

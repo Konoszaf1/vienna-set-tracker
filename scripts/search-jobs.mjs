@@ -663,8 +663,15 @@ async function geocodeJobs(jobs, cachePath) {
       continue;
     }
 
-    // Skip bare "Wien" — too generic to geocode meaningfully
-    if (!job.address || job.address === "Wien") {
+    // Skip bare city-only Vienna strings — too generic to geocode meaningfully
+    const addrTokens = String(job.address || "")
+      .toLowerCase()
+      .split(/[\s,;/|()-]+/)
+      .filter(Boolean);
+    const isCityOnly = addrTokens.length === 0 || addrTokens.every(t =>
+      ["wien", "vienna", "w", "at", "aut", "austria", "österreich", "osterreich"].includes(t)
+    );
+    if (isCityOnly) {
       job.lat = null;
       job.lng = null;
       continue;

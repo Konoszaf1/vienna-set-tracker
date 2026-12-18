@@ -24,8 +24,9 @@ describe("computeCommuteInfo", () => {
     expect(outer.tier).toBe("outer");
   });
 
-  it("returns null when coordinates are missing", () => {
+  it("returns null when coordinates are missing or generic Vienna centroids", () => {
     expect(computeCommuteInfo({ lat: null, lng: null }, home)).toBeNull();
+    expect(computeCommuteInfo({ lat: 48.1857192, lng: 16.4221587 }, home)).toBeNull();
   });
 });
 

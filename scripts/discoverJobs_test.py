@@ -342,6 +342,13 @@ class TrackClassificationTests(unittest.TestCase):
         self.assertEqual(discovery.validate_title("QA Engineer - Freelancer")[0], False)
         self.assertEqual(discovery.validate_title("Software Developer - Odoo / Python")[0], False)
 
+    def test_detects_generic_city_only_vienna_addresses(self):
+        for addr in ["Wien", "Vienna", "Vienna, Vienna", "Wien, W, AT", "Vienna, Austria", ""]:
+            self.assertTrue(discovery.is_generic_vienna_address(addr), addr)
+            self.assertEqual(discovery.geocode(addr, {}), (None, None))
+        self.assertFalse(discovery.is_generic_vienna_address("Leopoldstadt, 1020 Wien"))
+        self.assertFalse(discovery.is_generic_vienna_address("Am Hauptbahnhof 2, 1100 Wien"))
+
 
 if __name__ == "__main__":
     unittest.main()
