@@ -4,6 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { archiveClosedJobs } from "./jobArchive.mjs";
 import {
+  canonicalizeFeed,
   canonicalizeTechStack,
   canonicalizeUrl,
   datasetHash,
@@ -11,6 +12,7 @@ import {
   reconcileJobs,
   stableJobId,
 } from "./jobLifecycle.mjs";
+import { validateFeed } from "./validateFeed.mjs";
 
 const NOW = "2026-08-14T10:00:00.000Z";
 const job = (overrides = {}) => ({
@@ -162,5 +164,76 @@ describe("job lifecycle", () => {
     } finally {
       rmSync(directory, { recursive: true, force: true });
     }
+  });
+
+  it("canonicalizeFeed deduplicates IDs/URLs and sanitizes malformed external metadata so validateFeed passes", () => {
+    const dirty = {
+      lastUpdated: NOW,
+      lastFullySuccessfulAt: NOW,
+      count: 99,
+      datasetHash: "stale-hash",
+      jobs: [
+        // Duplicate ID across two URLs (the REWE/Indeed cross-board pattern)
+        job({
+          id: "job-indeed-dup1",
+          url: "https://at.indeed.com/viewjob?jk=other",
+          publishedAt: "2026-08-10T00:00:00.000Z",
+          publishedAtConfidence: "invalid-confidence",
+          advertisedSalaryMin: 70_000,
+          advertisedSalaryMax: 50_000,
+          advertisedSalaryCurrency: "EUR",
+          advertisedSalaryPeriod: "year",
+          advertisedSalaryKind: "minimum",
+          lat: 48.2,
+          lng: null,
+          langReq: "invalid-lang",
+          track: "bogus-track",
+        }),
+        job({
+          id: "job-indeed-dup1",
+          url: "https://at.indeed.com/viewjob?jk=dup1",
+          source: "jobspy-indeed",
+          techStack: ["Python"],
+        }),
+        // Future publication date + non-EUR salary + out-of-range coords
+        job({
+          id: "job-future-1",
+          url: "https://www.karriere.at/jobs/999",
+          company: "Future GmbH",
+          title: "SDET",
+          publishedAt: "2027-01-01T00:00:00.000Z",
+          publishedAtConfidence: "high",
+          advertisedSalaryMin: 80_000,
+          advertisedSalaryCurrency: "USD",
+          advertisedSalaryPeriod: "year",
+          advertisedSalaryKind: "minimum",
+          lat: 120,
+          lng: 16.3,
+        }),
+        // Malformed rows that must be dropped rather than failing the whole feed
+        { id: "job-http", url: "http://insecure.example/1", title: "SDET", company: "Bad", source: "x" },
+        { id: "job-no-company", url: "https://ok.example/2", title: "SDET", company: "", source: "x" },
+      ],
+    };
+
+    const { data, dropped, deduplicated } = canonicalizeFeed(dirty, { now: new Date(NOW) });
+    expect(dropped).toBe(2);
+    expect(deduplicated).toBe(1);
+    expect(data.count).toBe(2);
+    expect(validateFeed(data, { now: new Date(NOW) })).toEqual([]);
+
+    const merged = data.jobs.find(j => j.id === "job-indeed-dup1");
+    expect(merged.urlAliases).toEqual(expect.arrayContaining([
+      "https://at.indeed.com/viewjob?jk=other",
+      "https://at.indeed.com/viewjob?jk=dup1",
+    ]));
+    expect(merged.advertisedSalaryMax).toBeNull();
+    expect(merged.lat).toBeNull();
+    expect(merged.lng).toBeNull();
+    expect(merged.publishedAtConfidence).toBe("medium");
+
+    const future = data.jobs.find(j => j.id === "job-future-1");
+    expect(future.publishedAt).toBeUndefined();
+    expect(future.advertisedSalaryMin).toBeUndefined();
   });
 });

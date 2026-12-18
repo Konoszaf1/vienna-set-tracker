@@ -12,23 +12,24 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-24.04
+    timeout-minutes: 30
     permissions:
       contents: write
     outputs:
       revision: ${{ steps.commit.outputs.revision }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
 
       - run: npm ci
 
       - name: Cache Playwright browsers
         id: pw-cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/ms-playwright
           key: pw-chromium-ubuntu-24.04-${{ hashFiles('package-lock.json') }}
@@ -46,7 +47,7 @@ jobs:
         run: node scripts/search-jobs.mjs
 
       # --- Python tooling (used by discover, ratings, and verify) ---
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v10.4.2
 
       - name: Set up Python venv
         run: |
@@ -88,7 +89,8 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "chore: daily job search update $(date +'%Y-%m-%d')"
-            git push
+            git pull --rebase origin main
+            git push || (git pull --rebase origin main && git push)
           fi
           echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 

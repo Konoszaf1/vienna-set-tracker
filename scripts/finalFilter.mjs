@@ -7,7 +7,7 @@
 import { readFileSync } from "fs";
 import { pathToFileURL } from "url";
 import { writeJsonAtomic } from "./atomicJson.mjs";
-import { datasetHash } from "./jobLifecycle.mjs";
+import { canonicalizeFeed } from "./jobLifecycle.mjs";
 import { classifyJob } from "./jobValidator.mjs";
 
 export function filterFeed(data) {
@@ -22,9 +22,8 @@ export function filterFeed(data) {
       return { ...j, track: j.track || track };
     })
     .filter(Boolean);
-  data.count = data.jobs.length;
-  if (data.datasetHash) data.datasetHash = datasetHash(data.jobs);
-  return { data, removed: before - data.jobs.length };
+  const { data: canonical } = canonicalizeFeed(data);
+  return { data: canonical, removed: before - canonical.jobs.length };
 }
 
 function main() {

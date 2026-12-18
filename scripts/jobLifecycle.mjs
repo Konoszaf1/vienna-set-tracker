@@ -246,3 +246,135 @@ export function datasetHash(jobs) {
   }));
   return createHash("sha256").update(JSON.stringify(stable)).digest("hex");
 }
+
+const VALID_LANGUAGES = new Set(["en", "de-basic", "de-fluent", "unknown"]);
+const VALID_TRACKS = new Set(["sdet", "ai-eng", "swe-python", "swe-platform"]);
+const VALID_DATE_CONFIDENCE = new Set(["high", "medium", "low"]);
+const VALID_SALARY_KINDS = new Set(["range", "minimum"]);
+
+function sanitizeJob(raw, nowDate, fallbackTimestamp) {
+  const nowIso = nowDate.toISOString();
+  const job = hydrateJob(raw, { now: nowIso, observed: false, fallbackFirstSeen: fallbackTimestamp });
+
+  for (const field of ["id", "url", "title", "company", "source"]) {
+    if (!String(job[field] || "").trim()) return null;
+  }
+  try {
+    if (new URL(job.url).protocol !== "https:") return null;
+  } catch {
+    return null;
+  }
+
+  if (!VALID_LANGUAGES.has(job.langReq)) job.langReq = "unknown";
+  if (job.track != null && !VALID_TRACKS.has(job.track)) delete job.track;
+  if (!Array.isArray(job.techStack)) job.techStack = [];
+
+  if (job.publishedAt) {
+    const published = new Date(job.publishedAt);
+    if (Number.isNaN(published.getTime()) || published.getTime() > nowDate.getTime() + 86_400_000) {
+      delete job.publishedAt;
+      delete job.publishedAtSource;
+      delete job.publishedAtConfidence;
+    } else if (!VALID_DATE_CONFIDENCE.has(job.publishedAtConfidence)) {
+      job.publishedAtConfidence = "medium";
+    }
+  }
+
+  const salaryMin = job.advertisedSalaryMin;
+  const salaryMax = job.advertisedSalaryMax;
+  if (salaryMin != null || salaryMax != null) {
+    const validMin = typeof salaryMin === "number" && Number.isFinite(salaryMin) && salaryMin > 0;
+    const validMax = salaryMax == null || (typeof salaryMax === "number" && Number.isFinite(salaryMax) && salaryMax > 0);
+    if (!validMin || !validMax || job.advertisedSalaryCurrency !== "EUR" || job.advertisedSalaryPeriod !== "year") {
+      delete job.advertisedSalaryMin;
+      delete job.advertisedSalaryMax;
+      delete job.advertisedSalaryCurrency;
+      delete job.advertisedSalaryPeriod;
+      delete job.advertisedSalaryKind;
+      delete job.advertisedSalarySource;
+    } else {
+      if (salaryMax != null && salaryMax < salaryMin) {
+        if (job.advertisedSalaryKind === "range") {
+          job.advertisedSalaryMin = salaryMax;
+          job.advertisedSalaryMax = salaryMin;
+        } else {
+          job.advertisedSalaryMax = null;
+        }
+      }
+      if (!VALID_SALARY_KINDS.has(job.advertisedSalaryKind)) {
+        job.advertisedSalaryKind = job.advertisedSalaryMax != null ? "range" : "minimum";
+      }
+    }
+  }
+
+  const validCoords = typeof job.lat === "number" && Number.isFinite(job.lat)
+    && typeof job.lng === "number" && Number.isFinite(job.lng)
+    && job.lat >= -90 && job.lat <= 90 && job.lng >= -180 && job.lng <= 180;
+  if (!validCoords) {
+    job.lat = null;
+    job.lng = null;
+  }
+
+  return job;
+}
+
+/**
+ * Single canonical feed normalizer run before persistence/validation.
+ * Deduplicates by stable ID and canonical URL across all pipeline stages,
+ * sanitizes untrusted external per-job metadata, and updates count + datasetHash.
+ */
+export function canonicalizeFeed(data, { now = new Date() } = {}) {
+  const nowDate = now instanceof Date ? now : new Date(now);
+  const nowIso = nowDate.toISOString();
+  const fallbackTimestamp = data?.lastUpdated || nowIso;
+  const byId = new Map();
+  const byUrl = new Map();
+  const jobs = [];
+  let dropped = 0;
+  let deduplicated = 0;
+
+  for (const raw of Array.isArray(data?.jobs) ? data.jobs : []) {
+    const clean = sanitizeJob(raw, nowDate, fallbackTimestamp);
+    if (!clean) {
+      dropped++;
+      continue;
+    }
+    const existing = byId.get(clean.id) || byUrl.get(clean.url);
+    if (existing) {
+      const merged = mergeJobs(existing, clean, existing.lastSeenAt || nowIso);
+      merged.id = existing.id;
+      merged.lastSeenAt = earlierTimestamp(existing.lastSeenAt, clean.lastSeenAt) === existing.lastSeenAt
+        ? (clean.lastSeenAt || existing.lastSeenAt)
+        : existing.lastSeenAt;
+      Object.assign(existing, merged);
+      byId.set(existing.id, existing);
+      for (const alias of [existing.url, ...(existing.urlAliases || [])]) {
+        if (alias) byUrl.set(canonicalizeUrl(alias), existing);
+      }
+      deduplicated++;
+    } else {
+      jobs.push(clean);
+      byId.set(clean.id, clean);
+      for (const alias of [clean.url, ...(clean.urlAliases || [])]) {
+        if (alias) byUrl.set(canonicalizeUrl(alias), clean);
+      }
+    }
+  }
+
+  jobs.sort((a, b) =>
+    String(a.company).localeCompare(String(b.company))
+    || String(a.title).localeCompare(String(b.title))
+    || String(a.id).localeCompare(String(b.id))
+  );
+
+  return {
+    data: {
+      ...data,
+      jobs,
+      count: jobs.length,
+      datasetHash: datasetHash(jobs),
+    },
+    dropped,
+    deduplicated,
+  };
+}

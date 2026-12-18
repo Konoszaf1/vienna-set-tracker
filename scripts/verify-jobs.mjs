@@ -13,7 +13,7 @@ import { fileURLToPath } from "url";
 import { chromium } from "@playwright/test";
 import { writeJsonAtomic } from "./atomicJson.mjs";
 import { archiveClosedJobs } from "./jobArchive.mjs";
-import { datasetHash, hydrateJob } from "./jobLifecycle.mjs";
+import { canonicalizeFeed, hydrateJob } from "./jobLifecycle.mjs";
 
 const USER_AGENT =
   "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 " +
@@ -243,11 +243,13 @@ async function main() {
   }
 
   data.jobs = checked;
-  data.count = data.jobs.length;
   data.lastVerified = checkedAt;
-  data.datasetHash = datasetHash(data.jobs);
-  data.sourceHealth = {
-    ...(data.sourceHealth || {}),
+  const { data: canonical, dropped, deduplicated } = canonicalizeFeed(data, { now: new Date(checkedAt) });
+  if (dropped > 0 || deduplicated > 0) {
+    console.warn(`Canonicalized feed: merged ${deduplicated} duplicate(s), dropped ${dropped} malformed listing(s)`);
+  }
+  canonical.sourceHealth = {
+    ...(canonical.sourceHealth || {}),
     verification: {
       status: errored.length > 0 || probation.length > 0 ? "partial" : "healthy",
       checkedAt,
@@ -258,7 +260,7 @@ async function main() {
     },
   };
   archiveClosedJobs(dead, checkedAt);
-  writeJsonAtomic(path, data);
+  writeJsonAtomic(path, canonical);
 
   if (dead.length > 0) {
     console.log(`Updated ${path} (removed ${dead.length} dead listings)`);

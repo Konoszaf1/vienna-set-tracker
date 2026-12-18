@@ -84,42 +84,55 @@ const DEVJOBS_PAGE_DELAY_MS = 1000;
 
 async function fetchSearch({ slug, label }) {
   const url = `https://www.karriere.at/jobs/${slug}`;
-  try {
-    const res = await fetch(url, {
-      headers: { "User-Agent": USER_AGENT },
-      signal: AbortSignal.timeout(15000),
-    });
-    if (!res.ok) {
-      console.error(`  HTTP ${res.status} for ${slug}`);
-      return { jobs: [], complete: false, error: `HTTP ${res.status}` };
-    }
-    const html = await res.text();
-    const root = parse(html);
-    const items = root.querySelectorAll(".m-jobsListItem");
-
-    const jobs = [];
-    for (const item of items) {
-      const titleLink = item.querySelector(".m-jobsListItem__titleLink");
-      const companyEl = item.querySelector(".m-jobsListItem__companyName");
-      if (!titleLink) continue;
-
-      const rawHref = (titleLink.getAttribute("href") || "").trim();
-      let jobUrl = "";
-      if (rawHref) {
-        try { jobUrl = new URL(rawHref, "https://www.karriere.at").toString(); } catch { jobUrl = ""; }
+  let lastError = "request failed";
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const res = await fetch(url, {
+        headers: { "User-Agent": USER_AGENT },
+        signal: AbortSignal.timeout(15000),
+      });
+      if (!res.ok) {
+        lastError = `HTTP ${res.status}`;
+        if ((res.status >= 500 || res.status === 429) && attempt < 2) {
+          await new Promise(r => setTimeout(r, 2000));
+          continue;
+        }
+        console.error(`  HTTP ${res.status} for ${slug}`);
+        return { jobs: [], complete: false, error: lastError };
       }
-      const title = titleLink.text.trim();
-      const company = companyEl ? companyEl.text.trim() : "";
+      const html = await res.text();
+      const root = parse(html);
+      const items = root.querySelectorAll(".m-jobsListItem");
 
-      if (jobUrl && title && company) {
-        jobs.push({ url: jobUrl, title, company, source: label });
+      const jobs = [];
+      for (const item of items) {
+        const titleLink = item.querySelector(".m-jobsListItem__titleLink");
+        const companyEl = item.querySelector(".m-jobsListItem__companyName");
+        if (!titleLink) continue;
+
+        const rawHref = (titleLink.getAttribute("href") || "").trim();
+        let jobUrl = "";
+        if (rawHref) {
+          try { jobUrl = new URL(rawHref, "https://www.karriere.at").toString(); } catch { jobUrl = ""; }
+        }
+        const title = titleLink.text.trim();
+        const company = companyEl ? companyEl.text.trim() : "";
+
+        if (jobUrl && title && company) {
+          jobs.push({ url: jobUrl, title, company, source: label });
+        }
       }
+      return { jobs, complete: true };
+    } catch (e) {
+      lastError = e.message;
+      if (attempt < 2) {
+        await new Promise(r => setTimeout(r, 2000));
+        continue;
+      }
+      console.error(`  Failed: ${slug}: ${e.message}`);
     }
-    return { jobs, complete: true };
-  } catch (e) {
-    console.error(`  Failed: ${slug}: ${e.message}`);
-    return { jobs: [], complete: false, error: e.message };
   }
+  return { jobs: [], complete: false, error: lastError };
 }
 
 // ---------------------------------------------------------------------------
@@ -781,10 +794,16 @@ async function main() {
 
   // --- kununu ---
   console.log("\nSearching kununu.com for Vienna SDET/QA jobs...");
+  let kununuFailures = 0;
   for (const s of KUNUNU_SEARCHES) {
+    if (s.optional && kununuFailures >= 2) {
+      recordResult(s.label, { jobs: [], complete: false, error: "skipped after repeated board failures" }, { required: false });
+      continue;
+    }
     const result = await fetchKununuSearch(s);
     console.log(`  "${s.label}": ${result.jobs.length} Vienna results${result.complete ? "" : " (partial)"}`);
     recordResult(s.label, result, { required: !s.optional });
+    kununuFailures = result.complete ? 0 : kununuFailures + 1;
   }
 
   // --- devjobs.at ---
@@ -793,10 +812,16 @@ async function main() {
   try {
     devjobsBrowser = await chromium.launch({ headless: true });
 
+    let devjobsFailures = 0;
     for (const s of DEVJOBS_SEARCHES) {
+      if (s.optional && devjobsFailures >= 2) {
+        recordResult(s.label, { jobs: [], complete: false, error: "skipped after repeated board failures" }, { required: false });
+        continue;
+      }
       const result = await fetchDevjobsSearch(s, devjobsBrowser);
       console.log(`  "${s.label}": ${result.jobs.length} results${result.complete ? "" : " (partial)"}`);
       recordResult(s.label, result, { required: !s.optional });
+      devjobsFailures = result.complete ? 0 : devjobsFailures + 1;
     }
   } catch (e) {
     console.warn(`  WARNING: devjobs.at search skipped: ${e.message}`);
