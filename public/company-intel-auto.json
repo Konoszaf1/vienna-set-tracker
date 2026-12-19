@@ -1773,5 +1773,16 @@
     "wikidataId": "Q1763505",
     "sitelinks": 17,
     "fetchedAt": "2026-12-18T19:56:11.032Z"
+  },
+  "hydsoft co": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.2,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-19T13:05:53.974Z"
   }
 }

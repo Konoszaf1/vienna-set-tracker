@@ -1233,5 +1233,9 @@
     "kununu": null,
     "fetchedAt": "2026-12-18T19:55:20.964Z",
     "lastErrorAt": null
+  },
+  "hydsoft co": {
+    "lastErrorAt": "2026-12-19T13:05:51.421Z",
+    "lastError": "HTTP 405"
   }
 }
