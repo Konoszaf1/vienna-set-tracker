@@ -2978,7 +2978,30 @@
         "Testautomatisierung Wien": 7
       },
       "recordedAt": "2026-12-19T13:07:24.150Z"
+    },
+    {
+      "date": "2026-12-20",
+      "activeJobs": 143,
+      "activeCompanies": 110,
+      "sourceLastUpdated": "2026-12-20T13:10:24.164641+00:00",
+      "sourceLastVerified": "2026-12-20T13:10:33.151Z",
+      "lastFullySuccessfulAt": "2026-12-20T13:10:24.164641+00:00",
+      "partial": false,
+      "datasetHash": "0932e1b8c7a372a3e58554f68b894417b95725b3baeb9a55a37b18ef311a208b",
+      "sourceCounts": {
+        "AI Engineer Wien": 4,
+        "jobspy-indeed": 40,
+        "jobspy-linkedin": 65,
+        "MLOps Wien": 1,
+        "Platform Engineer Wien": 11,
+        "Python Developer Wien": 4,
+        "QA Engineer Wien": 2,
+        "Software Tester Wien": 4,
+        "SRE Wien": 5,
+        "Testautomatisierung Wien": 7
+      },
+      "recordedAt": "2026-12-20T13:11:50.302Z"
     }
   ],
-  "lastUpdated": "2026-12-19T13:07:24.150Z"
+  "lastUpdated": "2026-12-20T13:11:50.302Z"
 }

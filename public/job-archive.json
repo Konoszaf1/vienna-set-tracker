@@ -1,6 +1,169 @@
 {
   "jobs": [
     {
+      "url": "https://www.linkedin.com/jobs/view/4478110326",
+      "title": "Software Tester:in (w/m/d)",
+      "company": "Austrian Federal Computing Centre",
+      "source": "jobspy-linkedin",
+      "address": "Hintere Zollamtsstraße 4, 1030 Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2087649,
+      "lng": 16.385966,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4478110326",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4478110326"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-10-13T14:57:45.287693+00:00",
+      "lastSeenAt": "2026-11-20T16:06:34.746733+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-19T13:06:04.817Z",
+      "verificationStatus": "error",
+      "consecutiveDeadChecks": 2,
+      "publishedAt": "2026-10-21T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "verificationReason": "HTTP 429 via Playwright",
+      "track": "sdet",
+      "closedAt": "2026-12-20T13:10:33.151Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4495472805",
+      "title": "German speaker Senior Test Automation Engineer - project",
+      "company": "techPEOPLE Group",
+      "source": "jobspy-linkedin",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": null,
+      "lng": null,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4495472805",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4495472805"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-05T16:16:28.730931+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-19T13:06:04.817Z",
+      "verificationStatus": "error",
+      "consecutiveDeadChecks": 2,
+      "track": "sdet",
+      "verificationReason": "HTTP 429 via Playwright",
+      "closedAt": "2026-12-20T13:10:33.151Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4479025464",
+      "title": "Test Engineer (m/f/d) - Tieto Tech Consulting",
+      "company": "Tieto",
+      "source": "jobspy-linkedin",
+      "address": "Thomas-Klestil-Platz 13, 1030 Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1926272,
+      "lng": 16.4131233,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-03T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "employmentType": "fulltime",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-indeed-6de45ccc6a9973bf",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4479025464"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-10-14T12:48:40.482563+00:00",
+      "lastSeenAt": "2026-11-23T19:08:54.911116+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-19T13:06:04.817Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 2,
+      "track": "sdet",
+      "verificationReason": "HTTP 404 via Playwright",
+      "closedAt": "2026-12-20T13:10:33.151Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7914215",
+      "title": "Data Platform Engineer - Service Reliability (m/w/d)",
+      "company": "Fronius",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-04T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 54439,
+      "advertisedSalaryMax": 69905,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "range",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Daumegasse, 1100, Katastralgemeinde Favoriten",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "Kubernetes",
+        "Python",
+        "SQL"
+      ],
+      "langReq": "de-basic",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [
+          "python-backend",
+          "k8s-infra"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.1653639,
+      "lng": 16.375847,
+      "id": "job-karriere-7914215",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7914215"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-18T19:46:32.575Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-19T13:06:04.817Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "closedAt": "2026-12-20T13:04:38.807Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
       "url": "https://www.linkedin.com/jobs/view/4472810571",
       "title": "Quality Assurance Engineer*",
       "company": "BAWAG Group",
@@ -3284,5 +3447,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-19T13:06:04.817Z"
+  "lastUpdated": "2026-12-20T13:10:33.151Z"
 }

@@ -180,7 +180,7 @@
   "adesso": {
     "kununu": null,
     "fetchedAt": "2026-12-05T16:16:28.960Z",
-    "lastErrorAt": null,
+    "lastErrorAt": "2026-12-20T13:10:24.476Z",
     "lastError": "HTTP 405"
   },
   "ringana": {
@@ -322,7 +322,7 @@
   "scientific games": {
     "kununu": null,
     "fetchedAt": "2026-12-05T16:16:30.978Z",
-    "lastErrorAt": null,
+    "lastErrorAt": "2026-12-20T13:10:28.500Z",
     "lastError": "HTTP 405"
   },
   "mercury": {
@@ -943,7 +943,7 @@
   "techpeople": {
     "kununu": null,
     "fetchedAt": "2026-12-05T16:16:35.003Z",
-    "lastErrorAt": null,
+    "lastErrorAt": "2026-12-20T13:10:30.511Z",
     "lastError": "HTTP 405"
   },
   "dewetron": {
@@ -1235,7 +1235,7 @@
     "lastErrorAt": null
   },
   "hydsoft co": {
-    "lastErrorAt": "2026-12-19T13:05:51.421Z",
+    "lastErrorAt": "2026-12-20T13:10:26.488Z",
     "lastError": "HTTP 405"
   }
 }
