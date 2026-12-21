@@ -19,7 +19,8 @@
   "michael page": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:40.421Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:14.476Z",
+    "lastError": "HTTP 405"
   },
   "qnit": {
     "kununu": null,
@@ -180,7 +181,7 @@
   "adesso": {
     "kununu": null,
     "fetchedAt": "2026-12-05T16:16:28.960Z",
-    "lastErrorAt": "2026-12-20T13:10:24.476Z",
+    "lastErrorAt": "2026-12-21T16:48:32.148Z",
     "lastError": "HTTP 405"
   },
   "ringana": {
@@ -265,7 +266,8 @@
   "ibm": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:32.364Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:08.432Z",
+    "lastError": "HTTP 405"
   },
   "dynatrace": {
     "glassdoor": 4.5,
@@ -278,7 +280,8 @@
   "sportradar": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:58.556Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:34.622Z",
+    "lastError": "HTTP 405"
   },
   "raiffeisen": {},
   "ebcont": {
@@ -322,7 +325,7 @@
   "scientific games": {
     "kununu": null,
     "fetchedAt": "2026-12-05T16:16:30.978Z",
-    "lastErrorAt": "2026-12-20T13:10:28.500Z",
+    "lastErrorAt": "2026-12-21T16:49:30.593Z",
     "lastError": "HTTP 405"
   },
   "mercury": {
@@ -494,7 +497,8 @@
   "x tention informationstechnologie": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:24:14.675Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:46.710Z",
+    "lastError": "HTTP 405"
   },
   "loytec": {
     "kununu": null,
@@ -534,7 +538,8 @@
   "fronius": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:18.262Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:52.309Z",
+    "lastError": "HTTP 405"
   },
   "ivm technical consultants vienna the technical experts": {
     "kununu": null,
@@ -617,7 +622,8 @@
   "computer futures": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:04.155Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:40.211Z",
+    "lastError": "HTTP 405"
   },
   "wiener stadtwerke": {
     "kununu": null,
@@ -632,7 +638,8 @@
   "uniqa insurance": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:24:06.615Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:42.681Z",
+    "lastError": "HTTP 405"
   },
   "qualysoft": {
     "kununu": null,
@@ -673,7 +680,8 @@
   "epunkt": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:08.185Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:44.244Z",
+    "lastError": "HTTP 405"
   },
   "ximes": {
     "kununu": null,
@@ -871,7 +879,7 @@
     "lastErrorAt": null
   },
   "hitachi rail": {
-    "lastErrorAt": null,
+    "lastErrorAt": "2026-12-21T16:49:02.385Z",
     "lastError": "HTTP 405",
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:28.334Z"
@@ -921,7 +929,7 @@
   "itsv": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:34.378Z",
-    "lastErrorAt": null,
+    "lastErrorAt": "2026-12-21T16:49:10.446Z",
     "lastError": "HTTP 405"
   },
   "österreichische beamtenversicherung vvag öbv": {
@@ -1005,22 +1013,26 @@
   "bcg x": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:22:58.110Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:34.163Z",
+    "lastError": "HTTP 405"
   },
   "boston consulting": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:00.124Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:36.179Z",
+    "lastError": "HTTP 405"
   },
   "canonical": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:02.139Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:38.195Z",
+    "lastError": "HTTP 405"
   },
   "enery": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:06.170Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:42.226Z",
+    "lastError": "HTTP 405"
   },
   "erste bank": {
     "kununu": null,
@@ -1030,42 +1042,50 @@
   "europa search": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:12.217Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:46.259Z",
+    "lastError": "HTTP 405"
   },
   "eversports": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:14.231Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:48.276Z",
+    "lastError": "HTTP 405"
   },
   "fivesquare": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:16.247Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:50.291Z",
+    "lastError": "HTTP 405"
   },
   "gamblingcareers com": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:20.276Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:54.324Z",
+    "lastError": "HTTP 405"
   },
   "hdi versicherung": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:22.290Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:56.338Z",
+    "lastError": "HTTP 405"
   },
   "helvetia insurance": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:24.305Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:48:58.354Z",
+    "lastError": "HTTP 405"
   },
   "helvetia versicherungen": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:26.319Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:00.370Z",
+    "lastError": "HTTP 405"
   },
   "hoerbiger": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:30.348Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:04.401Z",
+    "lastError": "HTTP 405"
   },
   "iw": {
     "kununu": null,
@@ -1075,12 +1095,14 @@
   "mp corporate finance": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:42.436Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:16.490Z",
+    "lastError": "HTTP 405"
   },
   "myexpat": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:44.451Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:18.505Z",
+    "lastError": "HTTP 405"
   },
   "phactum softwareentwicklung": {
     "kununu": null,
@@ -1090,47 +1112,56 @@
   "porr": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:48.482Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:20.520Z",
+    "lastError": "HTTP 405"
   },
   "raiffeisen bank": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:50.496Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:22.536Z",
+    "lastError": "HTTP 405"
   },
   "rewe": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:52.512Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:24.552Z",
+    "lastError": "HTTP 405"
   },
   "scalable capital": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:54.527Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:26.566Z",
+    "lastError": "HTTP 405"
   },
   "schrankerl": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:23:56.542Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:28.580Z",
+    "lastError": "HTTP 405"
   },
   "springtime technologies": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:24:00.571Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:36.636Z",
+    "lastError": "HTTP 405"
   },
   "squer": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:24:02.586Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:38.651Z",
+    "lastError": "HTTP 405"
   },
   "techsearch": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:24:04.601Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:40.666Z",
+    "lastError": "HTTP 405"
   },
   "volksbank wien": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:24:08.630Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:44.696Z",
+    "lastError": "HTTP 405"
   },
   "w talent": {
     "kununu": null,
@@ -1145,17 +1176,20 @@
   "zeb consulting": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:24:16.689Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:48.724Z",
+    "lastError": "HTTP 405"
   },
   "österreichische glasfaser infrastrukturgesellschaft": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:24:18.703Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:50.740Z",
+    "lastError": "HTTP 405"
   },
   "österreichische lotterien": {
     "kununu": null,
     "fetchedAt": "2026-12-06T16:24:20.717Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-21T16:49:52.754Z",
+    "lastError": "HTTP 405"
   },
   "apsa personnel concepts": {
     "lastErrorAt": null,
@@ -1235,7 +1269,19 @@
     "lastErrorAt": null
   },
   "hydsoft co": {
-    "lastErrorAt": "2026-12-20T13:10:26.488Z",
+    "lastErrorAt": "2026-12-21T16:49:06.416Z",
+    "lastError": "HTTP 405"
+  },
+  "at": {
+    "lastErrorAt": "2026-12-21T16:48:30.129Z",
+    "lastError": "HTTP 405"
+  },
+  "lr innovation lab": {
+    "lastErrorAt": "2026-12-21T16:49:12.461Z",
+    "lastError": "HTTP 405"
+  },
+  "senacor technologies": {
+    "lastErrorAt": "2026-12-21T16:49:32.608Z",
     "lastError": "HTTP 405"
   }
 }

@@ -1784,5 +1784,44 @@
     "confidence": "auto-low",
     "sources": [],
     "fetchedAt": "2026-12-19T13:05:53.974Z"
+  },
+  "at": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-21T16:49:55.146Z"
+  },
+  "lr innovation lab": {
+    "archetype": "unknown",
+    "engineeringBar": 3.6,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [
+      "jd-signals"
+    ],
+    "fetchedAt": "2026-12-21T16:49:55.919Z"
+  },
+  "senacor technologies": {
+    "archetype": "bank-insurance",
+    "engineeringBar": 3.1,
+    "brandSignal": 3.3,
+    "mobilityIntoSweAi": 3.3,
+    "compTier": 3.5,
+    "summary": "Die Senacor Technologies AG ist führender Anbieter für Business- und IT-Transformation, Digitalisierung und individuelle Softwareentwicklung",
+    "confidence": "auto-medium",
+    "sources": [
+      "website",
+      "jd-signals"
+    ],
+    "website": "https://senacor.com",
+    "fetchedAt": "2026-12-21T16:49:57.516Z"
   }
 }

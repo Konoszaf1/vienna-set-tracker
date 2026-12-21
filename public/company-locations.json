@@ -1583,5 +1583,37 @@
     "lng": null,
     "address": null,
     "lastTried": "2026-12-19T13:06:03.357Z"
+  },
+  "at": {
+    "lat": 48.2498088,
+    "lng": 16.4649198,
+    "address": "100, 1220, Katastralgemeinde Kagran"
+  },
+  "[at] group": {
+    "lat": 48.2498088,
+    "lng": 16.4649198,
+    "address": "100, 1220, Katastralgemeinde Kagran"
+  },
+  "lr innovation lab": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-21T16:50:07.836Z"
+  },
+  "lr innovation lab gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-21T16:50:07.836Z"
+  },
+  "senacor technologies": {
+    "lat": 48.2146503,
+    "lng": 16.3647241,
+    "address": "Schottenring 12, 1010 Wien"
+  },
+  "senacor technologies ag": {
+    "lat": 48.2146503,
+    "lng": 16.3647241,
+    "address": "Schottenring 12, 1010 Wien"
   }
 }

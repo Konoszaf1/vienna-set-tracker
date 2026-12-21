@@ -1,6 +1,147 @@
 {
   "jobs": [
     {
+      "url": "https://www.linkedin.com/jobs/view/4492000935",
+      "title": "Principal AI Engineer",
+      "company": "Eversports",
+      "source": "jobspy-linkedin",
+      "track": "ai-eng",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": null,
+      "lng": null,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-18T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4492000935",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4492000935"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-06T16:22:45.666831+00:00",
+      "lastSeenAt": "2026-12-08T19:31:10.432923+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-20T13:10:33.151Z",
+      "verificationStatus": "error",
+      "verificationReason": "HTTP 429 via Playwright",
+      "consecutiveDeadChecks": 2,
+      "closedAt": "2026-12-21T16:50:24.591Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4491142306",
+      "title": "Senior DevOps Engineer",
+      "company": "Raiffeisen Digital Bank",
+      "source": "jobspy-linkedin",
+      "track": "swe-platform",
+      "address": "Sechshauser Straße, 3, 1150, Katastralgemeinde Sechshaus",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1895893,
+      "lng": 16.33646,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4491142306",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4491142306"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-07T20:44:15.979491+00:00",
+      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-20T13:10:33.151Z",
+      "verificationStatus": "error",
+      "consecutiveDeadChecks": 2,
+      "verificationReason": "HTTP 429 via Playwright",
+      "closedAt": "2026-12-21T16:50:24.591Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4491838735",
+      "title": "Test Engineer",
+      "company": "SCIENTIFIC GAMES",
+      "source": "jobspy-linkedin",
+      "address": "Klitschgasse, 4, 1130, Hietzing",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.1669135,
+      "lng": 16.2851061,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4491838735",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4491838735"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-11-18T16:23:32.768413+00:00",
+      "lastSeenAt": "2026-12-09T22:19:39.676982+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-20T13:10:33.151Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 2,
+      "publishedAt": "2026-11-18T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "track": "sdet",
+      "verificationReason": "HTTP 404 via Playwright",
+      "closedAt": "2026-12-21T16:50:24.591Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4496325494",
+      "title": "Test Engineer (m/w/x)",
+      "company": "Senior Quality - Jobplattform 45plus",
+      "source": "jobspy-linkedin",
+      "address": "Leopoldstadt, Vienna",
+      "city": "Wien",
+      "zip": null,
+      "lat": 48.2006384,
+      "lng": 16.4268953,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4496325494",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4496325494"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-11-30T20:09:14.132483+00:00",
+      "lastSeenAt": "2026-11-30T20:09:14.132483+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-20T13:10:33.151Z",
+      "verificationStatus": "error",
+      "consecutiveDeadChecks": 2,
+      "track": "sdet",
+      "verificationReason": "HTTP 429 via Playwright",
+      "closedAt": "2026-12-21T16:50:24.591Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
       "url": "https://www.linkedin.com/jobs/view/4478110326",
       "title": "Software Tester:in (w/m/d)",
       "company": "Austrian Federal Computing Centre",
@@ -3447,5 +3588,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-20T13:10:33.151Z"
+  "lastUpdated": "2026-12-21T16:50:24.591Z"
 }
