@@ -1823,5 +1823,23 @@
     ],
     "website": "https://senacor.com",
     "fetchedAt": "2026-12-21T16:49:57.516Z"
+  },
+  "cancom": {
+    "archetype": "product-tech",
+    "engineeringBar": 4.3,
+    "brandSignal": 3.3,
+    "mobilityIntoSweAi": 4.8,
+    "compTier": 4,
+    "summary": "Austrian IT and Communications company",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website",
+      "jd-signals"
+    ],
+    "website": "https://www.kapsch.net",
+    "wikidataId": "Q15822775",
+    "sitelinks": 1,
+    "fetchedAt": "2026-12-22T14:58:04.111Z"
   }
 }

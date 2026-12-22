@@ -1615,5 +1615,15 @@
     "lat": 48.2146503,
     "lng": 16.3647241,
     "address": "Schottenring 12, 1010 Wien"
+  },
+  "cancom": {
+    "lat": 48.1710275,
+    "lng": 16.3312102,
+    "address": "Pottendorfer Straße, 1120, Katastralgemeinde Altmannsdorf"
+  },
+  "cancom austria ag": {
+    "lat": 48.1710275,
+    "lng": 16.3312102,
+    "address": "Pottendorfer Straße, 1120, Katastralgemeinde Altmannsdorf"
   }
 }
