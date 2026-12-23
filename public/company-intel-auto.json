@@ -1841,5 +1841,72 @@
     "wikidataId": "Q15822775",
     "sitelinks": 1,
     "fetchedAt": "2026-12-22T14:58:04.111Z"
+  },
+  "accenture": {
+    "archetype": "consultancy",
+    "engineeringBar": 3,
+    "brandSignal": 5,
+    "mobilityIntoSweAi": 2.6,
+    "compTier": 3.4,
+    "summary": "multinational management consulting, technology services and outsourcing company",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://www.accenture.com",
+    "wikidataId": "Q338825",
+    "sitelinks": 51,
+    "fetchedAt": "2026-12-23T14:49:05.160Z"
+  },
+  "formlabs": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3.6,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "American manufacturer of 3D printers",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website"
+    ],
+    "website": "https://formlabs.com",
+    "wikidataId": "Q18148514",
+    "sitelinks": 5,
+    "fetchedAt": "2026-12-23T14:49:05.871Z"
+  },
+  "mimica": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-23T14:49:06.469Z"
+  },
+  "motrada handels": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-23T14:49:07.173Z"
+  },
+  "sii poland": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.2,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-23T14:49:07.749Z"
   }
 }

@@ -1625,5 +1625,34 @@
     "lat": 48.1710275,
     "lng": 16.3312102,
     "address": "Pottendorfer Straße, 1120, Katastralgemeinde Altmannsdorf"
+  },
+  "accenture": {
+    "lat": 48.2152969,
+    "lng": 16.3663224,
+    "address": "Schottenring, 16, 1010, Innere Stadt"
+  },
+  "formlabs": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-23T14:49:16.603Z"
+  },
+  "motrada handels": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-23T14:49:35.209Z"
+  },
+  "motrada handels gmbh": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-23T14:49:35.209Z"
+  },
+  "sii poland": {
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-23T14:49:42.106Z"
   }
 }
