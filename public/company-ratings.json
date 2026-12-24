@@ -249,7 +249,8 @@
   "pineapple recruiting": {
     "kununu": null,
     "fetchedAt": "2026-08-26T07:50:41.542Z",
-    "lastErrorAt": null
+    "lastErrorAt": "2026-12-24T14:47:31.727Z",
+    "lastError": "HTTP 405"
   },
   "frequentis comsoft": {
     "kununu": null,

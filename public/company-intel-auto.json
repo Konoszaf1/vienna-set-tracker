@@ -1908,5 +1908,18 @@
     "confidence": "auto-low",
     "sources": [],
     "fetchedAt": "2026-12-23T14:49:07.749Z"
+  },
+  "pineapple recruiting": {
+    "archetype": "recruiter",
+    "engineeringBar": 1,
+    "brandSignal": 1,
+    "mobilityIntoSweAi": 1,
+    "compTier": 2,
+    "summary": "Auto-detected staffing / recruiting agency — end employer undisclosed",
+    "confidence": "auto-high",
+    "sources": [
+      "jd-signals"
+    ],
+    "fetchedAt": "2026-12-24T14:47:34.300Z"
   }
 }

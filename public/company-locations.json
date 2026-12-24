@@ -155,9 +155,10 @@
     "address": "Adalbert-Stifter-Straße, 1200, Brigittenau"
   },
   "pineapple recruiting gmbh": {
-    "lat": 48.2237941,
-    "lng": 16.3968471,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-24T14:47:43.195Z"
   },
   "frequentis comsoft gmbh": {
     "lat": 48.1639426,
@@ -637,9 +638,10 @@
     "address": "Fischergasse, 1020, Leopoldstadt"
   },
   "pineapple recruiting": {
-    "lat": 48.2237941,
-    "lng": 16.3968471,
-    "address": "Wien"
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "lastTried": "2026-12-24T14:47:43.195Z"
   },
   "wiener stadtwerke": {
     "lat": 48.2333903,
