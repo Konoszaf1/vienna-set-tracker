@@ -1,6 +1,214 @@
 {
   "jobs": [
     {
+      "url": "https://www.linkedin.com/jobs/view/4501977386",
+      "title": "Test Engineer(Chinese Language)",
+      "company": "Hydsoft CO., LTD",
+      "source": "jobspy-linkedin",
+      "track": "sdet",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": null,
+      "lng": null,
+      "techStack": [],
+      "langReq": "unknown",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4501977386",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4501977386"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-12-19T13:05:51.132725+00:00",
+      "lastSeenAt": "2026-12-20T13:10:24.164641+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "lastCheckedAt": "2026-12-24T14:47:44.830Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 2,
+      "verificationReason": "HTTP 404 via Playwright",
+      "closedAt": "2026-12-25T14:40:04.402Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7918964",
+      "title": "Software Entwickler (Python) im QA Bereich (m/w/d)",
+      "company": "Michael Page International Austria GmbH",
+      "source": "Python Developer Wien",
+      "track": "swe-python",
+      "publishedAt": "2026-12-02T11:46:49.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 76216,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "listing-text",
+      "address": "Alserbachstraße, 5, 1090, Alsergrund",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "CI/CD",
+        "Git",
+        "Java",
+        "Python",
+        "Robot Framework",
+        "Tosca"
+      ],
+      "langReq": "en",
+      "roleSignals": {
+        "ownership": [
+          "architecture"
+        ],
+        "aiDepth": [],
+        "codingDepth": [
+          "python-backend",
+          "java-services"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.2251975,
+      "lng": 16.3559533,
+      "id": "job-karriere-7918964",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7918964"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "QA Engineer Wien",
+        "Testautomatisierung Wien",
+        "Python Developer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-23T14:41:20.309Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-24T14:47:44.830Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "closedAt": "2026-12-25T14:33:33.131Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10042522",
+      "title": "Junior Java Developer (m/w/d)",
+      "company": "Senacor Technologies AG",
+      "source": "Testautomatisierung Wien",
+      "track": "swe-python",
+      "publishedAt": "2026-12-21T06:51:40.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "companyWebsite": "https://senacor.com",
+      "advertisedSalaryMin": 45738,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "listing-text",
+      "address": "Schottenring 12, 1010 Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "CI/CD",
+        "Java",
+        "JavaScript"
+      ],
+      "langReq": "de-basic",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [
+          "java-services"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.2146503,
+      "lng": 16.3647241,
+      "id": "job-karriere-10042522",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10042522"
+      ],
+      "sources": [
+        "Testautomatisierung Wien"
+      ],
+      "firstSeenAt": "2026-12-20T13:10:24.164641+00:00",
+      "lastSeenAt": "2026-12-23T14:41:20.309Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "lastCheckedAt": "2026-12-24T14:47:44.830Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "sourceStatus": "missing-probation",
+      "closedAt": "2026-12-25T14:33:33.131Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/10035911",
+      "title": "Senior Cybersecurity Platforms & Automation Engineer (m/w/d) mit Schwerpunkt Elastic",
+      "company": "x-tention Informationstechnologie GmbH",
+      "source": "Platform Engineer Wien",
+      "track": "sdet",
+      "publishedAt": "2026-12-02T23:00:00.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 55356,
+      "advertisedSalaryMax": 72800,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "range",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "CI/CD",
+        "Kubernetes",
+        "Python"
+      ],
+      "langReq": "de-fluent",
+      "roleSignals": {
+        "ownership": [
+          "architecture"
+        ],
+        "aiDepth": [],
+        "codingDepth": [
+          "python-backend",
+          "k8s-infra"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.184324,
+      "lng": 16.4127281,
+      "id": "job-karriere-10035911",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10035911"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-23T14:41:20.309Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-24T14:47:44.830Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "closedAt": "2026-12-25T14:33:33.131Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
       "url": "https://www.linkedin.com/jobs/view/4501677716",
       "title": "Cloud & AI Automation Engineer (m/w/d)",
       "company": "talentbird GmbH",
@@ -3723,5 +3931,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-24T14:47:44.830Z"
+  "lastUpdated": "2026-12-25T14:40:04.402Z"
 }
