@@ -1,6 +1,43 @@
 {
   "jobs": [
     {
+      "url": "https://www.linkedin.com/jobs/view/4474277920",
+      "title": "Software Testingenieur Embedded Systems (w/m/x)",
+      "company": "BEKO Solutions GmbH",
+      "source": "jobspy-linkedin",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "lat": null,
+      "lng": null,
+      "techStack": [],
+      "langReq": "unknown",
+      "remoteMode": "onsite-or-hybrid",
+      "id": "job-linkedin-4474277920",
+      "urlAliases": [
+        "https://www.linkedin.com/jobs/view/4474277920"
+      ],
+      "sources": [
+        "jobspy-linkedin"
+      ],
+      "firstSeenAt": "2026-10-05T15:42:25.817286+00:00",
+      "lastSeenAt": "2026-10-29T14:03:51.899255+00:00",
+      "status": "closed",
+      "consecutiveMisses": 0,
+      "sourceStatus": "retained-until-verified",
+      "kununuScore": 3.8,
+      "lastCheckedAt": "2026-12-25T14:40:04.402Z",
+      "verificationStatus": "probation",
+      "consecutiveDeadChecks": 2,
+      "publishedAt": "2026-10-06T00:00:00+00:00",
+      "publishedAtSource": "jobspy-linkedin-date-posted",
+      "publishedAtConfidence": "high",
+      "track": "sdet",
+      "verificationReason": "HTTP 404 via Playwright",
+      "closedAt": "2026-12-26T14:05:45.298Z",
+      "closeReason": "HTTP 404 via Playwright"
+    },
+    {
       "url": "https://www.linkedin.com/jobs/view/4501977386",
       "title": "Test Engineer(Chinese Language)",
       "company": "Hydsoft CO., LTD",
@@ -3931,5 +3968,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-25T14:40:04.402Z"
+  "lastUpdated": "2026-12-26T14:05:45.298Z"
 }
