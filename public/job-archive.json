@@ -1,6 +1,117 @@
 {
   "jobs": [
     {
+      "url": "https://www.karriere.at/jobs/7919729",
+      "title": "Cloud Platform Engineer (m/w/d)",
+      "company": "XXXLdigital – Part of XXXL Group",
+      "source": "Platform Engineer Wien",
+      "track": "swe-platform",
+      "publishedAt": "2026-12-22T04:30:05.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "companyWebsite": "https://xxxl.digital",
+      "advertisedSalaryMin": 65000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AWS",
+        "CI/CD",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "langReq": "de-fluent",
+      "roleSignals": {
+        "ownership": [
+          "architecture"
+        ],
+        "aiDepth": [],
+        "codingDepth": [
+          "k8s-infra"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": null,
+      "lng": null,
+      "id": "job-karriere-7919729",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7919729"
+      ],
+      "sources": [
+        "Platform Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-24T14:47:31.416259+00:00",
+      "lastSeenAt": "2026-12-26T13:58:56.917Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "lastCheckedAt": "2026-12-27T14:23:50.108Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "sourceStatus": "missing-probation",
+      "closedAt": "2026-12-28T17:32:18.671Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7930373",
+      "title": "Senior AI Engineer Consultant (w/m/*)",
+      "company": "CANCOM Austria AG",
+      "source": "AI Engineer Wien",
+      "track": "ai-eng",
+      "address": "Pottendorfer Straße, 1120, Katastralgemeinde Altmannsdorf",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "MCP",
+        "RAG"
+      ],
+      "langReq": "de-fluent",
+      "lat": 48.1710275,
+      "lng": 16.3312102,
+      "id": "job-karriere-7930373",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7930373"
+      ],
+      "sources": [
+        "AI Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-21T16:48:29.748141+00:00",
+      "lastSeenAt": "2026-12-26T13:58:56.917Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "publishedAt": "2026-12-21T23:13:05.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "companyWebsite": "https://www.kapsch.net",
+      "advertisedSalaryMin": 75000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [
+          "rag",
+          "agentic"
+        ],
+        "codingDepth": [],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lastCheckedAt": "2026-12-27T14:23:50.108Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "sourceStatus": "missing-probation",
+      "closedAt": "2026-12-28T17:32:18.671Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
       "url": "https://www.linkedin.com/jobs/view/4495291456",
       "title": "Test Engineer (m/w/d)",
       "company": "Deutsche Telekom",
@@ -316,63 +427,6 @@
       "verificationReason": "HTTP 404 via Playwright",
       "closedAt": "2026-12-24T14:47:44.830Z",
       "closeReason": "HTTP 404 via Playwright"
-    },
-    {
-      "url": "https://www.karriere.at/jobs/7919729",
-      "title": "Cloud Platform Engineer (m/w/d)",
-      "company": "XXXLdigital – Part of XXXL Group",
-      "source": "Platform Engineer Wien",
-      "track": "swe-platform",
-      "publishedAt": "2026-12-22T04:30:05.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "companyWebsite": "https://xxxl.digital",
-      "advertisedSalaryMin": 65000,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Wien",
-      "city": "Wien",
-      "zip": null,
-      "techStack": [
-        "AWS",
-        "CI/CD",
-        "Kubernetes",
-        "Terraform"
-      ],
-      "langReq": "de-fluent",
-      "roleSignals": {
-        "ownership": [
-          "architecture"
-        ],
-        "aiDepth": [],
-        "codingDepth": [
-          "k8s-infra"
-        ],
-        "redFlags": [],
-        "workMode": "hybrid"
-      },
-      "lat": null,
-      "lng": null,
-      "id": "job-karriere-7919729",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/7919729"
-      ],
-      "sources": [
-        "Platform Engineer Wien"
-      ],
-      "firstSeenAt": "2026-12-21T16:48:29.748141+00:00",
-      "lastSeenAt": "2026-12-22T14:50:05.380Z",
-      "status": "closed",
-      "consecutiveMisses": 2,
-      "lastCheckedAt": "2026-12-23T14:49:43.589Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
-      "sourceStatus": "missing-probation",
-      "closedAt": "2026-12-24T14:41:06.348Z",
-      "closeReason": "missing-from-complete-source-run"
     },
     {
       "url": "https://www.karriere.at/jobs/7904489",
@@ -4004,5 +4058,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-27T14:23:50.108Z"
+  "lastUpdated": "2026-12-28T17:32:18.671Z"
 }

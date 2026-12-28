@@ -1921,5 +1921,16 @@
       "jd-signals"
     ],
     "fetchedAt": "2026-12-24T14:47:34.300Z"
+  },
+  "tito friends dienstleistungs": {
+    "archetype": "unknown",
+    "engineeringBar": 3.3,
+    "brandSignal": 3,
+    "mobilityIntoSweAi": 3.5,
+    "compTier": 3.2,
+    "summary": "Auto-profiled from job postings & public market signals",
+    "confidence": "auto-low",
+    "sources": [],
+    "fetchedAt": "2026-12-28T17:38:16.574Z"
   }
 }
