@@ -1668,5 +1668,15 @@
     "lng": null,
     "address": null,
     "lastTried": "2026-12-28T17:38:26.042Z"
+  },
+  "dynatrace": {
+    "lat": 48.1861787,
+    "lng": 16.3764082,
+    "address": "Wiedner Gürtel, 9-13, 1100, Wieden"
+  },
+  "dynatrace austria gmbh": {
+    "lat": 48.1861787,
+    "lng": 16.3764082,
+    "address": "Wiedner Gürtel, 9-13, 1100, Wieden"
   }
 }

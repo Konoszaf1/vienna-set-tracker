@@ -1,6 +1,59 @@
 {
   "jobs": [
     {
+      "url": "https://www.karriere.at/jobs/10039141",
+      "title": "Softwaretester (m/w/d)",
+      "company": "Sportsbook Software GmbH",
+      "source": "Testautomatisierung Wien",
+      "track": "sdet",
+      "publishedAt": "2026-11-16T08:29:47.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 49000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Donaustadt, 1220 Wien",
+      "city": "Wien",
+      "zip": "1220",
+      "techStack": [
+        "Confluence",
+        "ISTQB",
+        "Jira",
+        "Playwright"
+      ],
+      "langReq": "de-basic",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [],
+        "codingDepth": [],
+        "redFlags": [],
+        "workMode": "unknown"
+      },
+      "lat": 48.2143607,
+      "lng": 16.4860715,
+      "id": "job-karriere-10039141",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/10039141"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "Testautomatisierung Wien"
+      ],
+      "firstSeenAt": "2026-11-15T14:38:03.620897+00:00",
+      "lastSeenAt": "2026-12-27T14:16:05.789Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-28T17:38:27.580Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "closedAt": "2026-12-29T15:38:51.408Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
       "url": "https://www.karriere.at/jobs/7919729",
       "title": "Cloud Platform Engineer (m/w/d)",
       "company": "XXXLdigital – Part of XXXL Group",
@@ -4058,5 +4111,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-28T17:32:18.671Z"
+  "lastUpdated": "2026-12-29T15:38:51.408Z"
 }

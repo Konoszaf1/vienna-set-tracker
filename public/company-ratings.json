@@ -249,7 +249,7 @@
   "pineapple recruiting": {
     "kununu": null,
     "fetchedAt": "2026-08-26T07:50:41.542Z",
-    "lastErrorAt": "2026-12-28T17:38:11.924Z",
+    "lastErrorAt": "2026-12-29T15:46:17.714Z",
     "lastError": "HTTP 405"
   },
   "frequentis comsoft": {
@@ -271,6 +271,8 @@
     "lastError": "HTTP 405"
   },
   "dynatrace": {
+    "lastErrorAt": "2026-12-29T15:46:15.701Z",
+    "lastError": "HTTP 405",
     "glassdoor": 4.5,
     "reportedSalary": 75
   },
@@ -1329,7 +1331,7 @@
     "lastErrorAt": null
   },
   "tito friends dienstleistungs": {
-    "lastErrorAt": "2026-12-28T17:38:13.936Z",
+    "lastErrorAt": "2026-12-29T15:46:19.725Z",
     "lastError": "HTTP 405"
   }
 }

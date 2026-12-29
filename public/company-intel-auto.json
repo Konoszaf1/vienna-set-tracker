@@ -1932,5 +1932,23 @@
     "confidence": "auto-low",
     "sources": [],
     "fetchedAt": "2026-12-28T17:38:16.574Z"
+  },
+  "dynatrace": {
+    "archetype": "product-tech",
+    "engineeringBar": 4.8,
+    "brandSignal": 3.3,
+    "mobilityIntoSweAi": 4.6,
+    "compTier": 4.5,
+    "summary": "Innovate faster, operate more efficiently, and drive better business outcomes with observability, AI, automation, and application security i",
+    "confidence": "auto-high",
+    "sources": [
+      "wikidata",
+      "website",
+      "jd-signals"
+    ],
+    "website": "https://www.dynatrace.com",
+    "wikidataId": "Q108293168",
+    "sitelinks": 0,
+    "fetchedAt": "2026-12-29T15:46:22.651Z"
   }
 }
