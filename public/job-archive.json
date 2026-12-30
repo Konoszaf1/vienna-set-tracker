@@ -1,6 +1,61 @@
 {
   "jobs": [
     {
+      "url": "https://www.karriere.at/jobs/7901812",
+      "title": "Test Engineer – Retail ERP Plattform (m/w/d)",
+      "company": "SPAR ICS – Information & Communication Services",
+      "source": "Software Tester Wien",
+      "track": "sdet",
+      "publishedAt": "2026-11-28T04:30:07.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 45000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "Cypress",
+        "Python",
+        "Selenium"
+      ],
+      "langReq": "de-fluent",
+      "roleSignals": {
+        "ownership": [
+          "architecture"
+        ],
+        "aiDepth": [],
+        "codingDepth": [],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.1662603,
+      "lng": 16.3818866,
+      "id": "job-karriere-7901812",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7901812"
+      ],
+      "sources": [
+        "Test Automation Wien",
+        "Software Tester Wien",
+        "Testautomatisierung Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-28T17:32:18.671Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-29T15:46:27.668Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "closedAt": "2026-12-30T14:54:50.038Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
       "url": "https://www.karriere.at/jobs/10039141",
       "title": "Softwaretester (m/w/d)",
       "company": "Sportsbook Software GmbH",
@@ -4111,5 +4166,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-29T15:38:51.408Z"
+  "lastUpdated": "2026-12-30T14:54:50.038Z"
 }
