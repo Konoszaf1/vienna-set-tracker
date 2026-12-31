@@ -1,6 +1,129 @@
 {
   "jobs": [
     {
+      "url": "https://www.karriere.at/jobs/7914773",
+      "title": "AI Engineer m, w, d",
+      "company": "ACP Gruppe",
+      "source": "AI Engineer Wien",
+      "track": "ai-eng",
+      "publishedAt": "2026-12-14T04:30:06.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 60000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Wagenseilgasse 3, 1120 Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "CI/CD",
+        "LLM",
+        "MCP",
+        "Python",
+        "RAG"
+      ],
+      "langReq": "de-fluent",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [
+          "rag",
+          "agentic"
+        ],
+        "codingDepth": [
+          "python-backend"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.1701162,
+      "lng": 16.3325948,
+      "id": "job-karriere-7914773",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7914773"
+      ],
+      "sources": [
+        "AI Engineer Wien"
+      ],
+      "firstSeenAt": "2026-12-21T16:48:29.748141+00:00",
+      "lastSeenAt": "2026-12-29T15:38:51.408Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "lastCheckedAt": "2026-12-30T15:04:42.900Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "sourceStatus": "missing-probation",
+      "closedAt": "2026-12-31T15:06:19.947Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
+      "url": "https://www.karriere.at/jobs/7908338",
+      "title": "Data Scientist & AI Engineer (all genders)",
+      "company": "Österreichische Lotterien",
+      "source": "MLOps Wien",
+      "track": "ai-eng",
+      "publishedAt": "2026-11-30T04:30:04.000Z",
+      "publishedAtSource": "job-posting-structured-data",
+      "publishedAtConfidence": "high",
+      "advertisedSalaryMin": 55000,
+      "advertisedSalaryMax": null,
+      "advertisedSalaryCurrency": "EUR",
+      "advertisedSalaryPeriod": "year",
+      "advertisedSalaryKind": "minimum",
+      "advertisedSalarySource": "job-posting-structured-data",
+      "address": "Rennweg 44, 1038 Wien",
+      "city": "Wien",
+      "zip": null,
+      "techStack": [
+        "AI Agents",
+        "AWS",
+        "CI/CD",
+        "Jira",
+        "LangChain",
+        "Python",
+        "PyTorch",
+        "RAG",
+        "SQL"
+      ],
+      "langReq": "de-fluent",
+      "roleSignals": {
+        "ownership": [],
+        "aiDepth": [
+          "rag",
+          "agentic",
+          "mlops"
+        ],
+        "codingDepth": [
+          "python-backend"
+        ],
+        "redFlags": [],
+        "workMode": "hybrid"
+      },
+      "lat": 48.1934722,
+      "lng": 16.3902421,
+      "id": "job-karriere-7908338",
+      "urlAliases": [
+        "https://www.karriere.at/jobs/7908338"
+      ],
+      "sources": [
+        "AI Engineer Wien",
+        "MLOps Wien"
+      ],
+      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
+      "lastSeenAt": "2026-12-29T15:38:51.408Z",
+      "status": "closed",
+      "consecutiveMisses": 2,
+      "sourceStatus": "missing-probation",
+      "lastCheckedAt": "2026-12-30T15:04:42.900Z",
+      "verificationStatus": "alive",
+      "consecutiveDeadChecks": 0,
+      "closedAt": "2026-12-31T15:06:19.947Z",
+      "closeReason": "missing-from-complete-source-run"
+    },
+    {
       "url": "https://www.karriere.at/jobs/7901812",
       "title": "Test Engineer – Retail ERP Plattform (m/w/d)",
       "company": "SPAR ICS – Information & Communication Services",
@@ -1113,65 +1236,6 @@
       "verificationStatus": "alive",
       "consecutiveDeadChecks": 0,
       "sourceStatus": "missing-probation",
-      "closedAt": "2026-12-19T12:58:40.100Z",
-      "closeReason": "missing-from-complete-source-run"
-    },
-    {
-      "url": "https://www.karriere.at/jobs/7914773",
-      "title": "AI Engineer m, w, d",
-      "company": "ACP Gruppe",
-      "source": "AI Engineer Wien",
-      "track": "ai-eng",
-      "publishedAt": "2026-12-04T04:30:07.000Z",
-      "publishedAtSource": "job-posting-structured-data",
-      "publishedAtConfidence": "high",
-      "advertisedSalaryMin": 60000,
-      "advertisedSalaryMax": null,
-      "advertisedSalaryCurrency": "EUR",
-      "advertisedSalaryPeriod": "year",
-      "advertisedSalaryKind": "minimum",
-      "advertisedSalarySource": "job-posting-structured-data",
-      "address": "Wagenseilgasse 3, 1120 Wien",
-      "city": "Wien",
-      "zip": null,
-      "techStack": [
-        "AI Agents",
-        "CI/CD",
-        "LLM",
-        "MCP",
-        "Python",
-        "RAG"
-      ],
-      "langReq": "de-fluent",
-      "roleSignals": {
-        "ownership": [],
-        "aiDepth": [
-          "rag",
-          "agentic"
-        ],
-        "codingDepth": [
-          "python-backend"
-        ],
-        "redFlags": [],
-        "workMode": "hybrid"
-      },
-      "lat": 48.1701162,
-      "lng": 16.3325948,
-      "id": "job-karriere-7914773",
-      "urlAliases": [
-        "https://www.karriere.at/jobs/7914773"
-      ],
-      "sources": [
-        "AI Engineer Wien"
-      ],
-      "firstSeenAt": "2026-12-04T15:52:43.956428+00:00",
-      "lastSeenAt": "2026-12-09T22:08:44.586Z",
-      "status": "closed",
-      "consecutiveMisses": 2,
-      "sourceStatus": "missing-probation",
-      "lastCheckedAt": "2026-12-18T19:57:21.325Z",
-      "verificationStatus": "alive",
-      "consecutiveDeadChecks": 0,
       "closedAt": "2026-12-19T12:58:40.100Z",
       "closeReason": "missing-from-complete-source-run"
     },
@@ -4166,5 +4230,5 @@
       "closeReason": "LinkedIn inactive message"
     }
   ],
-  "lastUpdated": "2026-12-30T14:54:50.038Z"
+  "lastUpdated": "2026-12-31T15:06:19.947Z"
 }
