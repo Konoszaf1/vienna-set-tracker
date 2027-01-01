@@ -1950,5 +1950,18 @@
     "wikidataId": "Q108293168",
     "sitelinks": 0,
     "fetchedAt": "2026-12-29T15:46:22.651Z"
+  },
+  "kern engineering careers": {
+    "archetype": "product-tech",
+    "engineeringBar": 4.3,
+    "brandSignal": 3.3,
+    "mobilityIntoSweAi": 4.8,
+    "compTier": 4,
+    "summary": "Auto-classified software / product engineering organization",
+    "confidence": "auto-medium",
+    "sources": [
+      "jd-signals"
+    ],
+    "fetchedAt": "2027-01-01T15:52:03.485Z"
   }
 }

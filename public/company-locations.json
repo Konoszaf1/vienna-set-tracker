@@ -1678,5 +1678,15 @@
     "lat": 48.1861787,
     "lng": 16.3764082,
     "address": "Wiedner Gürtel, 9-13, 1100, Wieden"
+  },
+  "kern engineering careers": {
+    "lat": 48.1991289,
+    "lng": 16.3121399,
+    "address": "Hütteldorfer Straße, 1140, Katastralgemeinde Breitensee"
+  },
+  "kern engineering careers gmbh": {
+    "lat": 48.1991289,
+    "lng": 16.3121399,
+    "address": "Hütteldorfer Straße, 1140, Katastralgemeinde Breitensee"
   }
 }

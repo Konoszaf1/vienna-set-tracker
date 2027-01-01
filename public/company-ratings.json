@@ -249,7 +249,7 @@
   "pineapple recruiting": {
     "kununu": null,
     "fetchedAt": "2026-08-26T07:50:41.542Z",
-    "lastErrorAt": "2026-12-31T15:16:57.650Z",
+    "lastErrorAt": "2027-01-01T15:51:58.477Z",
     "lastError": "HTTP 405"
   },
   "frequentis comsoft": {
@@ -271,7 +271,7 @@
     "lastError": "HTTP 405"
   },
   "dynatrace": {
-    "lastErrorAt": "2026-12-31T15:16:55.639Z",
+    "lastErrorAt": "2027-01-01T15:51:54.431Z",
     "lastError": "HTTP 405",
     "glassdoor": 4.5,
     "reportedSalary": 75
@@ -1331,7 +1331,11 @@
     "lastErrorAt": null
   },
   "tito friends dienstleistungs": {
-    "lastErrorAt": "2026-12-31T15:16:59.657Z",
+    "lastErrorAt": "2027-01-01T15:52:00.499Z",
+    "lastError": "HTTP 405"
+  },
+  "kern engineering careers": {
+    "lastErrorAt": "2027-01-01T15:51:56.456Z",
     "lastError": "HTTP 405"
   }
 }
